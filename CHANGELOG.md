@@ -6,6 +6,7 @@ Versions of the framework, as documented on [mglytics.be](https://mglytics.be/ca
 
 ### 2026-12-13
 - First publication on GitHub of the material already published on mglytics.be: skills and instructions version 2026.11-02 (French and English), annotated examples, and the public evaluation archive of November 2026 (`evaluation-cadre-ia-2026-11`), unchanged.
+- README: quick start section added; clarified that earlier versions are described in this changelog and that versions are tracked in the repository from 2026.11-02 onwards.
 
 ## Framework
 

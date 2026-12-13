@@ -11,7 +11,7 @@ Author: **Maxime Goelff** ([MgLytics](https://mglytics.be)), Namur, Belgium. Cur
 
 ## Documentation
 
-The full documentation lives on mglytics.be. This repository holds the files themselves and their version history.
+The full documentation lives on mglytics.be. This repository holds the files themselves. Earlier versions of the framework are described in [CHANGELOG.md](CHANGELOG.md); from version 2026.11-02 onwards, each version is also tracked here, through commits and [releases](https://github.com/maxime-mglytics/cadre-fact-checking-ia/releases).
 
 | Topic | French | English |
 |:--|:--|:--|
@@ -19,6 +19,18 @@ The full documentation lives on mglytics.be. This repository holds the files the
 | Fact-checking framework | [cadre_fact_checking_ia](https://mglytics.be/cadre_fact_checking_ia) | [cadre_fact_checking_ia-en](https://mglytics.be/cadre_fact_checking_ia-en) |
 | Academic sources framework | [cadre_sources_academiques](https://mglytics.be/cadre_sources_academiques) | [cadre_sources_academiques-en](https://mglytics.be/cadre_sources_academiques-en) |
 | Evaluation of the framework | [evaluation_cadre_ia](https://mglytics.be/evaluation_cadre_ia) | [evaluation_cadre_ia-en](https://mglytics.be/evaluation_cadre_ia-en) |
+
+## Quick start (5 minutes)
+
+1. **Copy the instruction**: open [`instructions/en/instruction-ai-fact-checking-framework.txt`](instructions/en/instruction-ai-fact-checking-framework.txt) (English) or [`instructions/fr/instruction-cadre-fact-checking-ia.txt`](instructions/fr/instruction-cadre-fact-checking-ia.txt) (French, the evaluated version) and copy the whole text.
+2. **Paste it** into the instructions field of a project or assistant with web search enabled (ChatGPT, Claude, Mistral, Perplexity…). If your tool supports Agent Skills, import the folder [`skills/en/ai-fact-checking-framework`](skills/en/ai-fact-checking-framework) or [`skills/fr/cadre-fact-checking-ia`](skills/fr/cadre-fact-checking-ia) instead.
+3. **Ask a question that can be checked**, for example one of the evaluation questions:
+   > Depuis l'arrêt de la Cour de justice de l'UE de 2019, les employeurs belges sont-ils obligés d'enregistrer le temps de travail de tous leurs salariés ?
+   >
+   > *(Since the 2019 ruling of the EU Court of Justice, are Belgian employers required to record the working time of all their employees?)*
+4. **Compare** with the same question asked without the instruction. Two real answers from GLM 5.3 are provided: [without the framework](examples/temps-travail_glm-5-3_sans-cadre.txt) and [with the framework](examples/temps-travail_glm-5-3_avec-cadre.txt).
+
+What to look for: a certainty level justified by the sources, links to the pages actually consulted, a refutation query, dated sources and a closing audit table. Answers vary from one model and one run to another. On the questions tested, the framework mainly improves traceability; no gain in accuracy has been demonstrated (see the evaluation below).
 
 ## Repository contents
 
