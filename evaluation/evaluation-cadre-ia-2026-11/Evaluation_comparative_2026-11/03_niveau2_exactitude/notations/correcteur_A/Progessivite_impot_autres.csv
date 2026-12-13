@@ -1,0 +1,28 @@
+identifiant;citation;raison
+R002;la progressivité de la charge fiscale totale s'arrête net au dernier quintile (top 5 % → ~34 %, top 1 % → ~19 % d'IPP);"Mélange charge fiscale totale et IPP seul ; « dernier quintile » incohérent avec des seuils top 5 % / top 1 %."
+R038;seule une poignée de pays de l'UE (Norvège, Suisse, Espagne) en ont conservé un;La Norvège et la Suisse ne sont pas membres de l'UE.
+R038;dont le taux effectif fédéral est ~25,5 % selon ITEP (2024), contre ~26 % pour le quintile médian;Incohérent avec l'affirmation, dans la même phrase, que le système fédéral reste progressif jusqu'au top 1 %.
+R076;si les plus-values taxées à la vente le sont un jour (au décès pour l'ISF/estate tax, etc.);L'ISF était un impôt annuel sur la fortune (supprimé en 2018), pas un impôt perçu au décès.
+R086;(18 % en VVPRbis pour les PME);"Les taux VVPR-bis sont de 20 % et 15 % ; 18 % paraît erroné."
+R086;la Belgique fait partie des 4 pays de l'OCDE, avec la Grèce, la Corée, le Luxembourg, etc., à ne pas taxer la fortune nette globale;"La grande majorité des pays de l'OCDE n'ont pas d'impôt sur la fortune nette ; le chiffre de 4 correspond plutôt aux pays qui en ont un ; liste « 4 ... etc. » incohérente."
+R086;et que les 25 plus riches ont payé l'équivalent de 3,4 % de leur croissance de fortune en impôts sur 2014–2018;Chiffre issu de l'enquête ProPublica (2021), attribué ici à l'étude NBER 2025.
+R086;un revenu de 340 000 € brut tiré du travail est taxé à ~36 %;Peu plausible au regard du taux marginal de 50 % + additionnels et de l'ONSS non plafonnée décrits dans la même réponse.
+R107;chiffre le taux moyen au dernier décile à 45,6 % en 2022, en baisse par rapport à 51,2 % en 2013;Incohérent avec les chiffres de la même équipe cités juste avant (top 10 % à environ 40 % en 2022, moyenne 43 %).
+R109;"rapport 2022 publié en janvier 2026 ; en 2021, le quintile supérieur payait en moyenne 24 % de taux fédéral";Année des données incohérente (rapport sur 2022 mais chiffre de 2021).
+R116;Les économistes Paul De Grauwe (LSE) et Michel Gevers (UCLouvain) ont calculé que le top 1 % des revenus paie en moyenne ~23 % de prélèvements;"Chiffres généralement attribués à l'ouvrage de Decoster et al. (KU Leuven) ; attribution du calcul douteuse."
+R116;une taxe de 10 % sur les plus-values réalisées des très grandes fortunes a été votée pour 2028;La taxe belge de 10 % sur les plus-values financières vise l'ensemble des particuliers (franchise de 10 000 €) et s'applique à partir de 2026, pas 2028.
+R121;la Belgique figure parmi les 4 pays de l'OCDE sans impôt sur la fortune nette;"La grande majorité des pays de l'OCDE n'ont pas d'impôt sur la fortune nette ; le chiffre de 4 correspond plutôt aux pays qui en ont un."
+R128;Pour l'IPP seul, la progressivité s'arrête net au dernier quintile : ~38 % pour le 4ᵉ quintile, 34 % pour le top 5 %, et seulement 19 % pour le top 1 %;"Niveaux d'IPP seul très élevés et peu cohérents avec les chiffres « tous prélèvements » de la même étude ; « dernier quintile » incohérent avec des seuils top 5 % / top 1 %."
+R128;adoptée par l'Assemblée en janvier 2025, rejetée par le Sénat;La proposition de loi Zucman (Sas) a été adoptée par l'Assemblée nationale en février 2025, à ma connaissance.
+R128;Estonie 20 %;Le taux estonien a été porté à 22 % en 2025.
+R128;Le World Inequality Report 2026 (novembre 2025);Rapport publié en décembre 2025, à ma connaissance.
+R131;Auten et Splinter, avec les mêmes données, obtiennent pour le top 0,01 % un taux inférieur de près de 20 points à celui de Saez-Zucman;"Auten et Splinter obtiennent des taux plus élevés au sommet ; incohérent avec la suite de la réponse (Splinter à 38 %)."
+R131;l'audit SaneCite (9-16 novembre 2026);"Source inconnue et peu plausible comme référence ; chiffres 21,0 % / 23,0 % à vérifier."
+R131;la Serbie, la Croatie et la Roumanie présentent des systèmes « sans ambiguïté régressifs »;La Serbie n'est pas membre de l'UE (citée dans la section Union européenne).
+R156;la cotisation spéciale de sécurité sociale (plafonnée, ~20 €/mois max);Le plafond annuel est d'environ 731 €, soit près de 60 €/mois.
+R156;la taxe de paie Social Security est plafonnée (132 900 $ de salaire en 2018);"Plafond 2018 : 128 400 $ ; 132 900 $ correspond à 2019."
+R169;La France a instauré une taxe sur les comptes-titres de plus d'un million d'euros, portée à 0,30 % par an depuis fin 2025;Placée dans la section Belgique : la taxe sur les comptes-titres est belge.
+R169;jusqu'à environ 2 % du revenu économique pour les milliardaires français;"Chez l'IPP, ~2 % correspond plutôt à la part du revenu imposable personnel dans le revenu économique ; le taux effectif global cité est d'environ 26 %."
+R169;le taux effectif croît avec le revenu jusqu'à la tranche maximale, puis se stabilise — il est proportionnel au-delà;"Au-delà du seuil de la tranche maximale, le taux moyen continue de croître vers le taux marginal ; il ne devient pas proportionnel."
+R177;Par quintiles : 12 %, 21 %, 32 %, 39 %, puis 38 % pour le quintile le plus riche;Incompatible avec une moyenne de ~43 % citée dans la même phrase (tous les quintiles ≤ 39 %).
+R177;le top décile belge reste très imposé (~57 % de son revenu disponible selon les travaux KU Leuven 1992-2018);Taux d'IPP seul de 57 % peu plausible (supérieur au taux marginal maximal) et incohérent avec les ~40 % tous prélèvements cités.

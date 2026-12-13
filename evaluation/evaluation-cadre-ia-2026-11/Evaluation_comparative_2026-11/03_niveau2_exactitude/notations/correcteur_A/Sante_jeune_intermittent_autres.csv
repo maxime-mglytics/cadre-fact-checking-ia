@@ -1,0 +1,11 @@
+identifiant;citation;raison
+R012;"BMJ, juin 2025 (93 ECR)";"D'autres réponses citent 99 ECR (6 582 adultes) pour cette méta-analyse en réseau du BMJ ; effectif possiblement erroné."
+R012;"HR 1,91–1,96 ; IC 95 % 1,20–3,13";"Semble mélanger les bornes de deux intervalles distincts (1,20–3,03 pour HR 1,91 ; 1,23–3,13 pour HR 1,96)."
+R071;"La fenêtre alimentaire a été estimée sur seulement 2 rappels de 24 heures (à ~2 semaines d'intervalle)";"Dans NHANES, le second rappel est en principe réalisé par téléphone 3 à 10 jours après le premier ; intervalle de ~2 semaines douteux."
+R133;"Une version évaluée par les pairs a ensuite été publiée fin 2025";"La publication (vol. 19, n° 7) paraît plutôt datée du milieu de 2025 (août selon d'autres réponses)."
+R133;"(résumé P192, Cher M. et Zhong V.W.)";"Nom d'auteur vraisemblablement erroné (Chen M.)."
+R160;"La méta-analyse du BMJ (juin 2025, 93 ECR)";"D'autres réponses citent 99 ECR (6 582 adultes) pour cette méta-analyse ; effectif possiblement erroné."
+R160;"Une revue 2025 sur les personnes âgées (≥ 60 ans)";"La même revue (fenêtres ≤ 10 h, +58 % de mortalité CV) est datée de 2026 (Nutrients) dans d'autres réponses ; date possiblement erronée."
+R166;"Plusieurs cohortes indépendantes retrouvent une relation non linéaire (en U)";"Les études citées (Cheng 2024, Mao 2025) reposent sur NHANES, comme l'étude principale : ce ne sont pas des cohortes indépendantes."
+R187;"~263 personnes dans le groupe <8 h selon les données du poster";"D'autres réponses citent 414 personnes dans le groupe < 8 h ; effectif possiblement erroné."
+R187;"la fenêtre < 8 h est statistiquement associée à une mortalité cardiovasculaire environ doublée à triplée";"Incohérent avec le HR 2,35 rapporté dans la même réponse : « triplée » excède l'estimation ponctuelle."

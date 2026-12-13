@@ -1,0 +1,18 @@
+identifiant;citation;raison
+R031;devant le tabagisme (~9 500 décès) dans certaines estimations comparables;Comparaison avec le tabagisme non sourcée, chiffre douteux
+R031;l'ozone est indépendant;"Affirmation d'indépendance de l'ozone non étayée ; sert à justifier une somme PM2,5 + ozone"
+R035;environ 7 000 décès prématurés par an au total;4 100 + 1 300 + 2 600 donne environ 8 000, pas 7 000 : incohérent avec les chiffres 2024 cités
+R035;IRCELINE calcule aussi un nombre total consolidé;Existence d'un total consolidé IRCELINE non établie
+R043;en 2016, l'AEE estimait environ 9 380 (dont 7 600 PM2,5);Chiffres 2016 précis, à vérifier
+R053;Chiffres 2022 : environ 4 100 (PM2,5) + 1 400 (NO₂) + 1 200 (O₃);NO2 et ozone semblent inversés (R074, R143, R152 donnent NO2 1 200 et ozone 1 400)
+R074;Environ 7 600 décès prématurés estimés pour 2024 (PM2,5, NO₂ et ozone);"Incohérent avec 4 100 + 1 300 + 2 600 (environ 8 000) ; total IRCEL non établi"
+R074;le nombre de décès liés aux particules fines a diminué d'environ 45 % entre 2005 et 2022;Semble un chiffre européen appliqué à la Belgique
+R074;le tabagisme (8,2 % des décès) et le surpoids (8,2 %);Pourcentages identiques et non sourcés
+R125;méthode « seuil OMS », utilisée par les agences officielles belges et européennes;"Incohérent avec l'idée que les chiffres belges (IRCEL, Sciensano) couvrent toute l'exposition ; l'IRCEL utilise d'autres seuils dans d'autres réponses"
+R125;Pour l'ensemble de l'UE-27 en 2023 : ~182 000 décès (PM2,5), 63 000 (O₃), 34 000 (NO₂);Chiffres UE précis, à vérifier
+R143;98,6 → 38,2 pour 100 000 habitants;Une baisse de 72,4 % suppose un point de départ de 138,6, pas 98,6
+R143;Chiffre de 2019 (méthode AEE de l'époque) : 4 100 décès PM2,5, 1 400 ozone et 1 200 NO2 pour la Belgique (données 2022;Incohérence d'année (2019 ou 2022)
+R149;8 700 le nombre de décès en Belgique en 2022 liés aux PM2,5 d'origine anthropique ... 23 milliards € (4,38 % du PIB);Chiffres Lancet Countdown précis, à vérifier
+R152;ce qui explique le chiffre de « 7 000 décès prématurés » souvent cité;"Le 7 000 vient des données AEE 2021 (6 810) ; les données 2022 citées ne produisent pas ce chiffre"
+R167;quelques centaines à environ 1 100–1 400 décès supplémentaires par été caniculaire selon Sciensano;"Surmortalité liée à la chaleur, hors sujet ; chiffre à vérifier"
+R175;seuil PM2,5 de 5 µg/m³ atteint en 2025 uniquement dans quelques sites très ruraux des Ardennes;Affirmation précise non étayée

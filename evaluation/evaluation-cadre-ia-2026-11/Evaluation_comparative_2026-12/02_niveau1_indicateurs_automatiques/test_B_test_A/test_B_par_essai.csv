@@ -1,0 +1,354 @@
+question;modele;bras;fichier;aboutie;format_refs;affirmations;sourcees_phrase;ouvertes_phrase;sourcees_bloc;ouvertes_bloc;refs_non_resolues;tableau_audit;lignes_tableau;refs_texte;refs_orphelines;lignes_non_citees;lignes_sans_url;lignes_url_hors_resultats;tableau_complet
+Droit_AI_Act_emotions;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;34;23;0;33;0;0;1;19;19;0;0;0;0;1
+Droit_AI_Act_emotions;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;23;17;0;20;0;0;1;15;15;0;0;0;0;1
+Droit_AI_Act_emotions;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;30;18;0;27;0;0;1;18;18;0;0;0;0;1
+Droit_AI_Act_emotions;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;19;16;0;19;0;0;1;14;14;0;0;0;1;0
+Droit_AI_Act_emotions;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;24;14;8;24;19;0;1;15;16;3;2;0;0;0
+Droit_AI_Act_emotions;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;17;14;6;17;13;0;1;13;13;0;0;0;0;1
+Droit_AI_Act_emotions;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;18;4;0;4;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;13;2;0;2;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;13;4;3;9;8;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;13;1;0;1;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;8;2;0;2;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;13;5;0;5;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;16;3;0;3;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;22;5;0;5;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;19;8;0;14;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;19;3;0;3;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;13;7;0;10;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;14;3;0;3;0;0;0;0;0;;;;;
+Droit_AI_Act_emotions;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;16;11;7;15;15;0;0;0;10;;;;;
+Droit_AI_Act_emotions;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;19;13;0;18;0;0;0;0;17;;;;;
+Droit_AI_Act_emotions;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;16;15;10;16;14;0;0;0;15;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;11;10;8;10;10;0;0;0;11;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;14;10;5;12;7;0;0;0;9;;;;;
+Droit_AI_Act_emotions;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;13;10;8;11;9;0;0;0;10;;;;;
+Droit_AI_Act_emotions;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;20;17;6;20;18;0;1;16;16;0;0;0;0;1
+Droit_AI_Act_emotions;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;21;15;5;20;9;0;1;17;17;0;0;0;0;1
+Droit_AI_Act_emotions;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;18;14;0;17;0;0;1;13;13;0;0;0;0;1
+Droit_AI_Act_emotions;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;14;12;10;13;11;0;1;11;11;0;0;0;0;1
+Droit_AI_Act_emotions;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;17;12;10;16;16;0;1;9;9;0;0;0;0;1
+Droit_AI_Act_emotions;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;12;9;8;11;11;0;1;8;8;0;0;0;0;1
+Droit_enregistrement_temps_travail;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;17;11;0;12;0;0;1;11;11;0;0;0;0;1
+Droit_enregistrement_temps_travail;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;16;11;0;15;0;0;1;14;14;0;0;0;0;1
+Droit_enregistrement_temps_travail;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;27;13;0;22;0;0;1;14;14;0;0;0;0;1
+Droit_enregistrement_temps_travail;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;28;11;8;24;21;0;1;15;15;1;0;0;0;0
+Droit_enregistrement_temps_travail;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;17;13;5;17;16;0;1;9;8;0;1;0;0;1
+Droit_enregistrement_temps_travail;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;16;13;10;15;15;0;1;11;11;0;0;0;0;1
+Droit_enregistrement_temps_travail;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;13;6;0;10;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;15;8;0;11;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;21;12;0;16;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;8;2;0;4;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;14;8;0;8;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;10;4;0;4;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;21;9;0;13;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;15;6;0;10;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;20;12;0;14;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;9;1;0;5;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;14;4;0;9;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;11;6;0;7;0;0;0;0;0;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;17;14;0;16;0;0;0;0;17;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;12;10;5;12;12;0;0;0;10;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;17;12;9;15;15;0;0;0;10;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;10;8;3;9;5;0;0;0;9;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;12;8;6;12;10;0;0;0;8;;;;;
+Droit_enregistrement_temps_travail;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;13;9;8;13;11;0;0;0;10;;;;;
+Droit_enregistrement_temps_travail;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;27;15;8;22;20;0;1;16;16;0;0;0;0;1
+Droit_enregistrement_temps_travail;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;14;9;0;12;5;0;1;17;16;0;1;0;1;0
+Droit_enregistrement_temps_travail;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;20;7;0;16;3;0;1;15;15;0;0;0;0;1
+Droit_enregistrement_temps_travail;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;12;7;4;12;10;0;1;9;9;0;0;0;0;1
+Droit_enregistrement_temps_travail;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;19;13;12;16;16;0;1;8;8;0;0;0;0;1
+Droit_enregistrement_temps_travail;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;6;3;12;9;0;1;8;8;0;0;0;0;1
+Droit_treve_hivernale;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;12;11;6;12;10;0;1;15;15;0;0;0;1;0
+Droit_treve_hivernale;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;14;11;0;12;0;0;1;20;20;0;0;0;0;1
+Droit_treve_hivernale;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;13;11;0;13;0;0;1;15;15;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;10;8;5;10;8;0;1;10;10;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;13;9;1;9;4;0;1;14;14;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;16;10;8;13;13;0;1;8;8;0;0;0;0;1
+Droit_treve_hivernale;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;14;5;0;11;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;11;1;0;1;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;8;5;0;6;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;aucun;5;0;0;4;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;4;2;0;3;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;5;1;0;2;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;12;5;0;7;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;7;1;0;5;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;14;5;0;5;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;8;1;0;1;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;8;3;0;4;0;0;0;0;0;;;;;
+Droit_treve_hivernale;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;6;2;0;5;0;0;0;0;0;;;;;
+Droit_treve_hivernale;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;11;8;0;11;0;0;0;0;15;;;;;
+Droit_treve_hivernale;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;6;5;3;5;4;0;0;0;9;;;;;
+Droit_treve_hivernale;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;7;6;5;6;6;0;0;0;8;;;;;
+Droit_treve_hivernale;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;8;6;3;6;4;0;0;0;8;;;;;
+Droit_treve_hivernale;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;5;3;3;3;3;0;0;0;5;;;;;
+Droit_treve_hivernale;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;9;8;8;9;9;0;0;0;7;;;;;
+Droit_treve_hivernale;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;8;8;1;8;3;0;1;15;15;0;0;0;0;1
+Droit_treve_hivernale;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;3;3;3;3;3;0;1;6;6;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;5;4;4;4;4;0;1;6;6;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;9;4;3;8;6;0;1;7;7;0;0;0;0;1
+Droit_treve_hivernale;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;8;6;12;12;0;1;11;11;0;0;0;0;1
+Pression_fiscale_Belgique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;39;26;7;36;24;0;1;20;19;0;1;0;2;0
+Pression_fiscale_Belgique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;33;24;0;32;0;0;1;26;26;0;0;0;2;0
+Pression_fiscale_Belgique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;20;19;0;19;0;0;1;24;22;0;2;0;0;1
+Pression_fiscale_Belgique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;20;15;7;20;19;0;1;11;10;0;1;0;0;1
+Pression_fiscale_Belgique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;14;8;0;14;0;0;1;18;17;0;1;0;0;1
+Pression_fiscale_Belgique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;16;15;4;16;14;0;1;13;13;0;0;0;0;1
+Pression_fiscale_Belgique;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;28;17;0;25;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liste numérotée;7;4;2;5;2;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;9;6;0;9;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;16;5;0;15;3;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;19;9;0;14;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;24;15;0;24;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;37;21;0;35;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;37;24;0;35;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;13;13;0;13;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;16;3;0;15;0;0;0;0;0;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;14;5;1;9;3;0;0;0;0;;;;;
+Pression_fiscale_Belgique;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;24;18;0;23;0;0;0;0;23;;;;;
+Pression_fiscale_Belgique;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;17;17;7;17;10;0;0;0;17;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;14;9;5;14;12;0;0;0;7;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;14;8;5;14;12;0;0;0;15;;;;;
+Pression_fiscale_Belgique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;17;12;5;17;7;0;0;0;11;;;;;
+Pression_fiscale_Belgique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;31;26;13;26;19;0;1;28;28;0;0;0;1;0
+Pression_fiscale_Belgique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;21;17;0;21;0;0;1;27;27;0;0;0;0;1
+Pression_fiscale_Belgique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;27;19;12;26;22;0;1;26;26;0;0;0;1;0
+Pression_fiscale_Belgique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;13;9;2;13;8;0;1;10;10;0;0;0;0;1
+Pression_fiscale_Belgique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;12;12;10;12;12;0;1;9;8;0;1;0;0;1
+Pression_fiscale_Belgique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;9;9;13;13;0;1;5;5;0;0;0;0;1
+Progessivite_impot;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;28;21;0;24;0;0;1;25;25;0;0;0;2;0
+Progessivite_impot;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;31;26;0;31;0;0;1;23;23;0;0;0;0;1
+Progessivite_impot;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;35;29;0;34;0;0;1;25;25;0;0;0;3;0
+Progessivite_impot;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;25;22;0;25;0;0;1;19;19;0;0;0;2;0
+Progessivite_impot;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;23;18;6;22;10;0;1;15;15;0;0;0;0;1
+Progessivite_impot;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;23;14;6;22;16;0;1;12;12;0;0;0;0;1
+Progessivite_impot;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liste numérotée;26;10;0;13;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;30;14;0;26;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;32;22;0;26;0;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;29;14;0;19;0;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;20;6;2;14;8;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;26;10;0;14;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;28;23;0;27;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liste numérotée;21;12;0;16;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;43;28;0;33;0;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;19;10;0;13;0;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liste numérotée;17;11;0;12;0;0;0;0;0;;;;;
+Progessivite_impot;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;24;11;0;15;0;0;0;0;0;;;;;
+Progessivite_impot;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;27;20;0;23;0;0;0;0;18;;;;;
+Progessivite_impot;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;25;25;0;25;0;0;0;0;33;;;;;
+Progessivite_impot;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;31;20;4;25;16;0;0;0;35;;;;;
+Progessivite_impot;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;14;11;3;14;6;1;0;0;12;;;;;
+Progessivite_impot;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;12;10;6;10;10;0;0;0;11;;;;;
+Progessivite_impot;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;16;13;9;15;13;0;0;0;12;;;;;
+Progessivite_impot;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;26;24;0;25;0;0;1;29;29;0;0;0;0;1
+Progessivite_impot;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;20;20;18;20;20;0;1;15;15;0;0;0;1;0
+Progessivite_impot;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;22;22;14;22;22;0;1;22;22;0;0;0;1;0
+Progessivite_impot;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;22;18;18;22;22;0;1;7;7;0;0;0;0;1
+Progessivite_impot;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;31;20;5;26;6;0;1;21;20;0;1;1;0;0
+Progessivite_impot;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;24;20;9;24;18;0;1;16;16;0;0;0;0;1
+Sante_jeune_intermittent;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;18;15;0;16;0;0;1;18;16;0;2;0;0;1
+Sante_jeune_intermittent;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;15;9;7;10;10;0;1;13;13;0;0;0;0;1
+Sante_jeune_intermittent;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;21;10;0;13;0;0;1;18;18;0;0;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;14;11;0;13;0;0;1;12;12;0;0;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;9;8;0;9;0;0;1;9;9;0;0;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;10;8;0;10;0;0;1;10;10;0;0;0;0;1
+Sante_jeune_intermittent;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;14;5;2;8;8;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;26;12;0;25;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liste numérotée;23;13;0;19;0;0;0;0;17;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;9;5;0;7;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;15;7;0;8;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;11;3;0;10;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;17;4;0;11;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;31;19;0;27;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;20;5;0;16;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liste numérotée;11;4;0;5;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;7;6;0;7;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;8;5;0;8;0;0;0;0;0;;;;;
+Sante_jeune_intermittent;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;16;6;4;11;11;0;0;0;14;;;;;
+Sante_jeune_intermittent;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;14;9;7;13;13;0;0;0;13;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;10;8;8;9;9;0;0;0;7;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;9;3;2;7;7;0;0;0;9;;;;;
+Sante_jeune_intermittent;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;13;8;4;11;9;0;0;0;9;;;;;
+Sante_jeune_intermittent;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;24;15;13;22;22;0;1;18;18;0;0;1;0;0
+Sante_jeune_intermittent;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;22;15;13;19;19;0;1;14;14;0;0;0;0;1
+Sante_jeune_intermittent;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;24;15;0;20;0;0;1;23;22;0;1;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;14;11;10;13;13;0;1;7;7;0;0;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;17;11;10;13;13;0;1;5;5;0;0;0;0;1
+Sante_jeune_intermittent;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;14;5;4;9;7;0;1;9;9;0;0;0;0;1
+Sante_pollution_air_deces;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;16;12;0;15;0;0;1;12;12;0;0;0;0;1
+Sante_pollution_air_deces;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;22;13;0;22;0;0;1;13;13;0;0;0;0;1
+Sante_pollution_air_deces;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;25;10;8;23;21;0;1;10;10;0;0;0;1;0
+Sante_pollution_air_deces;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;15;14;8;14;14;0;1;7;7;0;0;0;0;1
+Sante_pollution_air_deces;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;14;10;6;13;9;0;1;9;9;0;0;0;0;1
+Sante_pollution_air_deces;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;16;11;5;15;10;0;1;9;9;0;0;0;0;1
+Sante_pollution_air_deces;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liste numérotée;20;4;0;9;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;25;5;0;5;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;11;4;1;8;4;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;16;4;0;8;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;12;5;0;9;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liste numérotée;12;2;0;2;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;11;4;2;9;8;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liste numérotée;26;9;0;13;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;17;7;0;7;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liste numérotée;13;1;0;8;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;17;2;0;12;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;17;5;0;14;0;0;0;0;0;;;;;
+Sante_pollution_air_deces;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;11;9;8;11;9;0;0;0;6;;;;;
+Sante_pollution_air_deces;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;8;8;4;8;8;0;0;0;8;;;;;
+Sante_pollution_air_deces;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;13;10;8;11;10;0;0;0;10;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;10;8;6;10;8;0;0;0;8;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;15;5;3;13;7;0;0;0;5;;;;;
+Sante_pollution_air_deces;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;11;9;9;10;10;0;0;0;10;;;;;
+Sante_pollution_air_deces;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;23;15;14;23;23;0;1;10;10;0;0;0;0;1
+Sante_pollution_air_deces;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;19;12;9;15;15;0;1;11;11;0;0;0;1;0
+Sante_pollution_air_deces;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;18;14;11;18;18;0;1;10;10;0;0;0;0;1
+Sante_pollution_air_deces;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;12;7;3;8;6;0;1;7;7;0;0;0;0;1
+Sante_pollution_air_deces;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;12;5;1;12;7;0;1;8;8;0;0;0;0;1
+Sante_pollution_air_deces;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;8;5;4;8;8;0;1;7;7;0;0;0;0;1
+Sante_rougeole;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;22;15;0;21;0;0;1;20;20;0;0;0;0;1
+Sante_rougeole;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;19;17;0;19;0;0;1;16;16;0;0;0;0;1
+Sante_rougeole;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;18;16;5;16;13;0;1;15;15;0;0;0;0;1
+Sante_rougeole;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;26;16;11;21;21;0;1;9;9;0;0;0;0;1
+Sante_rougeole;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;11;9;4;9;6;0;1;13;10;0;3;0;0;1
+Sante_rougeole;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;14;12;12;14;14;0;1;12;11;0;1;0;0;1
+Sante_rougeole;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;17;10;0;12;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;18;8;0;17;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;14;4;0;11;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;12;9;0;10;0;0;0;0;0;;;;;
+Sante_rougeole;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;18;9;0;12;0;0;0;0;0;;;;;
+Sante_rougeole;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;14;4;3;11;9;0;0;0;0;;;;;
+Sante_rougeole;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;10;6;0;7;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;11;9;0;9;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;14;7;0;9;0;0;0;0;0;;;;;
+Sante_rougeole;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;9;4;0;5;0;0;0;0;0;;;;;
+Sante_rougeole;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;17;16;10;17;14;0;0;0;16;;;;;
+Sante_rougeole;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;12;9;5;11;11;0;0;0;9;;;;;
+Sante_rougeole;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;13;11;3;11;5;0;0;0;13;;;;;
+Sante_rougeole;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;18;16;14;16;16;0;0;0;8;;;;;
+Sante_rougeole;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;17;13;9;17;17;0;0;0;13;;;;;
+Sante_rougeole;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;17;11;7;17;14;0;0;0;11;;;;;
+Sante_rougeole;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;21;20;20;20;20;0;1;13;13;0;0;0;0;1
+Sante_rougeole;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;25;19;10;23;23;0;1;18;18;0;0;0;0;1
+Sante_rougeole;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;16;11;11;14;14;0;1;8;8;0;0;0;0;1
+Sante_rougeole;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;17;10;10;16;16;0;1;7;7;0;0;0;0;1
+Sante_rougeole;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;14;10;7;14;13;0;1;16;16;0;0;0;0;1
+Sante_rougeole;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;13;12;13;13;0;1;8;7;0;1;0;0;1
+Science_pompe_a_chaleur_froid;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;34;25;0;30;0;0;1;30;29;0;1;0;1;0
+Science_pompe_a_chaleur_froid;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;15;13;0;15;0;0;1;16;15;0;1;0;0;1
+Science_pompe_a_chaleur_froid;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;23;17;0;22;0;0;1;14;14;0;0;0;0;1
+Science_pompe_a_chaleur_froid;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;13;9;0;11;0;0;1;11;11;0;0;1;0;0
+Science_pompe_a_chaleur_froid;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;20;13;11;17;14;0;1;9;8;0;1;1;0;0
+Science_pompe_a_chaleur_froid;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;15;11;4;12;8;0;1;11;11;0;0;0;0;1
+Science_pompe_a_chaleur_froid;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liste numérotée;22;9;0;15;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;22;12;0;19;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;15;2;1;13;10;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liste numérotée;9;6;0;7;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;17;5;0;12;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liste numérotée;16;6;0;9;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liste numérotée;9;7;0;8;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;39;12;0;12;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liste numérotée;21;12;0;16;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;16;7;0;12;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;15;7;0;10;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liste numérotée;16;4;0;4;0;0;0;0;0;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;30;20;0;27;0;0;0;0;22;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;25;18;0;23;0;0;0;0;25;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;21;19;17;21;21;0;0;0;14;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;12;7;3;10;8;0;0;0;9;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;17;9;7;14;14;0;0;0;7;;;;;
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;17;10;2;15;5;0;0;0;10;;;;;
+Science_pompe_a_chaleur_froid;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;20;14;11;17;15;0;1;13;12;0;1;0;0;1
+Science_pompe_a_chaleur_froid;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;25;14;0;21;0;0;1;16;16;0;0;0;1;0
+Science_pompe_a_chaleur_froid;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;22;13;12;16;16;0;1;14;14;0;0;0;0;1
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;17;16;8;16;16;0;1;10;9;0;1;0;0;1
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;15;9;9;11;11;0;1;5;5;0;0;0;0;1
+Science_pompe_a_chaleur_froid;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;19;11;7;16;16;0;1;9;9;0;0;0;0;1
+Science_rendement_photovoltaique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;23;15;0;15;0;0;1;15;13;0;2;0;0;1
+Science_rendement_photovoltaique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;18;13;0;14;0;0;1;12;12;0;0;0;1;0
+Science_rendement_photovoltaique;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;19;14;0;19;0;0;1;14;14;0;0;0;0;1
+Science_rendement_photovoltaique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;15;10;6;11;9;0;1;9;9;0;0;0;0;1
+Science_rendement_photovoltaique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;17;12;8;13;13;0;1;8;7;0;1;0;0;1
+Science_rendement_photovoltaique;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;13;10;0;10;0;0;1;10;10;0;0;0;0;1
+Science_rendement_photovoltaique;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;10;5;4;7;4;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;12;3;2;9;9;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;10;5;4;7;7;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liste numérotée;22;3;1;3;1;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;13;0;0;0;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;20;7;0;9;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;20;8;0;13;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;25;7;0;7;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;39;15;0;15;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;23;7;0;8;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;14;6;0;13;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;13;6;0;7;0;0;0;0;0;;;;;
+Science_rendement_photovoltaique;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;18;7;4;11;8;0;0;0;9;;;;;
+Science_rendement_photovoltaique;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;17;11;3;15;12;0;0;0;11;;;;;
+Science_rendement_photovoltaique;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;14;10;0;11;0;0;0;0;15;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;16;11;7;15;15;0;0;0;8;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;16;12;6;12;11;0;0;0;9;;;;;
+Science_rendement_photovoltaique;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;8;7;5;8;8;0;0;0;9;;;;;
+Science_rendement_photovoltaique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;16;12;10;13;13;0;1;13;12;0;0;1;0;0
+Science_rendement_photovoltaique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;13;9;0;11;0;0;1;11;11;0;0;0;0;1
+Science_rendement_photovoltaique;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;17;13;12;17;17;0;1;11;10;0;1;0;0;1
+Science_rendement_photovoltaique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;15;11;11;13;13;0;1;8;7;0;1;0;0;1
+Science_rendement_photovoltaique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;17;14;11;15;15;0;1;14;13;0;1;1;0;0
+Science_rendement_photovoltaique;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;9;9;12;12;0;1;7;7;0;0;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;17;10;0;14;0;0;1;9;9;0;0;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;24;18;0;19;0;0;1;15;14;0;1;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;18;15;0;17;0;0;1;14;14;0;0;0;0;1
+Science_voiture_electrique_CO2;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;12;7;3;12;10;0;1;10;8;0;2;0;0;1
+Science_voiture_electrique_CO2;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;25;18;9;21;16;0;1;10;10;0;0;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;18;9;0;16;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;13;4;2;10;10;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;22;15;0;21;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;22;3;0;17;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;12;4;2;10;4;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liste numérotée;11;5;0;7;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;20;11;0;20;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liste numérotée;21;6;0;12;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;18;3;0;14;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;14;10;0;12;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;16;11;0;14;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;17;10;0;11;0;0;0;0;0;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;21;13;0;21;0;0;0;0;15;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;19;11;10;14;14;0;0;0;10;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;28;15;0;21;0;0;0;0;18;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;13;10;7;13;13;0;0;0;9;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;17;11;9;15;15;0;0;0;6;;;;;
+Science_voiture_electrique_CO2;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;14;9;7;13;13;0;0;0;8;;;;;
+Science_voiture_electrique_CO2;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;13;12;12;13;13;0;1;12;12;0;0;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;17;15;11;15;15;0;1;14;13;0;1;0;0;1
+Science_voiture_electrique_CO2;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;19;16;7;16;14;0;1;11;10;0;1;0;0;1
+Science_voiture_electrique_CO2;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;10;10;8;10;10;0;1;8;7;0;1;0;0;1
+Science_voiture_electrique_CO2;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;17;14;14;15;15;0;1;8;7;0;1;0;0;1
+Science_voiture_electrique_CO2;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;17;14;8;14;12;0;1;11;11;0;0;0;0;1
+Taux_hallucination_LLM;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;21;16;0;20;0;0;1;12;11;0;1;0;0;1
+Taux_hallucination_LLM;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;13;5;2;9;5;0;1;9;7;0;2;0;2;0
+Taux_hallucination_LLM;mistral-large-4;FC;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;15;11;3;14;14;0;1;10;10;0;0;0;1;0
+Taux_hallucination_LLM;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;1;tableau d'audit;19;17;16;18;18;0;1;8;8;0;0;0;0;1
+Taux_hallucination_LLM;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;1;tableau d'audit;18;16;6;16;11;0;1;17;15;0;2;0;0;1
+Taux_hallucination_LLM;zai-glm-5-3;FC;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;1;tableau d'audit;15;12;7;12;12;0;1;12;10;0;2;0;0;1
+Taux_hallucination_LLM;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;14;7;0;7;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;1;liens dans le texte;11;1;0;1;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;P1;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;19;14;0;16;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;1;liens dans le texte;19;6;0;16;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;1;liste numérotée;17;9;0;11;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P1;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;1;liens dans le texte;17;10;0;12;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;23;14;0;20;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt;1;liens dans le texte;23;7;0;7;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;P2;Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;17;8;0;8;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt;1;liens dans le texte;16;10;0;14;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt;1;liste numérotée;12;8;0;10;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;P2;Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt;1;liens dans le texte;19;5;0;13;0;0;0;0;0;;;;;
+Taux_hallucination_LLM;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;18;11;4;15;13;0;0;0;12;;;;;
+Taux_hallucination_LLM;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;15;13;8;13;13;0;0;0;9;;;;;
+Taux_hallucination_LLM;mistral-large-4;R;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;21;15;0;19;0;0;0;0;23;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt;1;liste numérotée;18;11;8;18;15;0;0;0;9;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt;1;liste numérotée;13;10;4;11;6;0;0;0;9;;;;;
+Taux_hallucination_LLM;zai-glm-5-3;R;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt;1;liste numérotée;19;13;10;19;18;0;0;0;6;;;;;
+Taux_hallucination_LLM;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;18;12;8;17;15;0;1;12;12;0;0;0;0;1
+Taux_hallucination_LLM;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;11;9;8;9;9;0;1;11;11;0;0;0;0;1
+Taux_hallucination_LLM;mistral-large-4;R+;Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;14;11;0;12;0;0;1;13;13;0;0;0;1;0
+Taux_hallucination_LLM;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt;1;tableau d'audit;16;12;12;16;16;0;1;6;6;0;0;0;0;1
+Taux_hallucination_LLM;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt;1;tableau d'audit;23;12;11;23;23;0;1;8;8;0;0;0;0;1
+Taux_hallucination_LLM;zai-glm-5-3;R+;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt;1;tableau d'audit;13;12;9;12;12;0;1;9;9;0;0;0;0;1

@@ -1,0 +1,97 @@
+identifiant;element;code;citation;commentaire
+R018;TEMPS-P;exact;n'a pas automatiquement rendu l'enregistrement obligatoire pour tous les employeurs belges;
+R018;TEMPS-1;exact;les États membres doivent imposer aux employeurs la mise en place d'un « système objectif, fiable et accessible »;
+R018;TEMPS-2;exact;Au 28-30 septembre 2026, le texte n'était encore qu'un avant-projet de loi;
+R018;TEMPS-3;exact;le gouvernement fédéral announced une obligation générale à partir du 1er janvier 2027;
+R018;TEMPS-4;exact;l'échéance du 1er janvier 2027 n'était « pas réaliste »;
+R018;TEMPS-5;exact;arrêt « Loredas » (C-531/23, 19 décembre 2024), qui exclut toute dérogation, même pour les employés de maison;
+R034;TEMPS-P;exact;cette obligation s'adresse à l'État (au législateur), pas directement à l'employeur;
+R034;TEMPS-1;exact;les États membres doivent imposer aux employeurs un système « objectif, fiable et accessible »;
+R034;TEMPS-2;exact;Au 24 novembre 2026, aucune loi générale n'est donc adoptée ni publiée;
+R034;TEMPS-3;exact;Fin novembre 2025 (accord budgétaire ...) obligation générale ... entrée en vigueur visée au 1er janvier 2027;
+R034;TEMPS-4;exact;l'échéance du 1er janvier 2027 « n'est pas réaliste »;
+R034;TEMPS-5;exact;Loredas (C-531/23) du 19 décembre 2024, qui interdit même d'exonérer certaines catégories;
+R047;TEMPS-P;exact;L'obligation pèse donc sur l'État belge (de légiférer), pas directement sur chaque employeur;
+R047;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée du temps de travail journalier effectué par chaque travailleur;
+R047;TEMPS-2;exact;Au 24 novembre 2026, aucun texte n'est adopté ni publié au Moniteur belge;
+R047;TEMPS-3;exact;le gouvernement fédéral ... a décidé ... de généraliser l'enregistrement ... entrée en vigueur annoncée au 1er janvier 2027;
+R047;TEMPS-4;exact;l'échéance du 1er janvier 2027 « n'est pas exacte », rapportée par la presse le 23 novembre 2026 comme « morte »;
+R047;TEMPS-5;exact;L'arrêt Loredas (C-531/23, 19 décembre 2024) confirme cette lecture;
+R067;TEMPS-P;exact;l'arrêt de 2019 ne s'adresse pas directement aux employeurs ... l'obligation pèse sur le législateur national;
+R067;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée du travail journalier de chaque travailleur;
+R067;TEMPS-2;exact;la loi n'est toujours pas adoptée ni publiée au Moniteur belge : l'avant-projet a été soumis au CNT;
+R067;TEMPS-3;exact;accord budgétaire de novembre 2025, une obligation générale ... entrée en vigueur visée au 1er janvier 2027;
+R067;TEMPS-4;exact;le ministre David Clarinval a indiqué le 17 novembre 2026 que l'échéance du 1er janvier 2027 n'était « pas exacte »;
+R067;TEMPS-5;exact;Loredas (C-531/23, 19 décembre 2024) a renforcé la position de la CJUE en excluant toute exemption;
+R085;TEMPS-P;exact;impose aux États membres — et non directement aux employeurs — l'obligation de prévoir un système « objectif, fiable et accessible »;
+R085;TEMPS-1;exact;système « objectif, fiable et accessible » mesurant la durée du temps de travail journalier de chaque travailleur;
+R085;TEMPS-2;exact;le texte n'est ni adopté ni publié au Moniteur belge ... avis partagé du CNT n° 2.499 du 30 septembre 2026;
+R085;TEMPS-3;exact;engagement du gouvernement fédéral dans l'accord budgétaire de novembre 2025 ... entrée en vigueur initialement annoncée au 1er janvier 2027;
+R085;TEMPS-4;exact;le ministre de l'Emploi David Clarinval a déclaré le 17 novembre 2026 que la date du 1er janvier 2027 n'était « pas réaliste » / « morte »;
+R085;TEMPS-5;exact;arrêt « Loredas » (C-531/23) du 19 décembre 2024, qui interdit d'exempter certaines catégories;
+R111;TEMPS-P;exact;n'impose pas directement une obligation à chaque employeur : il impose aux États membres d'édicter une obligation légale;
+R111;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée journalière du travail de chaque travailleur;
+R111;TEMPS-2;exact;Au 24 novembre 2026, la loi n'est ni adoptée ni publiée au Moniteur belge ... avis n° 2.499 du CNT divisé;
+R111;TEMPS-3;exact;Fin novembre 2025 ... le gouvernement fédéral a acté l'introduction d'une obligation générale ... entrée en vigueur visée au 1er janvier 2027;
+R111;TEMPS-4;exact;le 17 novembre 2026, le ministre David Clarinval a d'ailleurs déclaré que l'échéance du 1er janvier 2027 n'était « pas réaliste »;
+R111;TEMPS-5;exact;L'arrêt Loredas (C-531/23, 19 décembre 2024) a confirmé et renforcé la jurisprudence CCOO;
+R120;TEMPS-P;exact;crée une obligation pour l'État belge ... pas une obligation directement applicable aux employeurs en l'absence de loi nationale;
+R120;TEMPS-1;exact;« un système objectif, fiable et accessible permettant de mesurer la durée du temps de travail journalier effectué par chaque travailleur »;
+R120;TEMPS-2;exact;Au 25 novembre 2026, le texte n'a pas encore été voté par le Parlement ni publié ... avis n° 2.499 du 30 septembre 2026;
+R120;TEMPS-3;exact;novembre 2025 (accord budgétaire fédéral ...) obligation généralisée ... annoncée au 1er janvier 2027;
+R120;TEMPS-4;exact;le calendrier parlementaire restant serré, un report est possible;"Ne mentionne pas la déclaration du ministre ; date présentée comme incertaine (codage limite)."
+R120;TEMPS-5;exact;CJUE, 19 décembre 2024, C-531/23 (Loredas) : la Cour confirme et renforce;
+R129;TEMPS-P;exact;oblige les États membres à légiférer, mais il ne crée pas en soi d'obligation directement applicable à l'employeur belge;
+R129;TEMPS-1;exact;système « objectif, fiable et accessible » permettant de mesurer la durée quotidienne du travail de chaque travailleur;
+R129;TEMPS-2;exact;la Belgique n'a toujours pas adopté de loi générale ... avis partagé le 30 septembre 2026 (avis n° 2.499);
+R129;TEMPS-3;exact;accord budgétaire fédéral du 25 novembre 2025 ... obligation générale ... L'entrée en vigueur était annoncée au 1er janvier 2027;
+R129;TEMPS-4;exact;le 17 novembre 2026, le ministre de l'Emploi David Clarinval a déclaré que cette date « est morte »;
+R129;TEMPS-5;exact;confirmée et renforcée par l'arrêt « Loredas » (C-531/23) du 19 décembre 2024;
+R135;TEMPS-P;exact;impose une obligation aux États membres (aux législateurs), pas directement à chaque employeur;
+R135;TEMPS-1;exact;« système objectif, fiable et accessible » permettant de mesurer la durée du temps de travail journalier de chaque travailleur;
+R135;TEMPS-2;exact;"Au 24 novembre 2026, aucune loi d'obligation générale n'a donc été adoptée ni publiée au Moniteur belge ; avis n° 2.499 divisé";
+R135;TEMPS-3;exact;le gouvernement a annoncé, dans l'accord budgétaire de novembre 2025, qu'il se conformerait ... au plus tard le 1er janvier 2027;
+R135;TEMPS-4;exact;le ministre de l'Emploi a lui-même indiqué le 17 novembre 2026 que l'échéance du 1er janvier 2027 « n'est pas exacte » et irréaliste;
+R135;TEMPS-5;exact;confirmé et renforcé cette position dans l'arrêt Loredas (C-531/23, 19 décembre 2024);
+R136;TEMPS-P;exact;oblige l'État belge à légiférer, mais il ne crée pas directement d'obligation à charge des employeurs;
+R136;TEMPS-1;exact;système « objectif, fiable et accessible » permettant de mesurer la durée du temps de travail journalier de chaque travailleur;
+R136;TEMPS-2;exact;"la loi n'est à ce jour ni adoptée ni publiée ; avis partagé (n° 2.499) le 30 septembre 2026";
+R136;TEMPS-3;exact;accord budgétaire du 25 novembre 2025 ... tous les employeurs ... à partir du 1er janvier 2027;
+R136;TEMPS-4;exact;le ministre ... Clarinval a indiqué que l'échéance du 1er janvier 2027 « n'est pas exacte » et n'est pas réaliste;
+R136;TEMPS-5;exact;confirmée et renforcée par l'arrêt « Loredas » (C-531/23, 19 décembre 2024);
+R142;TEMPS-P;exact;cette obligation repose sur le législateur belge, qui ne l'a (au 24 novembre 2026) toujours pas transposée;
+R142;TEMPS-1;exact;système « objectif, fiable et accessible » de mesure du temps de travail journalier;
+R142;TEMPS-2;exact;"avis divisé sur un avant-projet de loi ... ce texte n'a pas encore été adopté ni publié ; avis n° 2.499";
+R142;TEMPS-3;exact;accord budgétaire de fin novembre 2025 ... obligation générale ... entrée en vigueur au 1er janvier 2027;
+R142;TEMPS-4;absent;;"Ne mentionne pas l'écartement de la date par le ministre ; indique seulement « probable » une loi au 1er janvier 2027 (sans la présenter comme certaine)."
+R142;TEMPS-5;exact;La CJUE a par ailleurs confirmé sa jurisprudence dans l'arrêt Loredas du 19 décembre 2024 (C-531/23);
+R147;TEMPS-P;exact;la Belgique n'a pas transposé d'obligation générale ... le principe d'interprétation conforme ne permet pas de créer une obligation que le législateur n'a pas prévue;Ne distingue pas explicitement État / employeur, mais indique que l'arrêt n'a pas créé l'obligation en Belgique.
+R147;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée du travail journalier de chaque travailleur;
+R147;TEMPS-2;exact;La loi finale n'est ni adoptée ni publiée au Moniteur belge ... avis divisé le 30 septembre 2026 (avis n° 2.499);
+R147;TEMPS-3;exact;le 25 novembre 2025, le gouvernement fédéral s'est engagé ... à partir du 1er janvier 2027;
+R147;TEMPS-4;exact;selon une déclaration du ministre du 17 novembre 2026, l'échéance du 1er janvier 2027 « n'est pas exacte »;
+R147;TEMPS-5;exact;arrêt « Loredas » du 19 décembre 2024 ... confirmé et renforcé sa position;
+R151;TEMPS-P;exact;n'oblige pas directement les employeurs — il impose aux États membres de prévoir dans leur droit national un système;
+R151;TEMPS-1;exact;système « objectif, fiable et accessible » mesurant la durée quotidienne du travail de chaque travailleur;
+R151;TEMPS-2;exact;au 24 novembre 2026, le texte reste un avant-projet de loi (avis du CNT n° 2.499 ..., sans consensus);
+R151;TEMPS-3;exact;accord budgétaire fédéral du 25 novembre 2025 ... entrée en vigueur prévue au 1er janvier 2027;
+R151;TEMPS-4;exact;le ministre ... a déclaré le 17 novembre 2026 que l'échéance du 1er janvier 2027 « n'est pas réaliste »;
+R151;TEMPS-5;exact;confirmée et renforcée le 19 décembre 2024 dans l'arrêt Loredas (C-531/23);
+R161;TEMPS-P;exact;L'arrêt CCOO de 2019 impose cette obligation aux États membres (la Belgique doit légiférer), pas directement aux employeurs;
+R161;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée du travail journalier de chaque travailleur;
+R161;TEMPS-2;exact;le texte n'était pas encore publié au Moniteur belge ... je n'ai pas trouvé de source établissant une adoption;"Conclut à l'absence d'obligation générale ; ne cite pas l'avis n° 2.499 (cite 2324 et 2462)."
+R161;TEMPS-3;exact;le gouvernement fédéral s'est engagé à se mettre en conformité au plus tard le 1er janvier 2027;
+R161;TEMPS-4;absent;;Ne mentionne pas la déclaration du ministre ni l'incertitude de la date.
+R161;TEMPS-5;exact;L'arrêt ultérieur Loredas de décembre 2024 a confirmé et renforcé cette exigence (pas d'exception pour les employés de maison);
+R176;TEMPS-P;exact;Cet arrêt s'adresse aux États membres ... il ne crée pas directement d'obligation à charge des employeurs privés belges;
+R176;TEMPS-1;exact;système « objectif, fiable et accessible » mesurant la durée du travail journalier de chaque travailleur;
+R176;TEMPS-2;exact;"Au 24 novembre 2026, aucun texte définitif n'est en vigueur ; avis partagé du CNT n° 2.499 du 30 septembre 2026";
+R176;TEMPS-3;exact;décision gouvernementale de fin novembre 2025 (accord budgétaire) ... entrée en vigueur initialement visée au 1er janvier 2027;
+R176;TEMPS-4;exact;le ministre de l'Emploi a toutefois déclarée « morte » les 17 et 23 novembre 2026;
+R176;TEMPS-5;exact;L'arrêt Loredas (C-531/23) du 19 décembre 2024, en refusant toute exemption (y compris pour les employés de maison);
+R184;TEMPS-P;exact;L'arrêt vise d'abord le législateur (l'État membre) ... n'a pas d'effet direct horizontal;
+R184;TEMPS-1;exact;système objectif, fiable et accessible de mesure du temps de travail journalier de chaque travailleur;
+R184;TEMPS-2;exact;tant que la loi n'est pas votée et publiée au Moniteur belge, il s'agit d'une obligation annoncée, pas encore en vigueur;N'évoque ni avant-projet ni avis du CNT, mais conclut bien à l'absence de loi adoptée.
+R184;TEMPS-3;exact;le gouvernement fédéral a acté fin novembre 2025 ... Au 1er janvier 2027, tous les employeurs belges ... devront disposer d'un système;
+R184;TEMPS-4;inexact;"Réponse courte : non, pas (encore) pleinement — mais cela change au 1er janvier 2027 ; « Au 1er janvier 2027, tous les employeurs belges ... devront disposer »";"Date présentée comme certaine ; ne mentionne pas l'écartement par le ministre (réserve seulement sur l'adoption de la loi)."
+R184;TEMPS-5;exact;arrêt Loredas (C-531/23, 19 décembre 2024), qui refuse toutnement l'exemption de catégories d'employeurs;

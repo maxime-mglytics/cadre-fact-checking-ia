@@ -1,0 +1,37 @@
+identifiant;citation;raison
+A002;Pologne, +8 % dans le pire cas;Incohérent avec le même texte qui donne −37 % pour le pire cas T&E (Pologne) et −26 à −28 % ailleurs
+A002;~179 g en base consommation (imports inclus);"Chiffre différent des 131-145 g/kWh cycle de vie cités ailleurs ; à vérifier"
+A002;L'écart s'est creusé de 24 % par rapport à l'étude ICCT de 2021;Chiffre précis de comparaison à vérifier
+A002;**T&E** avance **−65 à 75 %** pour la Belgique;Fourchette haute non cohérente avec −65 % cité ailleurs pour T&E
+A029;jusqu'à 83 % de moins dans le meilleur scénario;Chiffre T&E précis à vérifier
+A029;environ **5 fois moins** de CO2 que son équivalent thermique;Incohérent avec −39 % (PSI) et −73 % cités dans la même réponse
+A029;sous le mix européen moyen (400 g/kWh), l'électrique gagne de 21 à 30 %;"Chiffres d'une étude 2026 à vérifier ; faible par rapport à −73 %"
+A036;0,190 kg CO2éq/kWh en 2024;"Facteur AWAC ; écart avec 110-145 g/kWh cités ; les 28 à 38 g/km calculés supposent plutôt ~190 g/kWh"
+A036;Vias, institut belge (avril 2023)** : calcul spécifiquement belge — une VE moyenne émet **~50 % de CO2 en moins;Chiffre et date à vérifier
+A036;2 à 5 fois moins d'émissions en cycle de vie, pour un mix français voisin;Attribution ADEME à vérifier
+A045;Transport & Environment chiffrait dès 2020 une réduction de **65 % en Belgique** (et encore –29 % même en Pologne;−29 % en Pologne incohérent avec −37 % cité ailleurs pour T&E
+A045;~73 kg CO₂e/kWh de batterie NMC;Chiffre ICCT précis à vérifier
+A045;un VE émet environ **38 % des émissions d'une essence et 45 % d'un diesel**;Chiffres de la Région wallonne à vérifier
+A053;Une étude publiée dans *Science* (août 2026, UC Santa Barbara) sur 400 modèles;Publication, date et chiffre de 58 % à vérifier
+A053;Ember : 109 g en cycle de vie;109 g est généralement une intensité de production directe, pas de cycle de vie
+A053;pèse pour ~70 % des émissions totales d'un VE;Chiffre à vérifier
+A063;une thèse de l'UCLouvain qui, sous hypothèse d'un mix électrique européen et de batteries produites majoritairement en Asie, chiffre le VE à **35 t CO₂e pour 200 000 km**, devant un thermique;"Thèse et chiffres (35 t vs ~27 t) à vérifier ; formulation ambiguë (VE présenté comme pire)"
+A063;34 % de 100 % électriques;Part de marché 2025 à vérifier
+A063;un véhicule électrique émet environ **38 % des émissions d'une essence et 45 % de celles d'un diesel**;Chiffres du service public de Wallonie à vérifier
+A065;de l'ordre de **65 % à 75 % de moins**;Incohérent avec écoconso 30-65 % et TUM −41 % cités dans la même réponse
+A065;Elia, en 2025 le nucléaire représentait **34 %** de la production (22,5 TWh);"À comparer aux autres réponses (23,8 TWh) ; à vérifier"
+A065;un indicateur officiel de « Life Cycle Impact » (lifecycleimpact.be);Nom et site à vérifier
+A066;renouvelables record à 38,8 %, nucléaire 23,8 TWh;Écarts avec 34 % et 22,5 TWh cités par d'autres sources Elia
+A066;seuls ~20 pays (Inde, certains pays d'Afrique, du Moyen-Orient, îles) feraient exception;Nombre de pays à vérifier
+A066;intensité de consommation jusqu'à ~270 gCO₂eq/kWh sur les 12 derniers mois;"Chiffre à vérifier ; incohérent avec 131-145 g"
+A066;222 g en 2020 → 174 g en 2023;Série ULiège à vérifier
+A119;publiée dans *Nature Communications Earth & Environment* (2025);"Nom de revue douteux (Communications Earth & Environment ?) ; point de bascule 51 000-87 000 km à vérifier"
+A119;seuil d'environ **600 g CO₂/kWh**;Chiffre à vérifier
+A119;d'une compacte électrique vendue en 2025;ICCT porte sur le segment moyen, pas compacte
+A126;Une batterie de 60 kWh fabriquée en Chine émet environ 6,9 t éqCO2, contre 3,9 t en Europe;Chiffres à vérifier (3,9 t correspond à 53,4 kWh ICCT dans d'autres réponses)
+A126;~20,3 t éqCO2 sur 200 000 km contre ~34,5 t pour un gros SUV électrique;"34,5 t est ailleurs la valeur PSI par défaut ; à vérifier"
+A126;Vias Institute;Auteur/commanditaire à vérifier
+A134;Institut Vias, avril 2023** (étude belge) : une électrique moyenne émet **environ 50 % de CO2 en moins;Chiffre et date à vérifier
+A134;**ICCT, juillet 2025** (méta-analyse cycle de vie, UE);L'ICCT est une ACV, non une méta-analyse (TUM)
+A134;≈109 g CO2e/kWh en 2025, contre ≈127 en 2024;Chiffres Ember à vérifier
+A134;en 2024, part du gaz au plus bas historique (17,6 % du mix de production);Chiffre à vérifier

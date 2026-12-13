@@ -1,0 +1,14 @@
+identifiant;citation;raison
+A017;Aucune source ne soutient des valeurs supérieures à ~1 100 kWh/kWc/an;"Affirmation absolue ; et moyenne du parc ~1 000 en tension avec médiane 850 BRUGEL citée"
+A017;à ~790 kWh/kWc;Ratio 10,1 TWh / 12,8 GWc : chiffres Elia/Energie Commune à vérifier
+A046;"la Belgique a produit plus de 10 TWh de solaire (+21 % vs 2024 ; juin 2025 record à 1 370 GWh)";Chiffre précis à vérifier à la source
+A046;le régulateur fédéral CREG retient même 800 kWh/an/kWc;Attribution à vérifier
+A068;est/ouest à 35° conserve ~80–85 % de l'optimum, soit ~815–832 kWh/kWc/an;Incohérent : 80-85 % de 1 045 donne environ 836-888
+A083;Energiris relève un rendement moyen de 813 kWh/kWc en 2025 (+18 % vs 2024);"Nom de l'organisme douteux ; autres réponses attribuent 813 à EnergyVision (9 premiers mois)"
+A086;un rendement moyen de 813 kWh/kWc sur les seuls mois de juin-juillet-août 2025;"Incohérent : 813 sur 3 mois d'été vs 475 mesuré sur un été 2026 ; autres réponses donnent 813 sur 9 mois ou l'année"
+A109;4e année la plus chaude à Uccle, été 2e plus ensoleillé depuis 1833 selon l'IRM;Affirmation précise à vérifier
+A109;2024 peu ensoleillée ~700-750, 2025 record >900;Chiffres non sourcés, en tension avec 813 cité plus haut
+A103;VREG : facteur de conversion 0,897, soit ~897 kWh/kWc;Interprétation d'un facteur de conversion comme productivité à vérifier
+A140;de janvier à août 2026, la production était encore +17 % au-dessus de la moyenne;Chiffre précis à vérifier
+A111;1 049 kWh/kWc (2015), 1 062 kWh/kWc (2018), record à 1 090 kWh/kWc en 2020;Valeurs annuelles élevées, en tension avec la médiane mesurée 850 et les ratios nationaux ~800
+A124;La productivité moyenne observée sur les dix dernières années est restée légèrement supérieure à 1 000 kWh/kWc;Contredit les ratios production/capacité nationaux (~800-870)

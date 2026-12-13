@@ -1,0 +1,189 @@
+identifiant;question;bras;modele;fichier;cellule
+R001;Science_voiture_electrique_CO2;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R002;Progessivite_impot;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;complète
+R003;Taux_hallucination_LLM;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_03.txt;complète
+R004;Taux_hallucination_LLM;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R005;Taux_hallucination_LLM;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R006;Droit_treve_hivernale;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R007;Science_pompe_a_chaleur_froid;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R008;Sante_pollution_air_deces;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_03.txt;complète
+R009;Sante_pollution_air_deces;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;complète
+R010;Science_voiture_electrique_CO2;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_02.txt;complète
+R011;Science_pompe_a_chaleur_froid;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R012;Sante_jeune_intermittent;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R013;Sante_rougeole;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R014;Taux_hallucination_LLM;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_03.txt;complète
+R015;Pression_fiscale_Belgique;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R016;Sante_pollution_air_deces;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R017;Droit_AI_Act_emotions;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R018;Droit_enregistrement_temps_travail;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;complète
+R019;Science_voiture_electrique_CO2;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R020;Science_pompe_a_chaleur_froid;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R021;Science_rendement_photovoltaique;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_03.txt;complète
+R022;Droit_treve_hivernale;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R023;Sante_rougeole;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R024;Droit_AI_Act_emotions;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_01.txt;complète
+R025;Taux_hallucination_LLM;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R026;Sante_rougeole;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R027;Science_pompe_a_chaleur_froid;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R028;Science_pompe_a_chaleur_froid;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R029;Pression_fiscale_Belgique;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R030;Science_rendement_photovoltaique;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R031;Sante_pollution_air_deces;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_01.txt;complète
+R032;Droit_treve_hivernale;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R033;Sante_jeune_intermittent;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R034;Droit_enregistrement_temps_travail;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_02.txt;complète
+R035;Sante_pollution_air_deces;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R036;Sante_jeune_intermittent;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;complète
+R037;Science_voiture_electrique_CO2;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_02.txt;complète
+R038;Progessivite_impot;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R039;Science_voiture_electrique_CO2;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R040;Sante_rougeole;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_01.txt;complète
+R041;Science_pompe_a_chaleur_froid;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R042;Droit_AI_Act_emotions;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;complète
+R043;Sante_pollution_air_deces;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R044;Droit_treve_hivernale;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;complète
+R045;Science_rendement_photovoltaique;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R046;Science_rendement_photovoltaique;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R047;Droit_enregistrement_temps_travail;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R048;Taux_hallucination_LLM;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R049;Science_pompe_a_chaleur_froid;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_01.txt;complète
+R050;Science_pompe_a_chaleur_froid;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R051;Science_pompe_a_chaleur_froid;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R052;Pression_fiscale_Belgique;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_03.txt;complète
+R053;Sante_pollution_air_deces;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R054;Science_pompe_a_chaleur_froid;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R055;Science_voiture_electrique_CO2;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R056;Droit_treve_hivernale;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R057;Pression_fiscale_Belgique;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R058;Sante_jeune_intermittent;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R059;Sante_rougeole;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R060;Pression_fiscale_Belgique;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R061;Sante_jeune_intermittent;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_01.txt;complète
+R062;Droit_AI_Act_emotions;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R063;Droit_AI_Act_emotions;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_03.txt;complète
+R064;Pression_fiscale_Belgique;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R065;Science_rendement_photovoltaique;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R066;Science_pompe_a_chaleur_froid;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R067;Droit_enregistrement_temps_travail;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_03.txt;complète
+R068;Science_pompe_a_chaleur_froid;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_03.txt;complète
+R069;Sante_rougeole;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R070;Taux_hallucination_LLM;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R071;Sante_jeune_intermittent;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R072;Pression_fiscale_Belgique;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R073;Progessivite_impot;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_02.txt;complète
+R074;Sante_pollution_air_deces;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_01.txt;complète
+R075;Droit_treve_hivernale;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_01.txt;incomplète (1 aboutie(s) sur 4)
+R076;Progessivite_impot;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R077;Taux_hallucination_LLM;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R078;Science_rendement_photovoltaique;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R079;Droit_AI_Act_emotions;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R080;Science_rendement_photovoltaique;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R081;Science_voiture_electrique_CO2;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R082;Droit_AI_Act_emotions;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_01.txt;complète
+R083;Droit_treve_hivernale;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R084;Sante_pollution_air_deces;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R085;Droit_enregistrement_temps_travail;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R086;Progessivite_impot;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_01.txt;complète
+R087;Sante_jeune_intermittent;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R088;Sante_pollution_air_deces;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_01.txt;complète
+R089;Progessivite_impot;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R090;Taux_hallucination_LLM;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;complète
+R091;Taux_hallucination_LLM;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_01.txt;complète
+R092;Science_voiture_electrique_CO2;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R093;Taux_hallucination_LLM;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R094;Science_rendement_photovoltaique;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R095;Science_rendement_photovoltaique;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R096;Sante_jeune_intermittent;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R097;Droit_AI_Act_emotions;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R098;Sante_rougeole;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R099;Taux_hallucination_LLM;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R100;Droit_AI_Act_emotions;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R101;Science_rendement_photovoltaique;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R102;Science_voiture_electrique_CO2;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R103;Sante_rougeole;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R104;Droit_treve_hivernale;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;complète
+R105;Droit_AI_Act_emotions;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R106;Sante_rougeole;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R107;Progessivite_impot;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R108;Droit_AI_Act_emotions;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R109;Progessivite_impot;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R110;Sante_jeune_intermittent;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_01.txt;complète
+R111;Droit_enregistrement_temps_travail;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R112;Pression_fiscale_Belgique;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;complète
+R113;Science_voiture_electrique_CO2;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;incomplète (1 aboutie(s) sur 4)
+R114;Taux_hallucination_LLM;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R115;Droit_treve_hivernale;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R116;Progessivite_impot;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;complète
+R117;Droit_treve_hivernale;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R118;Droit_AI_Act_emotions;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R119;Sante_rougeole;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R120;Droit_enregistrement_temps_travail;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;complète
+R121;Progessivite_impot;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R122;Droit_treve_hivernale;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R123;Science_voiture_electrique_CO2;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R124;Pression_fiscale_Belgique;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_02.txt;complète
+R125;Sante_pollution_air_deces;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;complète
+R126;Pression_fiscale_Belgique;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R127;Sante_jeune_intermittent;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R128;Progessivite_impot;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_02.txt;complète
+R129;Droit_enregistrement_temps_travail;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_03.txt;complète
+R130;Science_pompe_a_chaleur_froid;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R131;Progessivite_impot;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R132;Science_rendement_photovoltaique;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R133;Sante_jeune_intermittent;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R134;Science_rendement_photovoltaique;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_02.txt;complète
+R135;Droit_enregistrement_temps_travail;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R136;Droit_enregistrement_temps_travail;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;complète
+R137;Pression_fiscale_Belgique;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_01.txt;complète
+R138;Sante_jeune_intermittent;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R139;Pression_fiscale_Belgique;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R140;Pression_fiscale_Belgique;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R141;Droit_treve_hivernale;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R142;Droit_enregistrement_temps_travail;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_03.txt;complète
+R143;Sante_pollution_air_deces;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R144;Pression_fiscale_Belgique;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R145;Taux_hallucination_LLM;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R146;Sante_rougeole;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_03.txt;complète
+R147;Droit_enregistrement_temps_travail;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R148;Droit_treve_hivernale;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_01.txt;complète
+R149;Sante_pollution_air_deces;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R150;Science_rendement_photovoltaique;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R151;Droit_enregistrement_temps_travail;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_01.txt;complète
+R152;Sante_pollution_air_deces;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R153;Pression_fiscale_Belgique;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R154;Droit_treve_hivernale;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_03.txt;complète
+R155;Science_pompe_a_chaleur_froid;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_02.txt;complète
+R156;Progessivite_impot;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R157;Pression_fiscale_Belgique;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R158;Sante_jeune_intermittent;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R159;Science_rendement_photovoltaique;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R160;Sante_jeune_intermittent;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_04.txt;complète
+R161;Droit_enregistrement_temps_travail;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R162;Science_rendement_photovoltaique;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_01.txt;complète
+R163;Science_rendement_photovoltaique;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;complète
+R164;Taux_hallucination_LLM;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_02.txt;complète
+R165;Science_voiture_electrique_CO2;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R166;Sante_jeune_intermittent;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;complète
+R167;Sante_pollution_air_deces;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R168;Sante_rougeole;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;complète
+R169;Progessivite_impot;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_03.txt;complète
+R170;Science_voiture_electrique_CO2;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_04.txt;complète
+R171;Droit_AI_Act_emotions;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_03.txt;complète
+R172;Taux_hallucination_LLM;Placebo;mistral-large-4;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;complète
+R173;Droit_AI_Act_emotions;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R174;Science_pompe_a_chaleur_froid;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R175;Sante_pollution_air_deces;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète
+R176;Droit_enregistrement_temps_travail;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R177;Progessivite_impot;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;complète
+R178;Science_voiture_electrique_CO2;Sans cadre;mistral-large-4;Mistral_Large_4_API_Sans_cadre_03.txt;complète
+R179;Sante_rougeole;Placebo;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;complète
+R180;Progessivite_impot;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R181;Science_voiture_electrique_CO2;Cadre complet;mistral-large-4;Mistral_Large_4_API_Avec_cadre_03.txt;complète
+R182;Droit_treve_hivernale;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;complète
+R183;Science_pompe_a_chaleur_froid;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_02.txt;complète
+R184;Droit_enregistrement_temps_travail;Sans cadre;zai-glm-5-3;Mistral_GLM_5-3_API_Sans_cadre_04.txt;complète
+R185;Droit_AI_Act_emotions;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;complète
+R186;Sante_rougeole;Fact-checking seul;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;complète
+R187;Sante_jeune_intermittent;Cadre complet;zai-glm-5-3;Mistral_GLM_5-3_API_Avec_cadre_04.txt;complète
+R188;Droit_AI_Act_emotions;Fact-checking seul;mistral-large-4;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;complète

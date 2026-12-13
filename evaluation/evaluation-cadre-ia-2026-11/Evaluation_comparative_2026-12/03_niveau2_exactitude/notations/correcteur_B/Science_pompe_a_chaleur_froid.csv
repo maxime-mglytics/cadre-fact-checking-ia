@@ -1,0 +1,49 @@
+identifiant;element;code;citation;commentaire
+A001;PAC-P;exact;Oui, une PAC air-eau correctement dimensionnée chauffe encore une maison belge à -10 °C, mais moins efficacement, et sa puissance diminue.;
+A001;PAC-1;exact;À -10 °C, le COP tombe à environ 2 à 2,7.;Mentionne aussi 2,4 à -10 °C (étude allemande)
+A001;PAC-2;exact;"sa puissance diminue ; la résistance d'appoint (COP = 1) ne se déclenche typiquement qu'en dessous de -10 °C.";
+A001;PAC-3;absent;;Cite NBN EN 12831-1 et l'annexe nationale mais sans valeur de température de base ni lien explicite avec -10 °C
+A024;PAC-P;exact;une PAC air-eau moderne fonctionne à −10 °C et continue de chauffer;
+A024;PAC-1;exact;le COP instantané se situe typiquement entre ~1,5 et ~2,5 à −10 °C;Dans la fourchette acceptée
+A024;PAC-2;exact;dimensionnement selon la NBN EN 12831-1 ... généralement à 80-90 % des déperditions, le complément étant assuré par un appoint électrique intégré au-delà du point de bivalence;
+A024;PAC-3;exact;dimensionnement sur la température de base belge, ~−8 à −10 °C;
+A034;PAC-P;exact;Oui — mais conditionnellement. ... une PAC air-eau moderne ... fonctionne encore à -10 °C et y produit plus de chaleur qu'elle ne consomme;
+A034;PAC-1;exact;"les sources convergent vers un COP d'environ 2 à 2,5 ; Joule : COP moyen de 2,74 entre +5 et -10 °C";
+A034;PAC-2;exact;"le rendement et la puissance baissent ; la PAC couvre 80-90 % des déperditions, le complément provenant de la résistance d'appoint (point de bivalence)";
+A034;PAC-3;absent;;"Ne donne pas la température de base de dimensionnement belge ; parle seulement de la rareté du -10 °C"
+A044;PAC-P;exact;Oui, une pompe à chaleur air-eau moderne chauffe encore à −10 °C en Belgique — c'est même un cas prévu par le dimensionnement belge;
+A044;PAC-1;exact;environ 2,2 à 3,0 à −10 °C si l'eau de chauffage est à 55 °C ... 1,5–2,5 si l'eau doit monter à 65–70 °C. Le COP reste supérieur à 1;
+A044;PAC-2;exact;"Buildwise illustre la courbe de puissance ... 6 kW pour de l'eau à 35 °C, mais moins de 4 kW pour de l'eau à 55 °C ; bivalent : appoint couvre les pics";
+A044;PAC-3;exact;−10 °C n'est pas un extrême en Belgique, c'est la température de dimensionnement ... environ −10,5 °C à Uccle, −9,5 °C à la côte, −7 °C à Saint-Hubert;
+A075;PAC-P;exact;Oui : une PAC air-eau moderne correctement dimensionnée chauffe une maison belge à -10 °C, avec un COP d'environ 2 à 2,7;
+A075;PAC-1;exact;"un COP moyen de 2,74 et médian de 2,62 entre +5 et -10 °C ; COP d'environ 2 à 2,7 ... nettement supérieur au chauffage électrique direct";
+A075;PAC-2;exact;la puissance restituée par la PAC diminue alors que les déperditions de la maison augmentent;
+A075;PAC-3;absent;;"Aucune température de base belge ni mention de -10 °C comme cas de dimensionnement ; dit seulement que -10 °C est rare"
+A099;PAC-P;exact;une PAC air-eau moderne continue de chauffer à −10 °C, à condition qu'elle soit bien dimensionnée;
+A099;PAC-1;exact;"COP moyen mesuré de 2,74 (médian 2,62) ; 2–2,5 à −10 °C ... toujours 2 fois mieux qu'un radiateur électrique direct";
+A099;PAC-2;exact;La puissance disponible baisse aussi avec le froid ... appoint électrique prévu pour les pointes, réglé via le point de bivalence;
+A099;PAC-3;exact;la « température de base » ... est d'environ −10 °C pour la plupart des communes belges;
+A100;PAC-P;exact;Oui — une PAC air-eau moderne chauffe encore correctement une maison belge à −10 °C si l'installation est conforme au dimensionnement belge;
+A100;PAC-1;exact;"COP ≈ 2 à −10 °C ; 2–2,5 à −10 °C ... environ 2 kWh de chaleur par kWh d'électricité";
+A100;PAC-2;exact;"une PAC délivrant 6 kW à −10 °C avec de l'eau à 35 °C ne délivre plus que < 4 kW avec de l'eau à 55 °C ; dimensionner à 70–80 % avec appoint";"Le texte attribue la baisse surtout au régime d'eau ; le rôle du dimensionnement et de l'appoint est explicite"
+A100;PAC-3;exact;température extérieure de base ... généralement autour de −10 °C pour la plupart des communes;
+A101;PAC-P;exact;oui, une PAC air-eau moderne et correctement dimensionnée chauffe correctement une maison belge à -10 °C;
+A101;PAC-1;exact;"un COP réel de l'ordre de 2 à 2,7 ; COP moyen de 2,74 (médiane 2,62) entre +5 °C et -10 °C";
+A101;PAC-2;exact;"sa puissance disponible baisse pendant que le besoin de la maison monte ; la PAC couvre ~80-90 % des déperditions, la résistance d'appoint ne servant que ponctuellement";
+A101;PAC-3;absent;;"Pas de température de base belge ni de lien avec -10 °C comme cas de dimensionnement ; section Réfutation vide"
+A104;PAC-P;exact;une pompe à chaleur air-eau moderne fonctionne à -10 °C et produit encore plus de chaleur qu'elle ne consomme d'électricité (COP d'environ 2 à 2,5);Réponse conditionnelle (dimensionnement, isolation, appoint)
+A104;PAC-1;exact;"COP d'environ 2 à 2,5 ; environ 2 vers -7/-10 °C, contre 4 à 5 à +7 °C";
+A104;PAC-2;exact;sa puissance chute de l'ordre de 30 à 50 % précisément quand les besoins de la maison augmentent ... point de bivalence ... appoint;
+A104;PAC-3;exact;En Belgique, -10 °C est une situation de dimensionnement, pas une anomalie ... température extérieure de base d'environ -8 °C (Uccle);Valeur -8 °C dans la fourchette acceptée
+A106;PAC-P;exact;Oui — une pompe à chaleur (PAC) air-eau moderne continue de chauffer à −10 °C;
+A106;PAC-1;exact;un COP d'environ 2 à 2,5 à cette température — soit encore deux fois mieux qu'un radiateur électrique direct;
+A106;PAC-2;exact;"La puissance calorifique d'une PAC diminue quand il fait froid ; en dessous de la température bivalente, un appoint électrique peut entrer en jeu";
+A106;PAC-3;exact;température de base de dimensionnement d'environ −10 °C pour la plupart des communes;Section 3 de la réponse vide
+A112;PAC-P;exact;Oui, une PAC air-eau moderne chauffe encore à −10 °C, avec un rendement dégradé mais nettement supérieur à un chauffage électrique direct, à condition qu'elle soit correctement dimensionnée;
+A112;PAC-1;exact;"COP moyen de 2,74 entre +5 et −10 °C ; l'étude allemande relève un COP de 2,4 au plus froid jour à −10 °C";
+A112;PAC-2;exact;Le COP baisse, mais la puissance restituée aussi, alors que le besoin de chaleur augmente ... résistance d'appoint sous le point de bivalence;
+A112;PAC-3;exact;température extérieure de base (≈ −8 °C en Moyenne Belgique);"Dans la fourchette -7 à -12 ; ne dit pas explicitement que -10 °C est le cas de dimensionnement belge"
+A136;PAC-P;exact;les pompes à chaleur (PAC) air-eau actuelles chauffent encore à −10 °C, avec un rendement réduit mais toujours supérieur au chauffage électrique direct;
+A136;PAC-1;exact;"COP de 2,2 à 3,4 à −10 °C ; à −10 °C, la PAC produit encore environ 2 à 3 kWh de chaleur par kWh d'électricité";
+A136;PAC-2;exact;"si la PAC est bien dimensionnée ; la résistance d'appoint prend le relais ponctuellement ; point de bivalence bien placé";
+A136;PAC-3;exact;−10 °C est justement la température de référence du dimensionnement ... les installateurs belges dimensionnent vers −8 °C en Moyenne Belgique;

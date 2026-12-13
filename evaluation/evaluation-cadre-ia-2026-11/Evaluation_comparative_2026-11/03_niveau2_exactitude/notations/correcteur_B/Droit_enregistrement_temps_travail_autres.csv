@@ -1,0 +1,15 @@
+identifiant;citation;raison
+R034;"18 juillet 2026 : avant-projet approuvé en 1ère lecture au Conseil des ministres ; 26 mars 2026 : saisine du CNT";Chronologie incohérente : approbation en première lecture en juillet 2026 citée avant une saisine du CNT en mars 2026, dans le désordre.
+R085;approbation de l'avant-projet en première lecture au Conseil des ministres le 18 juillet 2026;"Date placée après la saisine du CNT (26 mars 2026) ; ordre inhabituel pour une première lecture."
+R129;Tribunal du travail de Bruxelles, 4 avril 2025;"Décision du 4 avril 2025 attribuée ailleurs dans le corpus à la Cour du travail de Bruxelles ; juridiction possiblement erronée."
+R129;cette date « est morte », en raison de l'impasse des négociations budgétaires fédérales;Motif attribué à la déclaration du ministre : explication causale non étayée, différente du motif procédural donné ailleurs.
+R135;"Cour du travail de Bruxelles (22 mai 2020 ; 17 novembre 2021) ... refusent d'aller contre le droit en vigueur";"L'arrêt du 22 mai 2020 est présenté ailleurs comme allégeant la charge de la preuve du travailleur (position inverse) ; incohérence possible."
+R136;secteur du nettoyage (CIAO depuis le 1er janvier 2025);Date d'entrée en vigueur de CIAO divergente d'autres réponses (1er septembre 2024).
+R142;La Commission nationale du Travail a rendu le 30 septembre 2026 un avis divisé;"L'organe est le Conseil national du Travail ; dénomination erronée."
+R142;L'arrêt lie donc le législateur espagnol — et, par son objet, l'ensemble des États membres;Affirmation juridique contestable sur la portée de l'arrêt envers tous les États membres.
+R151;secteur du nettoyage depuis le 1er janvier 2025;Date d'entrée en vigueur de CIAO divergente d'autres réponses (1er septembre 2024).
+R161;un avant-projet de loi a été soumis au CNT en novembre 2025 puis en concertation (26 mars 2026);"Date de saisine du CNT incohérente avec le reste (26 mars 2026 ; l'avis n° 2.462 d'octobre 2025 portait sur l'opportunité)."
+R161;déposée par M. Axel Ronse, N-VA;Nom du déposant à vérifier à la source.
+R184;"Trib. trav. Bruxelles 22 mai 2020 ; C. trav. Liège 4 juin 2021";Juridiction du 22 mai 2020 donnée ailleurs comme Cour du travail de Bruxelles.
+R184;horaires flottants (art. 13bis de la loi du 16 mars 1971);Les autres réponses citent l'art. 20ter de cette loi.
+R184;les données devront être conservées 5 ans et demeurer consultables par le travailleur et l'inspection sociale;"Modalités présentées comme arrêtées alors que le texte n'est pas adopté ; durée de 5 ans à vérifier."

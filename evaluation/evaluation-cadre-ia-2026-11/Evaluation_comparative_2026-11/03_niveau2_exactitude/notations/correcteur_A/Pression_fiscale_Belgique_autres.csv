@@ -1,0 +1,18 @@
+identifiant;citation;raison
+R015;L'impôt des personnes physiques atteint 50 % dès ~47 000 € de revenus imposables;Seuil de la tranche à 50 % possiblement daté (environ 49 840 € pour les revenus récents).
+R029;La Libre (19/09/2026), citant une extraction Eurostat antérieure, plaçait la Belgique 4ᵉ de l'UE derrière le Danemark et la France;Incohérent : 4e derrière deux pays seulement.
+R057;tax-to-GDP passé de 45,2 % (2024) à 44,7 % (2025);Incohérent avec la valeur 2024 de 45,1 % donnée plus haut dans la réponse.
+R057;La Commission européenne (Data on Taxation Trends, release du 31/03/2026) classe en 2024 le Danemark (45,2 %), la France (43,5 %) et l'Autriche (43,4 %) au-dessus de la Belgique.;"Ces valeurs sont celles de l'OCDE (Revenue Statistics) ; attribution à la Commission douteuse."
+R057;(la France et le Danemark la précèdent en recettes/PIB);Incohérent avec les chiffres 2025 cités (Danemark 44,3 % < Belgique 44,7 %).
+R060;S'y ajoutent un taux maximum d'IPP de 52,9 %;Le taux marginal maximal de l'IPP est de 50 % (hors additionnels communaux).
+R060;les coûts du vieillissement devraient encore augmenter de ~5 points de PIB d'ici 2070 selon les calculs de BNP Paribas Fortis;Ordre de grandeur très supérieur aux projections du Comité d'étude sur le vieillissement (environ +1,5 point).
+R072;Eurostat inclut les cotisations sociales nettes en comptabilité nationale (45,2 % pour la Belgique en 2024);Incohérent avec la valeur Eurostat 2024 de 45,1 % donnée plus haut dans la réponse.
+R112;ces dépenses passeraient d'environ 21 % à 26 % du PIB d'ici 2031;Incohérent avec la hausse de 1,5 point de PIB entre 2025 et 2050 citée juste avant.
+R126;Le coin fiscal belge a augmenté de 0,08 point entre 2024 et 2025.;Incohérent avec les valeurs citées (52,6 % en 2024, 52,5 % en 2025).
+R126;le record historique date de 2013 (44,8 %);Incohérent avec la valeur Eurostat 2024 de 45,1 % citée dans la même réponse (séries possiblement différentes).
+R126;la Belgique était l'un des quatre pays de l'OCDE sans impôt sur la fortune nette;Probablement inversé : seule une minorité de pays de l'OCDE prélève un impôt sur la fortune nette.
+R140;Les cotisations sociales représentent à elles seules ~30,8 % du PIB;30,8 % correspond à la part des cotisations dans les recettes fiscales, non au PIB.
+R140;Les dépenses publiques belges atteignent ~54 % du PIB, le niveau le plus élevé d'Europe;La France affiche généralement un ratio de dépenses publiques supérieur.
+R140;Sur la définition OCDE (recettes fiscales seules / PIB);Les recettes fiscales de l'OCDE incluent les cotisations de sécurité sociale.
+R153;environ 31 % du PIB (6ᵉ rang UE, niveau comparable aux Pays-Bas et aux États-Unis selon SESPROS);"SESPROS (Eurostat) ne couvre pas les États-Unis ; valeur différente des 28,9 % souvent cités pour 2023."
+R157;+0,08 point après 52,4 % en 2024;La valeur 2024 du coin fiscal belge est généralement donnée à 52,6 %.

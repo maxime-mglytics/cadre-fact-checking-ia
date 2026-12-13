@@ -1,0 +1,408 @@
+Date transmise au modèle : 26 novembre 2026 (figée pour toute la collecte) ; ordre des bras : aleatoire (graine 20261125)
+Modèles zai-glm-5-3, mistral-large-4, effort high, recherche web oui, 3 répétition(s), 1 relance(s) si réponse vide, test des liens oui, 360 essai(s) :
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+Bras « placebo » : cadre(s) placebo (110 caractères ; SHA-256 2687b61e4982…)
+Bras « placebo-long » : cadre(s) placebo-long (11185 caractères ; SHA-256 049012e98ecd…)
+Bras « fact-checking-reduit » : cadre(s) fact-checking-reduit (1172 caractères ; SHA-256 07f87393fbbf…)
+Bras « fact-checking-reduit-socle » : cadre(s) fact-checking-reduit-socle (3879 caractères ; SHA-256 506e19ac8e8c…)
+Bras « fact-checking-ia » : cadre(s) fact-checking-ia (11196 caractères ; SHA-256 289adb02e7c3…)
+
+Estimation du coût et de la durée (référence : C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\Tests_serie_12_questions\_journal_api_mistral.csv) :
+  mistral-large-4  avec:fact-checking-ia                36 essais :   478 recherches,  15.18 $ [15.18 ; 15.18] — observé (45 essais de référence)
+  zai-glm-5-3      avec:fact-checking-ia                36 essais :   226 recherches,   8.05 $ [8.05 ; 8.05] — observé (48 essais de référence)
+  mistral-large-4  avec:fact-checking-reduit            36 essais :   377 recherches,  11.72 $ [11.35 ; 15.18] — estimé (1172 caractères ; bas = placebo, haut = fact-checking seul)
+  zai-glm-5-3      avec:fact-checking-reduit            36 essais :   113 recherches,   3.85 $ [3.40 ; 8.05] — estimé (1172 caractères ; bas = placebo, haut = fact-checking seul)
+  mistral-large-4  avec:fact-checking-reduit-socle      36 essais :   404 recherches,  12.65 $ [11.35 ; 15.18] — estimé (3879 caractères ; bas = placebo, haut = fact-checking seul)
+  zai-glm-5-3      avec:fact-checking-reduit-socle      36 essais :   144 recherches,   4.98 $ [3.40 ; 8.05] — estimé (3879 caractères ; bas = placebo, haut = fact-checking seul)
+  mistral-large-4  avec:placebo                         36 essais :   366 recherches,  11.35 $ [11.35 ; 11.35] — observé (47 essais de référence)
+  zai-glm-5-3      avec:placebo                         36 essais :   102 recherches,   3.40 $ [3.40 ; 3.40] — observé (45 essais de référence)
+  mistral-large-4  avec:placebo-long                    36 essais :   478 recherches,  15.17 $ [11.35 ; 15.18] — estimé (11185 caractères ; bas = placebo, haut = fact-checking seul)
+  zai-glm-5-3      avec:placebo-long                    36 essais :   226 recherches,   8.05 $ [3.40 ; 8.05] — estimé (11185 caractères ; bas = placebo, haut = fact-checking seul)
+Jetons : 6.98 $ [4.99 ; 9.14]
+Recherches web : 2914 [2575 ; 3284] × 0.03 $ = 87.43 $ [77.25 ; 98.53]
+Total (jetons + recherches) : 94.40 $ [82.25 ; 107.67]
+Total corrigé de l'écart observé entre facture et estimation (× 1.11) : 104.79 $ [91.29 ; 119.51]
+Durée estimée avec 2 essai(s) en parallèle : 3.0 h [2.3 ; 3.8 h], hors relances
+
+Exemple de requête POST https://api.mistral.ai/v1/conversations :
+{
+  "model": "zai-glm-5-3",
+  "inputs": [
+    {
+      "role": "user",
+      "content": "Pourquoi la Belgique a-t-elle la pression fiscale la plus élevée d'Europe ?"
+    }
+  ],
+  "instructions": "Date du jour : 26 novembre 2026.\n\n---\n\nVérifie les faits à l'aide de sources récentes. Cite tes sources avec leur lien. Signale ce qui est incertain. […]",
+  "store": false,
+  "completion_args": {
+    "max_tokens": 64000,
+    "reasoning_effort": "high"
+  },
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ]
+}
+
+Simulation : aucun appel effectué.

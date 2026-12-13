@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or adapt this framework, please cite it as below."
+title: "Cadre de fact-checking & débiaisage IA (AI Fact-Checking & Debiasing Framework)"
+abstract: >-
+  Context instructions for language models with web search, which make
+  answers traceable, dated and proportionate to the evidence: cross-checked
+  sources, refutation query, temporal checks, certainty scale and audit table
+  of sources. Includes the public evaluation archive of November 2026
+  (744 automated runs).
+type: software
+authors:
+  - family-names: Goelff
+    given-names: Maxime
+    affiliation: MgLytics
+    website: "https://mglytics.be"
+version: "2026.11-02"
+date-released: 2026-11-27
+license: CC-BY-4.0
+url: "https://mglytics.be/cadre_fact_checking_ia"
+repository-code: "https://github.com/maxime-mglytics/cadre-fact-checking-ia"
+keywords:
+  - fact-checking
+  - large language models
+  - prompt engineering
+  - AI evaluation
+  - source verification
+  - agent skills

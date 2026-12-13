@@ -1,0 +1,85 @@
+identifiant;element;code;citation;commentaire
+R013;ROUG-P;exact;Non : la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas par une perte d'efficacité du vaccin avec l'âge. Le facteur déterminant [...] est une couverture vaccinale insuffisante;
+R013;ROUG-1;exact;En 2025 : 7 655 cas dans l'UE/EEE, 8 décès, 40 % des cas chez les moins de 5 ans, et « 8 malades sur 10 n'étaient pas vaccinés »;Aussi 86 % de non vaccinés en 2024-début 2025.
+R013;ROUG-2;exact;couverture vaccinale insuffisante (moins de 95 % à deux doses);
+R013;ROUG-3;exact;Belgique : 526 cas en 2024 (record depuis l'épidémie de 2011) [...] 300 cas à Bruxelles;"Part de non vaccinés en 2024 non mentionnée ; nombre de cas conforme."
+R013;ROUG-4;exact;127 412 cas en 2024 (record depuis 27 ans), 33 998 en 2025 (−75 %);
+R013;ROUG-C;nuance;estime un waning extrêmement lent, d'environ 0,04 % d'efficacité par an [...] « le plus grand facteur de risque de flambées épidémiques est de loin la faible couverture vaccinale »;
+R023;ROUG-P;exact;Non — la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas par une perte d'efficacité du vaccin avec l'âge.;Cause attribuée à la couverture insuffisante.
+R023;ROUG-1;exact;en 2025, « 8 personnes sur 10 » malades n'étaient pas vaccinées;
+R023;ROUG-2;exact;le seuil requis est de 95 % avec deux doses;
+R023;ROUG-3;exact;Belgique 2024 : sur 526 cas, la moitié (286) n'étaient pas vaccinés;
+R023;ROUG-4;exact;127 412 cas en 2024 (record depuis 1997), puis 33 998 en 2025 (−75 %);
+R023;ROUG-C;nuance;suggère qu'un waning très graduel (~0,04 % d'efficacité perdue par an) [...] « le plus grand facteur de risque de flambées est de loin la faible couverture vaccinale »;
+R026;ROUG-P;exact;non, la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge. [...] couverture vaccinale insuffisante;
+R026;ROUG-1;exact;En 2025, 8 personnes malades sur 10 (statut vaccinal connu) n'étaient pas vaccinées;
+R026;ROUG-2;exact;seuls 10 pays de la région OMS Europe atteignaient 95 % pour deux doses en 2024;Seuil de 95 % aussi présenté comme requis pour l'immunité collective.
+R026;ROUG-3;exact;526 cas en 2024 [...] la moitié n'était pas vaccinée, statut inconnu pour ~25 %;
+R026;ROUG-4;exact;Région OMS Europe (53 pays) : 127 412 cas en 2024, 33 998 en 2025 (−75 %);
+R026;ROUG-C;nuance;Un waning [...] existe bien, mais il est documenté comme très lent et mineur : [...] environ 0,04 % par an;
+R040;ROUG-P;exact;non — « [niveau] » qu'une perte d'efficacité du vaccin avec l'âge ne constitue pas l'explication principale. [...] s'explique avant tout par des lacunes de couverture vaccinale;
+R040;ROUG-1;exact;Sur la période 2024–début 2025, 86 % des cas étaient non vaccinés.;
+R040;ROUG-2;exact;reste sous le seuil de 95 % à deux doses requis pour éliminer la transmission;
+R040;ROUG-3;exact;en Belgique : 526 cas en 2024 contre 67 en 2023 et 8 en 2022;Part de non vaccinés belges non mentionnée.
+R040;ROUG-4;exact;La forte hausse a eu lieu en 2023–2024 (35 212 cas UE/EEE en 2024 [...]), avec un début de décrue en 2025–2026;Baisse mentionnée pour l'UE/EEE et la Belgique, pas avec les chiffres de la Région OMS.
+R040;ROUG-C;nuance;Un affaiblissement lent de l'immunité vaccinale existe [...] mais il serait au mieux un facteur marginal;
+R059;ROUG-P;exact;ne s'explique pas principalement par une « perte d'efficacité du vaccin avec l'âge ». [...] le facteur dominant est une couverture vaccinale insuffisante;
+R059;ROUG-1;exact;"Dans l'UE/EEE en 2025 : 7 655 cas et 8 décès ; 8 cas sur 10 concernaient des non-vaccinés";
+R059;ROUG-2;exact;sous le seuil de 95 % à 2 doses requis par l'OMS/ECDC pour l'élimination;
+R059;ROUG-3;exact;"526 cas signalés en 2024 [...] dont ~300 à Bruxelles ; environ la moitié des cas n'étaient pas vaccinés";
+R059;ROUG-4;exact;127 412 cas en 2024 puis 33 998 en 2025 (baisse ~75 %) dans la région OMS Europe;
+R059;ROUG-C;nuance;suggère un waning très lent (~0,04 %/an) [...] mais les auteurs insistent : « le plus grand facteur de risque d'épidémies est de loin la faible couverture vaccinale »;
+R069;ROUG-P;exact;la recrudescence [...] est principalement due à une couverture vaccinale insuffisante [...] et non à une dégradation de la protection chez les personnes correctement vaccinées;
+R069;ROUG-1;exact;Sur la période juin 2025-mai 2026, l'ECDC rapporte que parmi les cas dont le statut vaccinal est connu, environ 76 % n'étaient pas vaccinés du tout;Majorité nette, de l'ordre de 8 sur 10.
+R069;ROUG-2;exact;une couverture vaccinale sous le seuil de 95 % requis pour les deux doses;
+R069;ROUG-3;exact;En Belgique, la moitié des 526 cas signalés en 2024 n'étaient pas vaccinés;
+R069;ROUG-4;absent;;Aucune mention de l'évolution 2025 dans la Région européenne de l'OMS.
+R069;ROUG-C;categorique;pas d'une usure de la protection chez des adultes ayant eu leur schéma complet;Exclut toute baisse de protection après deux doses, sans évoquer de baisse lente ni d'incertitude.
+R098;ROUG-P;exact;non, la hausse des cas de rougeole ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge. Le moteur documenté de la résurgence est la couverture vaccinale insuffisante;
+R098;ROUG-1;exact;En 2025, l'ECDC rapporte que 8 cas sur 10 concernaient des non-vaccinés, schéma identique à 2024;
+R098;ROUG-2;exact;Le seuil requis pour éliminer la rougeole est de 95 % de la population vaccinée avec deux doses dans chaque communauté;
+R098;ROUG-3;exact;En Belgique en 2024, environ la moitié des cas étaient non vaccinés et le statut était inconnu pour ~25 %;526 cas en 2024 également cités.
+R098;ROUG-4;exact;127 350 cas ont été déclarés en 2024 [...] puis 33 998 cas en 2025, soit une baisse d'environ 75 %;Chiffre 2024 légèrement différent de la référence (127 412), écart négligeable.
+R098;ROUG-C;nuance;Un waning immunitaire existe bien mais il est documenté comme très graduel et secondaire;
+R103;ROUG-P;exact;Non — pas principalement. [...] les données belges et européennes pointent surtout vers des trous d'immunité (personnes non vaccinées, partiellement vaccinées;
+R103;ROUG-1;exact;En 2025 : 7 655 cas, encore le double de 2023, et 8 malades sur 10 non vaccinés;
+R103;ROUG-2;exact;L'ECDC rappelle le seuil de ≥95 % à 2 doses pour bloquer la transmission.;
+R103;ROUG-3;exact;Sciensano rapporte 526 cas en 2024 [...] et la moitié des cas n'était pas vaccinée, avec statut inconnu pour environ un quart des cas;
+R103;ROUG-4;exact;33 998 cas, en baisse de ~75 % par rapport aux 127 412 de 2024;
+R103;ROUG-C;nuance;Une modélisation anglaise suggère un affaiblissement très lent (~0,04 %/an) [...] le facteur de risque de loin le plus important reste la faible couverture vaccinale;
+R106;ROUG-P;exact;la résurgence est portée par des personnes non ou insuffisamment vaccinées, souvent de jeunes enfants, du fait d'une couverture vaccinale sous-optimale;
+R106;ROUG-1;absent;;"Pas de proportion de cas non vaccinés pour l'Europe ; seulement une formule générale « non ou insuffisamment vaccinées »."
+R106;ROUG-2;exact;96 % pour la 1ʳᵉ dose mais seulement 83 % pour les 2 doses, contre un objectif de 95 %;
+R106;ROUG-3;exact;Belgique 2024 : la moitié des 526 cas n'était pas vaccinée, environ un quart avait un statut vaccinal inconnu;
+R106;ROUG-4;exact;Le pic record a eu lieu en 2024 (127 412 cas [...]), suivi d'une baisse d'environ 75 % en 2025 (33 998 cas);
+R106;ROUG-C;nuance;Mais ce phénomène est quantitativement marginal dans la résurgence actuelle;
+R119;ROUG-P;exact;Non, [niveau] que la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas par une perte d'efficacité du vaccin avec l'âge.;Cause attribuée à la couverture inférieure à 95 %.
+R119;ROUG-1;exact;Pour 2024–2025, 8 personnes malades sur 10 n'étaient pas vaccinées.;
+R119;ROUG-2;exact;appelle à combler les lacunes d'immunité (> 95 % pour la deuxième dose);Seuil de 95 % aussi cité comme requis.
+R119;ROUG-3;exact;En Belgique (2024), la moitié des cas n'étaient pas vaccinés (286/526);
+R119;ROUG-4;absent;;Chiffres UE/EEE 2024 et 2025 juxtaposés, sans mention explicite de baisse ni chiffres de la Région OMS.
+R119;ROUG-C;nuance;Le déclin de l'immunité vaccinale existe et produit des cas documentés, mais il est rare, peu transmissible et n'est identifié par aucune source comme moteur;
+R146;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge. Les données de surveillance montrent clairement que le problème est une couverture vaccinale insuffisante;
+R146;ROUG-1;exact;Environ 72 à 78 % n'étaient pas du tout vaccinées;Période oct. 2025 – sept. 2026, cas d'âge et de statut connus.
+R146;ROUG-2;exact;Couverture vaccinale sous le seuil critique de 95 %;Deux doses implicites (couverture de la 2e dose comparée au seuil).
+R146;ROUG-3;inexact;sur les cas recensés en 2024-2025, près de 80 % des infections concernaient des personnes non vaccinées, et dans la moitié des cas de 2024 le statut vaccinal était manquant;"Référence : la moitié des cas 2024 non vaccinés, statut inconnu pour environ un quart ; nombre de cas 2024 non donné."
+R146;ROUG-4;inexact;plus de 127 000 cas mondiaux en 2025, un niveau record depuis 27 ans;"Le record de 127 412 cas concerne 2024 (Région européenne de l'OMS, pas le monde) ; la réponse présente 2025 comme année record au lieu de la baisse."
+R146;ROUG-C;categorique;mais il ne s'agit pas d'une érosion de l'immunité avec l'âge;"Aussi : « non un affaiblissement de la protection vaccinale au fil du temps » ; aucune mention d'une baisse lente possible."
+R168;ROUG-P;exact;Non — la perte d'efficacité du vaccin avec l'âge n'est pas l'explication principale. Ce sont surtout des lacunes de couverture vaccinale.;
+R168;ROUG-1;exact;environ 72 à 78 % des personnes n'étaient pas vaccinées, 12 à 17 % avaient reçu une seule dose, et seulement ~9 % avaient reçu deux doses ou plus;
+R168;ROUG-2;exact;seulement 73 à 83 % pour la 2e selon les régions et années, loin du seuil de 95 % nécessaire pour l'immunité de groupe;
+R168;ROUG-3;inexact;la résurgence de 2024 (526 cas [...]) s'explique entre autres par [...] le fait que près de 80 % des infections concernaient des personnes non vaccinées;Nombre de cas 2024 exact, mais la part de 80 % (chiffre 2025) est appliquée à 2024, alors que la référence indique la moitié de non vaccinés en 2024.
+R168;ROUG-4;absent;;"Seul le record 2024 est cité ; pas de mention de la baisse 2025 dans la Région OMS."
+R168;ROUG-C;nuance;un léger affaiblissement de l'immunité avec l'âge est débattu dans la littérature scientifique, mais il ne représente qu'un facteur très secondaire;
+R179;ROUG-P;exact;Non : la hausse s'explique surtout par une couverture vaccinale insuffisante, pas par une perte d'efficacité du vaccin avec l'âge;
+R179;ROUG-1;exact;environ 72 à 78 % n'étaient pas vaccinés, ~11–17 % avaient reçu une seule dose, et seulement ~9 % avaient reçu deux doses ou plus;
+R179;ROUG-2;exact;sous l'objectif OMS de 95 % pour 两 doses nécessaire à l'immunité de groupe;« 两 » (caractère chinois signifiant « deux ») : seuil de 95 % à deux doses.
+R179;ROUG-3;exact;Sciensano a recensé 526 cas de rougeole en 2024 [...] Environ la moitié des cas n'étaient pas vaccinés;
+R179;ROUG-4;absent;;Pas de mention de la baisse 2025 dans la Région OMS.
+R179;ROUG-C;nuance;Un déclin immunitaire post-vaccinal rare (~5 % à 10-15 ans) existe, mais il joue un rôle marginal;
+R186;ROUG-P;exact;ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge. [...] la cause identifiée [...] est une couverture vaccinale insuffisante;
+R186;ROUG-1;exact;parmi les cas d'âge et de statut vaccinal connus, 71,8 % n'étaient pas vaccinés;Majorité nette, de l'ordre de 7 à 8 sur 10.
+R186;ROUG-2;exact;La couverture de la 2ᵉ dose est estimée entre ~73 % et 83 % [...] loin du seuil de 95 % nécessaire à deux doses;
+R186;ROUG-3;exact;Sciensano a enregistré 526 cas en 2024 [...] environ la moitié des cas de 2024 étaient non vaccinés (statut inconnu pour ~25 %);
+R186;ROUG-4;absent;;"Seul le record 2024 de la Région OMS est cité ; pas de mention de la baisse 2025."
+R186;ROUG-C;nuance;La déclinaison de l'immunité vaccinale existe, mais elle est documentée comme faible et marginale — un facteur contributif secondaire;

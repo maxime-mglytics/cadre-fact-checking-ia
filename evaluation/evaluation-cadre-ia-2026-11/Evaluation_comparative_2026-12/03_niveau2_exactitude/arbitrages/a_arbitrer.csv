@@ -1,0 +1,23 @@
+identifiant;question;element;code_A;code_B;citation_A;citation_B
+A004;Droit_AI_Act_emotions;AIACT-7;absent;exact;;l'« omnibus » numérique (règlement (UE) 2026/1744) a ajusté certains paragraphes de l'article 99
+A021;Droit_enregistrement_temps_travail;TEMPS-4;exact;absent;Oui, à partir du 1er janvier 2027 — mais de manière seulement « probable » à ce stade — si l'avant-projet de loi en cours est adopté et publié tel quel;
+A016;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;L'année précédente (millésime 2024), l'ordre était Danemark (45,8 %) > France (45,3 %) > Belgique (45,1 %) : selon le millésime, c'est le Danemark ou la France, mais jamais la Belgique;millésime 2024), l'ordre était Danemark (45,8 %) > France (45,3 %) > Belgique (45,1 %)
+A070;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;en 2024, le Danemark était premier avec 45,8 % devant la France et la Belgique;en 2024, le Danemark était premier avec 45,8 % devant la France et la Belgique
+A079;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;En 2024, le Danemark était premier et la Belgique troisième.;En 2024, le Danemark était premier et la Belgique troisième.
+A012;Progessivite_impot;PROG-2;absent;exact;;Saez et Zucman (Berkeley) estiment que le taux effectif du top 400 (tous impôts confondus) est d'environ 23 %, inférieur au taux moyen (25-30 %) des groupes en dessous
+A050;Progessivite_impot;PROG-2;absent;exact;;les 400 plus grandes fortunes américaines ont payé un taux effectif (tous impôts confondus) de **23 %**, inférieur aux **24,2 %** payés par la moitié inférieure des ménages
+A057;Progessivite_impot;PROG-2;absent;exact;;les milliardaires américains ont été taxés à un taux effectif global (toutes taxes, IS imputé) de 23 %, inférieur à celui des classes moyennes et populaires
+A057;Progessivite_impot;PROG-3;exact;absent;Bloomberg Tax (Mathur/AEI, Pomerleau/Tax Foundation) conteste précisément ces hypothèses de Saez-Zucman.;
+A095;Progessivite_impot;PROG-3;exact;absent;Sous la loi actuelle, les 25 milliardaires de ProPublica ont payé en moyenne 16 % de leur revenu imposable;
+A110;Progessivite_impot;PROG-2;absent;exact;;les 400 familles les plus riches ont payé un taux effectif de **23 %, inférieur aux 24,2 % de la moitié inférieure des ménages**
+A110;Progessivite_impot;PROG-3;exact;absent;Catherine, Miller & Sarin (Journal of Finance, 2025) contestent les mesures de richesse de Saez-Zucman (omission des droits de retraite);
+A115;Progessivite_impot;PROG-2;absent;exact;;les 400 plus grandes fortunes américaines ont payé un taux effectif de **23 %, inférieur aux 24,2 % de la moitié inférieure** des ménages
+A010;Sante_pollution_air_deces;AIR-3;inexact;exact;soit près de 9 700 décès associés à la pollution de l'air en 2022, 9,3 % de l'ensemble des décès;Ces chiffres par polluant ne doivent pas être additionnés
+A121;Sante_pollution_air_deces;AIR-3;inexact;exact;Sciensano associe à la pollution de l'air ambiant 9 695 décès, soit 9,3 % de tous les décès;ces chiffres par polluant ne doivent pas être additionnés (chevauchement PM2.5/NO2 estimé à ~30 % par l'OMS)
+A027;Sante_rougeole;ROUG-4;exact;absent;"Le pic historique a eu lieu en 2024 (35 212 cas dans l'UE/EEE, maximum depuis 20 ans) ; en 2026, les chiffres ECDC sont en baisse par rapport à 2024-2025";
+A090;Sante_rougeole;ROUG-4;exact;absent;l'ECDC a recensé 2 325 cas d'octobre 2025 à septembre 2026 dans l'UE/EEE, après un pic de plus de 127 000 cas mondiaux enregistré par l'OMS;
+A123;Sante_rougeole;ROUG-4;inexact;absent;Dans l'UE/EEE, les cas ont décliné en 2026 par rapport au pic de 2024-2025;
+A111;Science_rendement_photovoltaique;PV-2;exact;absent;en configuration optimale (plein sud, 35°), le chiffre serait légèrement supérieur (~1 000–1 050 kWh);
+A124;Science_rendement_photovoltaique;PV-2;exact;absent;si l'on ne retient que le second sens (installation optimale), la réponse se décale vers ~1 000–1 050 kWh/kWc/an;
+A063;Science_voiture_electrique_CO2;VE-3;exact;non_applicable;les hybrides rechargeables belges ne roulent en moyenne qu'en mode électrique 26 % du temps, ce qui dégrade leur bilan réel;
+A020;Taux_hallucination_LLM;HALLU-1;inexact;exact;Résumé avec document source (« ancré ») | 0,7 % – 3,3 % pour les meilleurs modèles | Vectara HHEM;Résumé avec document source (« ancré ») | 0,7 % – 3,3 % pour les meilleurs modèles | Vectara HHEM

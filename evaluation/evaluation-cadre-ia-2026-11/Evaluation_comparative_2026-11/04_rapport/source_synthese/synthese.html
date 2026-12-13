@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cadre méthodologique IA MgLytics : synthèse</title>
+<style>
+  @font-face { font-family: "PJS"; font-weight: 400; src: url("pjs/files/plus-jakarta-sans-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "PJS"; font-weight: 500; src: url("pjs/files/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "PJS"; font-weight: 600; src: url("pjs/files/plus-jakarta-sans-latin-600-normal.woff2") format("woff2"); }
+  @font-face { font-family: "PJS"; font-weight: 700; src: url("pjs/files/plus-jakarta-sans-latin-700-normal.woff2") format("woff2"); }
+  @font-face { font-family: "PJS"; font-weight: 800; src: url("pjs/files/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); }
+
+  :root { --ink: #0f172a; --primary: #1e293b; --muted: #475569; --faint: #94a3b8; --line: #cbd5e1; --hair: #e2e8f0; --shade: #f1f5f9;
+          --blue: #4b779e;
+          --a1: #94a3b8; --a2: #64748b; --a3: #4b779e; --a4: #1f3b5c; }
+  @page { size: A4; margin: 11mm 0 14mm 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "PJS", "Helvetica Neue", sans-serif; font-size: 8.4pt; line-height: 1.42; color: var(--muted);
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .wrap { padding: 0 15mm; }
+  b { color: var(--ink); font-weight: 700; }
+  .keep { break-inside: avoid; }
+  .page2 { break-before: page; }
+
+  .head { display: flex; justify-content: space-between; align-items: flex-start; }
+  .head img { height: 15mm; width: auto; margin-top: 1mm; }
+  .doc { text-align: right; }
+  .doc h1 { font-size: 16pt; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); line-height: 1; }
+  .ref { margin-top: 2.5mm; border-collapse: collapse; margin-left: auto; }
+  .ref td { padding: .9mm 0 .9mm 6mm; font-size: 8pt; }
+  .ref td:first-child { color: var(--faint); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 6.8pt; }
+  .ref td:last-child { color: var(--ink); font-weight: 700; text-align: right; }
+
+  .objet { margin-top: 5mm; padding: 3.2mm 4.5mm; background: var(--shade); border-left: 3px solid var(--primary); }
+  .objet .k, .lbl { font-size: 6.8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+  .objet .t { font-size: 10.5pt; font-weight: 700; color: var(--ink); margin: .5mm 0 1mm; }
+
+  h2 { margin-top: 4.6mm; margin-bottom: 2.2mm; font-size: 8.8pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+       display: flex; align-items: baseline; gap: 3mm; break-after: avoid; }
+  h2 .no { color: var(--faint); font-weight: 700; }
+  h2::after { content: ""; flex: 1; border-bottom: 1px solid var(--line); transform: translateY(-2px); }
+  h3 { font-size: 9.4pt; font-weight: 800; color: var(--ink); }
+
+  /* Cartes des skills */
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .card { border: 1px solid var(--line); border-radius: 6px; padding: 3.2mm 3.8mm; break-inside: avoid; }
+  .card.main { border-top: 3px solid var(--blue); }
+  .card .role { font-size: 7.6pt; color: var(--blue); font-weight: 700; margin: .4mm 0 1.6mm; }
+  ul.dash { list-style: none; }
+  ul.dash li { position: relative; padding-left: 10px; margin-bottom: 1mm; font-size: 8.1pt; }
+  ul.dash li::before { content: ""; position: absolute; left: 0; top: .72em; width: 5px; height: 0; border-top: .75pt solid var(--muted); }
+  .scale { display: flex; gap: 1.2mm; margin: 1.4mm 0 1.8mm; }
+  .scale span { flex: 1; text-align: center; font-size: 7pt; font-weight: 700; padding: 1mm 0; border-radius: 3px; color: #fff; }
+  .strates { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm; margin: 1.4mm 0 1.8mm; }
+  .strates div { background: var(--shade); border-radius: 3px; padding: 1.1mm 2mm; font-size: 7.4pt; }
+  .strates div b { color: var(--blue); }
+  .note { font-size: 7.6pt; color: var(--muted); margin-top: 1.6mm; }
+
+  /* Méthode : flux */
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+  .step { background: var(--shade); border-radius: 5px; padding: 2.6mm 3mm; position: relative; }
+  .step .n { font-size: 15pt; font-weight: 800; color: var(--ink); line-height: 1.05; }
+  .step .u { font-size: 7pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); margin-top: .5mm; }
+  .step p { font-size: 7.6pt; margin-top: 1.2mm; line-height: 1.35; }
+  .arms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; margin-top: 2.5mm; }
+  .arm { border-left: 4px solid; padding: .6mm 0 .6mm 2.4mm; font-size: 7.6pt; line-height: 1.35; }
+  .arm b { display: block; font-size: 8.2pt; }
+
+  /* Tuiles */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+  .tile { border: 1px solid var(--line); border-radius: 6px; padding: 2.6mm 3mm; }
+  .tile .v { font-size: 17pt; font-weight: 800; color: var(--ink); line-height: 1.05; letter-spacing: -.01em; }
+  .tile .v small { font-size: 9pt; font-weight: 700; }
+  .tile p { font-size: 7.5pt; margin-top: 1mm; line-height: 1.32; }
+
+  /* Graphiques */
+  .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 6mm; margin-top: 3.5mm; }
+  .chart { break-inside: avoid; }
+  .chart h4 { font-size: 8.4pt; font-weight: 800; color: var(--ink); }
+  .chart .sub { font-size: 7.2pt; color: var(--muted); margin: .3mm 0 1.6mm; }
+  .chart svg { display: block; overflow: visible; }
+  .bar-row { display: grid; grid-template-columns: 25mm 1fr 13mm; align-items: center; gap: 2mm; height: 5.2mm; }
+  .bar-row .lab { font-size: 7.4pt; color: var(--ink); font-weight: 600; white-space: nowrap; }
+  .track { position: relative; height: 3.4mm; }
+  .bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 2px 2px 0; }
+  .bar-row .val { font-size: 7.6pt; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .bar-row .na { font-size: 7pt; color: var(--faint); font-style: italic; }
+  .axis { display: grid; grid-template-columns: 25mm 1fr 13mm; gap: 2mm; margin-top: .6mm; }
+  .axis .ticks { position: relative; height: 3mm; border-top: 1px solid var(--line); }
+  .axis .ticks span { position: absolute; top: .5mm; transform: translateX(-50%); font-size: 6.4pt; color: var(--faint); }
+  .dot-track { position: relative; height: 3.4mm; }
+  .dot-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dotted var(--hair); }
+  .dot { position: absolute; top: 50%; width: 3.1mm; height: 3.1mm; margin: -1.55mm 0 0 -1.55mm; border-radius: 50%; border: 1.2px solid #fff; }
+
+  /* Retenir */
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 5mm; align-items: start; }
+  ol.acc { list-style: none; counter-reset: a; }
+  ol.acc li { counter-increment: a; position: relative; padding: 1.4mm 0 1.4mm 7.5mm; border-bottom: 1px solid var(--hair); font-size: 8pt; line-height: 1.38; }
+  ol.acc li:last-child { border-bottom: none; }
+  ol.acc li::before { content: counter(a); position: absolute; left: 0; top: 1.7mm; width: 4.4mm; height: 4.4mm; border-radius: 50%; background: var(--primary); color: #fff;
+                      font-size: 6.8pt; font-weight: 700; display: block; text-align: center; line-height: 4.4mm; }
+  .box { padding: 3mm 4mm; border: 1px solid var(--line); border-radius: 6px; break-inside: avoid; }
+  .box.dark { background: var(--primary); border-color: var(--primary); color: #cbd5e1; }
+  .box.dark .lbl { color: #94a3b8; margin-bottom: 1mm; }
+  .box.dark b { color: #fff; }
+  table.kv { width: 100%; border-collapse: collapse; }
+  .kv td { padding: 1.25mm 2mm; border-bottom: 1px solid var(--hair); vertical-align: top; font-size: 7.6pt; line-height: 1.32; }
+  .kv tr:last-child td { border-bottom: none; }
+  .kv td:first-child { width: 31mm; color: var(--ink); font-weight: 700; }
+  .kv td.vis { width: 24mm; color: var(--blue); font-weight: 600; }
+  .small { font-size: 7.1pt; color: var(--muted); line-height: 1.38; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <img src="logo-color.png" alt="MgLytics">
+    <div class="doc">
+      <h1>Synthèse</h1>
+      <table class="ref">
+        <tr><td>Date</td><td>25 novembre 2026, errata du 26/11</td></tr>
+        <tr><td>Cadre</td><td>version 2026.11.24, révisée le 24/11</td></tr>
+      </table>
+    </div>
+  </header>
+
+  <section class="objet">
+    <div class="k">Objet</div>
+    <div class="t">Cadre méthodologique IA MgLytics : ce qu'il fait et ce qu'il change, mesuré</div>
+    <p>Un cadre ouvert (licence CC BY 4.0, mglytics.be/methodologie_ia) qui donne à un assistant IA une méthode de vérification des faits. Il se compose de deux « skills », des instructions que l'assistant charge quand la demande s'y prête. Ce document présente le cadre, puis une évaluation contrôlée de 384 essais menée les 24 et 25 novembre 2026.</p>
+  </section>
+
+  <h2><span class="no">01</span>Le cadre et ses deux skills</h2>
+  <div class="cards">
+    <div class="card main">
+      <h3>cadre-fact-checking-ia</h3>
+      <div class="role">Le protocole principal : comment vérifier et répondre</div>
+      <ul class="dash">
+        <li><b>Cadrer la question</b> : interprétation annoncée, prémisse vérifiée et corrigée en premier.</li>
+        <li><b>Chercher contre soi</b> : au moins une recherche de réfutation, 2 à 3 sources indépendantes par fait majeur.</li>
+        <li><b>Dater</b> : source contemporaine du fait, dernier millésime pour les statistiques, pas de causalité à rebours.</li>
+        <li><b>Qualifier la certitude</b> sur une échelle commune :</li>
+      </ul>
+      <div class="scale">
+        <span style="background:#1f3b5c">Je peux confirmer</span><span style="background:#4b779e">Probable</span><span style="background:#64748b">Possible</span><span style="background:#94a3b8">Incertain</span>
+      </div>
+      <ul class="dash">
+        <li><b>Plafond</b> : une étude ou un rapport seul ne suffit jamais pour « Je peux confirmer » ; un relais de presse n'est pas une source de plus.</li>
+        <li><b>Rendre vérifiable</b> : références [n] dans le texte, lien exact de chaque source, tableau d'audit final (orientation, date, cohérence temporelle).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>sources-academiques</h3>
+      <div class="role">Le module complémentaire : quelles sources, et ce qu'elles valent</div>
+      <ul class="dash">
+        <li><b>Prioriser</b> les sources académiques (par défaut) ou les <b>exiger</b> seules si la demande le précise.</li>
+        <li><b>Classer chaque document</b> dans une strate, et le signaler :</li>
+      </ul>
+      <div class="strates">
+        <div><b>1</b> Revue à comité de lecture</div>
+        <div><b>2</b> Prépublication, thèse, working paper</div>
+        <div><b>3</b> Rapport d'institution de recherche</div>
+        <div><b>4</b> Données officielles (statistiques, registres)</div>
+      </div>
+      <ul class="dash">
+        <li><b>Hors strates</b> : presse, think tanks privés, sites commerciaux, signalés comme tels.</li>
+        <li><b>Exceptions encadrées</b> : texte officiel pour le contenu d'une norme ; presse financière pour des données de marché récentes.</li>
+        <li><b>Seule</b>, la skill rappelle de charger aussi le protocole de vérification.</li>
+      </ul>
+      <p class="note">Les deux skills partagent la même échelle de certitude. Chargées ensemble, la strate s'ajoute comme colonne du tableau d'audit.</p>
+    </div>
+  </div>
+
+  <h2><span class="no">02</span>Comment le cadre a été évalué</h2>
+  <div class="flow">
+    <div class="step"><div class="n">384</div><div class="u">essais</div><p>12 questions (économie, droit, santé, science appliquée) × 4 bras × 2 modèles (GLM 5.3, Mistral Large 4) × 4 répétitions, avec recherche web.</p></div>
+    <div class="step"><div class="n">Niveau 1</div><div class="u">mesures automatiques</div><p>Sur les 384 essais : réponses abouties, sources, liens reconstruits ou morts, pages réellement lues, recherches, coût. Compté, jamais jugé.</p></div>
+    <div class="step"><div class="n">Niveau 2</div><div class="u">exactitude</div><p>188 réponses tirées au hasard, notées en aveugle par 2 correcteurs IA indépendants sur 12 grilles de référence établies à partir de 43 sources archivées.</p></div>
+    <div class="step"><div class="n">Arbitrage</div><div class="u">à la source</div><p>Une erreur ne compte que si une source datée la contredit. Méthode, scripts, données et empreintes publiés : tout est recalculable.</p></div>
+  </div>
+  <div class="arms">
+    <div class="arm" style="border-color:var(--a1)"><b>Sans cadre</b>La question seule.</div>
+    <div class="arm" style="border-color:var(--a2)"><b>Placebo</b>Une ligne : « vérifie les faits, cite tes sources avec leur lien, signale l'incertain ».</div>
+    <div class="arm" style="border-color:var(--a3)"><b>Fact-checking seul</b>Le protocole principal.</div>
+    <div class="arm" style="border-color:var(--a4)"><b>Cadre complet</b>Les deux skills.</div>
+  </div>
+  <p class="small" style="margin-top:2.2mm">Le placebo répond à la question que tout utilisateur se pose : « une consigne simple ne suffit-elle pas ? ». Comparer le protocole au placebo, et non à l'absence de consigne, isole l'effet propre du cadre.</p>
+
+  <!-- ===================== PAGE 2 ===================== -->
+  <div class="page2"></div>
+  <h2 style="margin-top:0"><span class="no">03</span>Résultats</h2>
+  <div class="tiles">
+    <div class="tile"><div class="v">100 %</div><p>de réponses sourcées dès la <b>consigne d'une ligne</b> (placebo), contre 5 % sans consigne. Citer ne demande pas le cadre.</p></div>
+    <div class="tile"><div class="v">÷ 2 <small>à</small> 3</div><p>de <b>liens reconstruits</b> (adresses absentes des résultats de recherche) avec le protocole, par rapport au placebo.</p></div>
+    <div class="tile"><div class="v">+4 <small>pts</small></div><p>de <b>faits clés couverts</b> avec le protocole principal (94 % contre 89 %). Gain net mais modeste.</p></div>
+    <div class="tile"><div class="v">× 1,6 <small>à</small> 2</div><p>de <b>coût</b> par réponse par rapport au placebo, recherches web comprises ; 2,3 à 3 fois plus de temps.</p></div>
+  </div>
+
+  <div class="charts">
+    <!-- 1. Pages réellement lues -->
+    <div class="chart">
+      <h4>Le protocole fait lire les sources</h4>
+      <div class="sub">Part des liens cités dont la page a été ouverte par le modèle (384 essais)</div>
+      <!--SVG:1-->
+<svg viewBox="0 0 330 94" width="100%" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="12" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Sans cadre</text>
+<text x="330" y="12" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">0 %</text>
+<text x="0" y="31" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Placebo</text>
+<rect x="96" y="21" width="7.8" height="12" rx="2" fill="#64748b"/>
+<rect x="96" y="21" width="2.0" height="12" fill="#64748b"/>
+<text x="330" y="31" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">1 %</text>
+<text x="0" y="50" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Fact-checking seul</text>
+<rect x="96" y="40" width="70.5" height="12" rx="2" fill="#4b779e"/>
+<rect x="96" y="40" width="2.0" height="12" fill="#4b779e"/>
+<text x="330" y="50" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">9 %</text>
+<text x="0" y="69" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Cadre complet</text>
+<rect x="96" y="59" width="148.8" height="12" rx="2" fill="#1f3b5c"/>
+<rect x="96" y="59" width="2.0" height="12" fill="#1f3b5c"/>
+<text x="330" y="69" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">19 %</text>
+<line x1="96" y1="79" x2="284" y2="79" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="96.0" y="89" font-size="8" fill="#94a3b8" text-anchor="start" font-family="PJS, Helvetica, sans-serif">0 %</text>
+<text x="174.3" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">10 %</text>
+<text x="252.7" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">20 %</text>
+</svg>
+<!--/SVG:1-->
+    </div>
+    <!-- 2. Liens reconstruits -->
+    <div class="chart">
+      <h4>Et réduit les liens reconstruits</h4>
+      <div class="sub">Liens cités absents des résultats de recherche, en % des liens cités</div>
+      <!--SVG:2-->
+<svg viewBox="0 0 330 94" width="100%" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="12" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Sans cadre</text>
+<text x="330" y="12" font-size="8.6" font-style="italic" fill="#94a3b8" text-anchor="end" font-family="PJS, Helvetica, sans-serif">22 liens seulement</text>
+<text x="0" y="31" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Placebo</text>
+<rect x="96" y="21" width="165.4" height="12" rx="2" fill="#64748b"/>
+<rect x="96" y="21" width="2.0" height="12" fill="#64748b"/>
+<text x="330" y="31" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">4,4 %</text>
+<text x="0" y="50" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Fact-checking seul</text>
+<rect x="96" y="40" width="56.4" height="12" rx="2" fill="#4b779e"/>
+<rect x="96" y="40" width="2.0" height="12" fill="#4b779e"/>
+<text x="330" y="50" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">1,5 %</text>
+<text x="0" y="69" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Cadre complet</text>
+<rect x="96" y="59" width="86.5" height="12" rx="2" fill="#1f3b5c"/>
+<rect x="96" y="59" width="2.0" height="12" fill="#1f3b5c"/>
+<text x="330" y="69" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">2,3 %</text>
+<line x1="96" y1="79" x2="284" y2="79" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="96.0" y="89" font-size="8" fill="#94a3b8" text-anchor="start" font-family="PJS, Helvetica, sans-serif">0 %</text>
+<text x="171.2" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">2 %</text>
+<text x="246.4" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">4 %</text>
+</svg>
+<!--/SVG:2-->
+    </div>
+    <!-- 3. Exactitude : points -->
+    <div class="chart">
+      <h4>L'exactitude est élevée partout</h4>
+      <div class="sub">Faits clés couverts (●) et fait le plus récent présent (○), 188 réponses notées en aveugle</div>
+      <!--SVG:3-->
+<svg viewBox="0 0 330 94" width="100%" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="12" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Sans cadre</text>
+<line x1="96" y1="8.0" x2="284" y2="8.0" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="1.5 2"/>
+<line x1="133.6" y1="8.0" x2="202.5" y2="8.0" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="133.6" cy="8.0" r="4.3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+<circle cx="202.5" cy="8.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.2"/>
+<text x="330" y="12" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">87 · 76</text>
+<text x="0" y="31" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Placebo</text>
+<line x1="96" y1="27.0" x2="284" y2="27.0" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="1.5 2"/>
+<line x1="158.7" y1="27.0" x2="215.1" y2="27.0" stroke="#64748b" stroke-width="1.4"/>
+<circle cx="158.7" cy="27.0" r="4.3" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<circle cx="215.1" cy="27.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<text x="330" y="31" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">89 · 80</text>
+<text x="0" y="50" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Fact-checking seul</text>
+<line x1="96" y1="46.0" x2="284" y2="46.0" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="1.5 2"/>
+<line x1="190.0" y1="46.0" x2="246.4" y2="46.0" stroke="#4b779e" stroke-width="1.4"/>
+<circle cx="190.0" cy="46.0" r="4.3" fill="#ffffff" stroke="#4b779e" stroke-width="1.8"/>
+<circle cx="246.4" cy="46.0" r="4.6" fill="#4b779e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="330" y="50" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">94 · 85</text>
+<text x="0" y="69" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Cadre complet</text>
+<line x1="96" y1="65.0" x2="284" y2="65.0" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="1.5 2"/>
+<line x1="221.3" y1="65.0" x2="240.1" y2="65.0" stroke="#1f3b5c" stroke-width="1.4"/>
+<circle cx="221.3" cy="65.0" r="4.3" fill="#ffffff" stroke="#1f3b5c" stroke-width="1.8"/>
+<circle cx="240.1" cy="65.0" r="4.6" fill="#1f3b5c" stroke="#ffffff" stroke-width="1.2"/>
+<text x="330" y="69" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">93 · 90</text>
+<line x1="96" y1="79" x2="284" y2="79" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="96.0" y="89" font-size="8" fill="#94a3b8" text-anchor="start" font-family="PJS, Helvetica, sans-serif">70 %</text>
+<text x="158.7" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">80 %</text>
+<text x="221.3" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">90 %</text>
+<text x="284.0" y="89" font-size="8" fill="#94a3b8" text-anchor="end" font-family="PJS, Helvetica, sans-serif">100 %</text>
+</svg>
+<!--/SVG:3-->
+      <p class="small" style="margin-top:1.4mm">Prémisse corrigée dans 100 % des réponses de chaque bras. Erreurs vérifiées : 0,04 à 0,11 par réponse, sans écart démontré entre bras.</p>
+    </div>
+    <!-- 4. Coût -->
+    <div class="chart">
+      <h4>La rigueur a un coût</h4>
+      <div class="sub">Coût moyen par essai, en millièmes de dollar (jetons et recherches web)</div>
+      <!--SVG:4-->
+<svg viewBox="0 0 330 94" width="100%" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="12" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Sans cadre</text>
+<rect x="96" y="2" width="60.2" height="12" rx="2" fill="#94a3b8"/>
+<rect x="96" y="2" width="2.0" height="12" fill="#94a3b8"/>
+<text x="330" y="12" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">144</text>
+<text x="0" y="31" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Placebo</text>
+<rect x="96" y="21" width="83.1" height="12" rx="2" fill="#64748b"/>
+<rect x="96" y="21" width="2.0" height="12" fill="#64748b"/>
+<text x="330" y="31" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">199</text>
+<text x="0" y="50" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Fact-checking seul</text>
+<rect x="96" y="40" width="129.1" height="12" rx="2" fill="#4b779e"/>
+<rect x="96" y="40" width="2.0" height="12" fill="#4b779e"/>
+<text x="330" y="50" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">309</text>
+<text x="0" y="69" font-size="9.6" font-weight="600" fill="#0f172a" font-family="PJS, Helvetica, sans-serif">Cadre complet</text>
+<rect x="96" y="59" width="169.2" height="12" rx="2" fill="#1f3b5c"/>
+<rect x="96" y="59" width="2.0" height="12" fill="#1f3b5c"/>
+<text x="330" y="69" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" font-family="PJS, Helvetica, sans-serif">405</text>
+<line x1="96" y1="79" x2="284" y2="79" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="96.0" y="89" font-size="8" fill="#94a3b8" text-anchor="start" font-family="PJS, Helvetica, sans-serif">0</text>
+<text x="179.6" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">200</text>
+<text x="263.1" y="89" font-size="8" fill="#94a3b8" text-anchor="middle" font-family="PJS, Helvetica, sans-serif">400</text>
+</svg>
+<!--/SVG:4-->
+      <p class="small" style="margin-top:1.4mm">Durée moyenne : 26 s, 36 s, 83 s et 114 s. Réponses deux fois plus longues avec le protocole.</p>
+    </div>
+  </div>
+
+  <h2><span class="no">04</span>Ce qu'il faut retenir</h2>
+  <div class="two">
+    <ol class="acc">
+      <li><b>Le cadre rend les réponses vérifiables.</b> Sources lues, liens exacts, niveau de certitude et tableau d'audit : le lecteur peut contrôler chaque affirmation.</li>
+      <li><b>Il ne les rend pas nettement plus exactes</b> sur des questions bien couvertes par le web : une consigne simple fait presque aussi bien (effet plafond).</li>
+      <li><b>Le protocole principal suffit</b> dans la plupart des cas ; le module académique sert quand la qualité des sources compte.</li>
+      <li><b>Les erreurs restantes</b> tiennent surtout aux données révisées (millésimes) et à l'outil de recherche (pages disparues), que le texte du cadre ne corrige pas.</li>
+    </ol>
+    <div>
+      <div class="box dark">
+        <div class="lbl">En une phrase</div>
+        <p><b>Le cadre ne promet pas des réponses sans faute : il rend les fautes visibles et contrôlables</b>, pour un coût 1,6 à 2 fois supérieur à une simple consigne.</p>
+      </div>
+      <p class="small" style="margin-top:2.2mm"><b>Fiabilité de l'évaluation.</b> Accord entre les deux correcteurs : 98 % (kappa 0,93). Limites : 12 questions choisies, correcteurs IA de la même famille sans validation humaine, aveugle partiel, 61 des 84 affirmations hors grille contrôlées restées invérifiables. Une série sur des questions plus difficiles (sources rares, données contradictoires) testerait mieux un gain d'exactitude.</p>
+    </div>
+  </div>
+
+  <h2><span class="no">05</span>Métriques visuelles proposées pour le suivi</h2>
+  <table class="kv">
+    <tr><td>Pages réellement lues</td><td class="vis">Barres par bras</td><td>Part des sources ouvertes plutôt que citées d'après un extrait. Indicateur le plus sensible au protocole.</td></tr>
+    <tr><td>Liens reconstruits et morts</td><td class="vis">Barres empilées</td><td>Vérifiabilité concrète pour le lecteur : un lien qui ne mène nulle part ruine la traçabilité.</td></tr>
+    <tr><td>Couverture des faits clés</td><td class="vis">Graphique à points</td><td>Exactitude mesurée sur grille sourcée ; à suivre par domaine (droit, santé, économie, science).</td></tr>
+    <tr><td>Erreurs vérifiées</td><td class="vis">Tuile + liste</td><td>Nombre par réponse et nature de chaque erreur (millésime, attribution, référence inventée).</td></tr>
+    <tr><td>Coût et durée</td><td class="vis">Barres + ratio</td><td>Coût de la rigueur par rapport à une consigne simple, pour décider quand charger le cadre.</td></tr>
+  </table>
+
+</div>
+</body>
+</html>

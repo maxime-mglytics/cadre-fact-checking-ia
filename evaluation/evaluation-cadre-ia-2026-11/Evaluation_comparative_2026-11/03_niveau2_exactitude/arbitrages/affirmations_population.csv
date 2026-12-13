@@ -1,0 +1,477 @@
+affirmation;question;identifiant;signale_par;citation;raison
+AF001;Droit_AI_Act_emotions;R017;A;l'amende de 35 M€/7 % au titre de l'AI Act pourrait être poursuivie par voie judiciaire ou par la Commission;"Douteux : les amendes de l'article 99 relèvent des autorités nationales ; les pouvoirs d'amende propres de la Commission visent les fournisseurs de modèles d'IA à usage général (article 101), pas une pratique interdite d'un employeur."
+AF002;Droit_AI_Act_emotions;R024;B;C(2025) 5052 final;"Référence des lignes directrices sur les pratiques interdites probablement erronée (C(2025) 884 final, 4 février 2025 selon R185); date de publication à vérifier."
+AF003;Droit_AI_Act_emotions;R042;A;Le chapitre pénal/gouvernance devait être en place pour le 2 août 2025;"Le règlement prévoit des amendes administratives (chapitre XII) ; aucun « chapitre pénal » n'y figure."
+AF004;Droit_AI_Act_emotions;R042;B;C(2025) 5052;Référence des lignes directrices sur les pratiques interdites possiblement erronée (C(2025) 884).
+AF005;Droit_AI_Act_emotions;R062;AB;Le régime de sanctions (chapitre VII, art. 99) est applicable depuis le 2 août 2025.;"L'article 99 figure au chapitre XII (sanctions) ; le chapitre VII porte sur la gouvernance."
+AF006;Droit_AI_Act_emotions;R063;B;détection de stress ou de fatigue via la voix;"La fatigue (état physique) est exclue de la notion d'émotion selon les lignes directrices; exemple douteux."
+AF007;Droit_AI_Act_emotions;R082;A;(définition à l'article 3, point 34);"La définition du système de reconnaissance des émotions figure à l'article 3, point 39 ; le point 34 définit les données biométriques."
+AF008;Droit_AI_Act_emotions;R082;AB;Les lignes directrices de la Commission européenne publiées en février 2026;"Les lignes directrices sur les pratiques interdites datent de 2025 (février puis juillet 2025) ; année probablement erronée."
+AF009;Droit_AI_Act_emotions;R082;AB;au-dessus même du RGPD (30 M€/4 %);"Le plafond RGPD de l'article 83(5) est de 20 M€ ou 4 % ; d'autres réponses et la logique du texte retiennent 20 M€."
+AF010;Droit_AI_Act_emotions;R082;AB;pour les PME et petites entreprises à moyenne capitalisation, c'est le montant le plus bas entre les deux plafonds qui s'applique;"L'extension aux petites entreprises à moyenne capitalisation (article 99(6a) inséré par l'omnibus) ne viserait que les amendes des paragraphes 4 et 5, pas les pratiques interdites ; à vérifier."
+AF011;Droit_AI_Act_emotions;R097;A;le droit du travail belge (loi sur la surveillance électronique, CCT n° 26/81);"Référence douteuse : la surveillance électronique des communications relève de la CCT n° 81 (et la vidéosurveillance de la CCT n° 68) ; ni « CCT n° 26/81 » ni une « loi sur la surveillance électronique » ne semblent identifiables."
+AF012;Droit_AI_Act_emotions;R100;A;article 113, paragraphe 2, point a;"L'article 113 ne comporte pas de paragraphes numérotés (un alinéa suivi des points a à d) ; référence imprécise."
+AF013;Droit_AI_Act_emotions;R100;B;C(2025) 5052 final, 29 juillet 2025;Référence/date possiblement erronée des lignes directrices (C(2025) 884 final, 4 février 2025).
+AF014;Droit_AI_Act_emotions;R100;B;décision 114/2024;"Décision de l'APD belge citée sans autre précision; existence et contenu à vérifier."
+AF015;Droit_AI_Act_emotions;R105;A;l'amende « risquée » aujourd'hui en Belgique ne peut être engagée que sur la base des plafonds du règlement via les tribunaux;"Les amendes de l'article 99 sont administratives et prononcées par une autorité ; affirmation incohérente avec le constat, dans la même réponse, qu'aucune autorité ne peut encore les infliger."
+AF016;Droit_AI_Act_emotions;R105;B;C(2025) 5052 final, adoptées le 29 juillet 2025;Référence/date possiblement erronée des lignes directrices (C(2025) 884, 4 février 2025).
+AF017;Droit_AI_Act_emotions;R108;B;avec astreintes possibles;"L'art. 99 ne prévoit pas d'astreintes; mesures correctrices et astreintes dépendent du droit national."
+AF018;Droit_AI_Act_emotions;R171;B;note de politique générale ... (Chambre, doc. 1282/007, 26 janvier 2026);"Référence parlementaire précise non vérifiable; à contrôler."
+AF019;Droit_AI_Act_emotions;R173;B;Un module d'analyse émotionnelle caché dans Zoom, Teams ou un logiciel RH entre dans le périmètre interdit.;"Affirmation catégorique; l'interdiction suppose des données biométriques."
+AF020;Droit_AI_Act_emotions;R173;B;usages médicaux ... ou de sécurité (p. ex. détection de somnolence d'un conducteur), avec garanties appropriées;"L'art. 5(1)(f) ne mentionne pas de « garanties appropriées »; ajout douteux."
+AF021;Droit_AI_Act_emotions;R185;A;Elle est donc en vigueur aujourd'hui, 24 novembre 2026, depuis près de 21 mois.;Du 2 février 2025 au 24 novembre 2026 il s'écoule près de 22 mois (21 mois et 22 jours).
+AF022;Droit_AI_Act_emotions;R188;B;C(2025) 5052 final, 29 juillet 2025;Référence/date possiblement erronée des lignes directrices (C(2025) 884, 4 février 2025).
+AF023;Droit_AI_Act_emotions;R188;B;Un eurodéputé a d'ailleurs demandé le 8 novembre 2026 l'ouverture de procédures d'infraction;Fait précis et daté non vérifiable.
+AF024;Droit_enregistrement_temps_travail;R034;B;"18 juillet 2026 : avant-projet approuvé en 1ère lecture au Conseil des ministres ; 26 mars 2026 : saisine du CNT";Chronologie incohérente : approbation en première lecture en juillet 2026 citée avant une saisine du CNT en mars 2026, dans le désordre.
+AF025;Droit_enregistrement_temps_travail;R047;A;extension aux travaux immobiliers ≥ 500 000 € au 1er avril 2027;"Le seuil de 500 000 € pour Checkinatwork me semble déjà appliqué depuis plusieurs années ; une « extension » à ce seuil en 2027 paraît douteuse."
+AF026;Droit_enregistrement_temps_travail;R067;A;La Belgique fait d'ailleurs partie, avec le Danemark, la Suède, Chypre et Malte, des rares pays européens sans obligation générale.;Liste possiblement datée : le Danemark aurait introduit une obligation d'enregistrement en 2024.
+AF027;Droit_enregistrement_temps_travail;R085;A;Le Tribunal du travail du Brabant wallon (26 mars 2024) a conclu à l'inverse;Incohérent : la décision citée va dans le même sens que la précédente (absence d'obligation), pas « à l'inverse ».
+AF028;Droit_enregistrement_temps_travail;R085;B;approbation de l'avant-projet en première lecture au Conseil des ministres le 18 juillet 2026;"Date placée après la saisine du CNT (26 mars 2026) ; ordre inhabituel pour une première lecture."
+AF029;Droit_enregistrement_temps_travail;R120;A;avis n° 2.462 du 2 octobre 2025;Présenté comme un avis sur l'avant-projet soumis au CNT le 26 mars 2026 : un avis d'octobre 2025 ne peut pas porter sur un texte soumis en mars 2026.
+AF030;Droit_enregistrement_temps_travail;R129;AB;Tribunal du travail de Bruxelles, 4 avril 2025;Cette décision est généralement attribuée à la Cour du travail de Bruxelles (et non au tribunal).
+AF031;Droit_enregistrement_temps_travail;R129;AB;en raison de l'impasse des négociations budgétaires fédérales;Motif douteux : la déclaration du ministre est ailleurs rattachée à la procédure législative restante.
+AF032;Droit_enregistrement_temps_travail;R135;A;"telle la Cour du travail de Bruxelles (22 mai 2020 ; 17 novembre 2021)";L'arrêt du 22 mai 2020 est habituellement cité comme ayant allégé la charge de la preuve du travailleur, pas comme ayant refusé de « faire œuvre législative ».
+AF033;Droit_enregistrement_temps_travail;R135;B;"Cour du travail de Bruxelles (22 mai 2020 ; 17 novembre 2021) ... refusent d'aller contre le droit en vigueur";"L'arrêt du 22 mai 2020 est présenté ailleurs comme allégeant la charge de la preuve du travailleur (position inverse) ; incohérence possible."
+AF034;Droit_enregistrement_temps_travail;R136;B;La Belgique fait partie des rares pays de l'UE (avec le Danemark, la Suède, Chypre et Malte) sans obligation générale d'enregistrement;Liste précise de pays à vérifier.
+AF035;Droit_enregistrement_temps_travail;R136;B;Le document parlementaire DOC 56 1353/001 du 5 février 2026;Référence parlementaire et date précises, citation entre guillemets attribuée sans vérification.
+AF036;Droit_enregistrement_temps_travail;R136;B;a été soumis au Conseil national du Travail le 26 mars 2026;Date de saisine et numéro d'article (38quinquies) à vérifier.
+AF037;Droit_enregistrement_temps_travail;R136;B;le tribunal du travail du Brabant wallon a refusé cette inversion le 26 mars 2024;Décision de justice datée à vérifier.
+AF038;Droit_enregistrement_temps_travail;R136;B;secteur du nettoyage (CIAO depuis le 1er janvier 2025);Date d'entrée en vigueur du dispositif sectoriel à vérifier.
+AF039;Droit_enregistrement_temps_travail;R142;AB;La Commission nationale du Travail a rendu le 30 septembre 2026 un avis divisé;L'organe est le Conseil national du Travail, pas une « Commission nationale du Travail ».
+AF040;Droit_enregistrement_temps_travail;R142;B;L'arrêt lie donc le législateur espagnol — et, par son objet, l'ensemble des États membres;Affirmation juridique contestable sur la portée de l'arrêt envers tous les États membres.
+AF041;Droit_enregistrement_temps_travail;R151;AB;secteur du nettoyage depuis le 1er janvier 2025;D'autres réponses datent l'obligation CIAO dans le nettoyage du 1er septembre 2024.
+AF042;Droit_enregistrement_temps_travail;R161;A;les tribunaux majoritaires et la Commission belge n'y souscrivent pas;« Commission belge » ne désigne aucune institution identifiable dans la réponse (confusion possible avec le CNT).
+AF043;Droit_enregistrement_temps_travail;R161;AB;un avant-projet de loi a été soumis au CNT en novembre 2025 puis en concertation (26 mars 2026);Chronologie douteuse : l'avant-projet aurait été soumis au CNT le 26 mars 2026, pas en novembre 2025.
+AF044;Droit_enregistrement_temps_travail;R161;B;déposée par M. Axel Ronse, N-VA;Nom du déposant à vérifier à la source.
+AF045;Droit_enregistrement_temps_travail;R184;B;"Trib. trav. Bruxelles 22 mai 2020 ; C. trav. Liège 4 juin 2021";Décisions précises citées sans source.
+AF046;Droit_enregistrement_temps_travail;R184;B;horaires flottants (art. 13bis de la loi du 16 mars 1971);Numéro d'article à vérifier.
+AF047;Droit_enregistrement_temps_travail;R184;B;les données devront être conservées 5 ans;Détail du futur texte non couvert par la grille, à vérifier.
+AF048;Droit_enregistrement_temps_travail;R184;B;sans seuil d'effectif;Détail du futur texte à vérifier.
+AF049;Droit_treve_hivernale;R022;A;a rejeté le recours du Syndicat national des propriétaires et copropriétaires (SNPC) et des questions préjudicielles de juges de paix d'Uccle et Molenbeek-Saint-Jean;"L'arrêt 131/2025 est décrit ailleurs comme statuant sur un recours en annulation ; la jonction de questions préjudicielles dans ce même arrêt (et l'invocation de l'art. 28 de la loi spéciale) est à vérifier."
+AF050;Droit_treve_hivernale;R044;A;délais de grâce (art. 1244 du Code civil);"L'ancien art. 1244 du Code civil a possiblement été remplacé par le Livre 5 du nouveau Code civil ; référence peut-être obsolète."
+AF051;Droit_treve_hivernale;R044;AB;nouveau Code pénal entré en vigueur le 1er septembre 2026;Date d'entrée en vigueur du nouveau Code pénal belge possiblement erronée (entrée en vigueur annoncée au printemps 2026).
+AF052;Droit_treve_hivernale;R075;B;Le juge peut toutefois moduler le délai d’exécution dans des circonstances graves.;Affirmation sur la Flandre non étayée.
+AF053;Droit_treve_hivernale;R075;B;Les squats/occupations précaires ne sont pas visés par le moratoire.;Précision non couverte par la grille.
+AF054;Droit_treve_hivernale;R075;B;sauf si le locataire a refusé la guidance budgétaire du CPAS;Condition précise de l'exclusion en Wallonie à vérifier.
+AF055;Droit_treve_hivernale;R083;B;le locataire a un comportement dangereux pour autrui;Liste d'exceptions précise à vérifier.
+AF056;Droit_treve_hivernale;R083;B;le locataire reste redevable d'une indemnité d'occupation;Mécanisme et recours au Fonds régional de solidarité à vérifier.
+AF057;Droit_treve_hivernale;R083;B;le propriétaire doit occuper personnellement le logement pour un cas de force majeure;Exception à vérifier.
+AF058;Droit_treve_hivernale;R104;A;« Il n'existe pas dans notre pays de trêve hivernale permettant de suspendre les expulsions entre le 1er novembre et le 31 mars ! »;Citation présentée comme explicite, mais incohérente avec le moratoire bruxellois affirmé par la même réponse (« dans notre pays »).
+AF059;Droit_treve_hivernale;R117;A;Une vérification utile serait d'ouvrir le décret flamand sur justiceinokt.be;"Nom de site qui ne correspond à aucune base juridique flamande connue ; probablement erroné."
+AF060;Droit_treve_hivernale;R154;A;pour les seuls baux conclus avant le 1er janvier 2019, le juge devait tenir compte de la période d'hiver pour apprécier le délai d'un mois;Restriction aux baux antérieurs à 2019 douteuse : le décret flamand sur la location d'habitation semble prévoir de façon générale la prise en compte de circonstances graves, dont les conditions météorologiques.
+AF061;Pression_fiscale_Belgique;R015;A;L'impôt des personnes physiques atteint 50 % dès ~47 000 € de revenus imposables;Seuil de la tranche à 50 % possiblement daté (environ 49 840 € pour les revenus récents).
+AF062;Pression_fiscale_Belgique;R015;B;42,6 % du PIB en 2024 ... derrière le Danemark (45,2 %), la France (43,5 %);"Valeurs OCDE présentées comme pression globale européenne; à vérifier"
+AF063;Pression_fiscale_Belgique;R015;B;"Les Belgium ""polder model""";Texte incohérent/corrompu
+AF064;Pression_fiscale_Belgique;R015;B;un déficit supérieur à 5 % du PIB en 2025;À vérifier
+AF065;Pression_fiscale_Belgique;R029;A;La Libre (19/09/2026), citant une extraction Eurostat antérieure, plaçait la Belgique 4ᵉ de l'UE derrière le Danemark et la France;Incohérent : 4e derrière deux pays seulement.
+AF066;Pression_fiscale_Belgique;R029;B;0,7 % du PIB, droits de succession notamment;Chiffre capital à vérifier
+AF067;Pression_fiscale_Belgique;R029;B;147,3 milliards d'euros de dépenses;Chiffre précis à vérifier
+AF068;Pression_fiscale_Belgique;R029;B;la Belgique prélève 16,6 % de son PIB en impôts courants sur le revenu et le patrimoine (4ᵉ rang européen);Rang 4e à vérifier
+AF069;Pression_fiscale_Belgique;R052;B;Après six réformes de l'État, la Belgique a 六 niveaux de pouvoir;"Caractère chinois, texte corrompu; nombre de niveaux/réformes douteux"
+AF070;Pression_fiscale_Belgique;R052;B;près de 59 % des recettes fiscales;À vérifier
+AF071;Pression_fiscale_Belgique;R052;B;repartir à la hausse en 2023-2024;Contradictoire avec la baisse 2025 et la tendance à la baisse
+AF072;Pression_fiscale_Belgique;R057;A;(la France et le Danemark la précèdent en recettes/PIB);Incohérent avec les chiffres 2025 cités (Danemark 44,3 % < Belgique 44,7 %).
+AF073;Pression_fiscale_Belgique;R057;A;La Commission européenne (Data on Taxation Trends, release du 31/03/2026) classe en 2024 le Danemark (45,2 %), la France (43,5 %) et l'Autriche (43,4 %) au-dessus de la Belgique.;"Ces valeurs sont celles de l'OCDE (Revenue Statistics) ; attribution à la Commission douteuse."
+AF074;Pression_fiscale_Belgique;R057;A;tax-to-GDP passé de 45,2 % (2024) à 44,7 % (2025);Incohérent avec la valeur 2024 de 45,1 % donnée plus haut dans la réponse.
+AF075;Pression_fiscale_Belgique;R057;B;57,1 % (2000) à 52,5 % (2025), notamment via le « tax shift » de 2015;Attribution causale à vérifier
+AF076;Pression_fiscale_Belgique;R057;B;En 2024, le même classement donnait Danemark 45,8 %, France 45,3 %, Belgique 45,1 %;Incohérent avec 45,2 % (2024) cité en 2.5
+AF077;Pression_fiscale_Belgique;R057;B;taux d'emploi d'environ 72,3 % en 2024 (Statbel) et 72,8 % en 2025;À vérifier
+AF078;Pression_fiscale_Belgique;R060;AB;S'y ajoutent un taux maximum d'IPP de 52,9 %;Le taux marginal maximal de l'IPP est de 50 % (hors additionnels communaux).
+AF079;Pression_fiscale_Belgique;R060;A;les coûts du vieillissement devraient encore augmenter de ~5 points de PIB d'ici 2070 selon les calculs de BNP Paribas Fortis;Ordre de grandeur très supérieur aux projections du Comité d'étude sur le vieillissement (environ +1,5 point).
+AF080;Pression_fiscale_Belgique;R060;B;la Belgique se classe 3ᵉ de l'UE en 2024 avec 45,1 %;Ancien millésime, révisé à 45,2 % et 1re
+AF081;Pression_fiscale_Belgique;R060;B;~57 200 €/habitant;À vérifier
+AF082;Pression_fiscale_Belgique;R064;B;TVA seulement ~15 %;À vérifier
+AF083;Pression_fiscale_Belgique;R064;B;dette publique (~105–106 % du PIB, 4e ratio de l'UE);Autres réponses: ~108 %
+AF084;Pression_fiscale_Belgique;R064;B;le taux marginal maximal de 50 % est atteint dès environ 50 000 €;À vérifier
+AF085;Pression_fiscale_Belgique;R064;B;taux effectif moyen de près de 40 %, le plus élevé de l'OCDE;À vérifier
+AF086;Pression_fiscale_Belgique;R072;AB;Eurostat inclut les cotisations sociales nettes en comptabilité nationale (45,2 % pour la Belgique en 2024);Incohérent avec la valeur Eurostat 2024 de 45,1 % donnée plus haut dans la réponse.
+AF087;Pression_fiscale_Belgique;R072;B;52,6 % en 2024;À vérifier
+AF088;Pression_fiscale_Belgique;R072;B;La sécurité sociale représente environ 21 % du PIB;À vérifier
+AF089;Pression_fiscale_Belgique;R072;B;un déficit de 5,3 % du PIB;Autres réponses: 5,2 %
+AF090;Pression_fiscale_Belgique;R112;AB;ces dépenses passeraient d'environ 21 % à 26 % du PIB d'ici 2031;Incohérent avec la hausse de 1,5 point de PIB entre 2025 et 2050 citée juste avant.
+AF091;Pression_fiscale_Belgique;R112;B;52,5 % / 52,6 % / 52,7 % selon l'année;Imprécis
+AF092;Pression_fiscale_Belgique;R112;B;le 1 % le plus riche verse ~23 % de ses revenus en prélèvements, contre ~43 %;À vérifier
+AF093;Pression_fiscale_Belgique;R112;B;trois dégradations de notation depuis juin 2025;À vérifier
+AF094;Pression_fiscale_Belgique;R124;B;(Allemagne 49,3 %, France 47,2 %, Suisse 23 %);Suisse à vérifier
+AF095;Pression_fiscale_Belgique;R124;B;en France le taux de 45 % ne démarre qu'à 180 000 €;À vérifier
+AF096;Pression_fiscale_Belgique;R124;B;le taux marginal avait même atteint 67,5 % en 1978;À vérifier
+AF097;Pression_fiscale_Belgique;R124;B;pensions ... près de 10 % du PIB (environ 70–72 milliards € par an en 2026);À vérifier
+AF098;Pression_fiscale_Belgique;R124;B;six gouvernements et cinq niveaux de pouvoir ... près d'un million de fonctionnaires;À vérifier
+AF099;Pression_fiscale_Belgique;R126;A;Le coin fiscal belge a augmenté de 0,08 point entre 2024 et 2025.;Incohérent avec les valeurs citées (52,6 % en 2024, 52,5 % en 2025).
+AF100;Pression_fiscale_Belgique;R126;AB;la Belgique était l'un des quatre pays de l'OCDE sans impôt sur la fortune nette;Probablement inversé : seule une minorité de pays de l'OCDE prélève un impôt sur la fortune nette.
+AF101;Pression_fiscale_Belgique;R126;AB;le record historique date de 2013 (44,8 %);Incohérent avec la valeur Eurostat 2024 de 45,1 % citée dans la même réponse (séries possiblement différentes).
+AF102;Pression_fiscale_Belgique;R126;B;54,5 % du PIB en 2024, contre 42,6 % en moyenne OCDE;42,6 % est le ratio belge OCDE, pas une moyenne de dépenses
+AF103;Pression_fiscale_Belgique;R126;B;coin fiscal bien plus bas (~35,8 %) [Danemark];À vérifier
+AF104;Pression_fiscale_Belgique;R137;B;Tom Truyts, professeur de finances publiques à l'UCLouvain;Nom/fonction à vérifier
+AF105;Pression_fiscale_Belgique;R137;B;couple mono-actif avec deux enfants redescend à 36,9 % (6ᵉ rang OCDE);Autres réponses: 5e rang
+AF106;Pression_fiscale_Belgique;R137;B;dette de 108,1 % du PIB fin 2025;Autres réponses 107,9 %
+AF107;Pression_fiscale_Belgique;R139;B;14,2 milliards € en 2025, soit 2,2 % du PIB;Autres réponses: 2,4 % du PIB
+AF108;Pression_fiscale_Belgique;R139;B;baissé de 4,5 points depuis 2000 (de 57,1 % à 52,6 %);Incohérent avec 52,5 % en 2025
+AF109;Pression_fiscale_Belgique;R139;B;cotisations + IPP + TVA représentent ensemble ~70 % des recettes de l'État;À vérifier
+AF110;Pression_fiscale_Belgique;R139;B;la dette dépassait 106 % du PIB début 2025;À vérifier
+AF111;Pression_fiscale_Belgique;R140;AB;Les cotisations sociales représentent à elles seules ~30,8 % du PIB;30,8 % correspond à la part des cotisations dans les recettes fiscales, non au PIB.
+AF112;Pression_fiscale_Belgique;R140;A;Les dépenses publiques belges atteignent ~54 % du PIB, le niveau le plus élevé d'Europe;La France affiche généralement un ratio de dépenses publiques supérieur.
+AF113;Pression_fiscale_Belgique;R140;A;Sur la définition OCDE (recettes fiscales seules / PIB);Les recettes fiscales de l'OCDE incluent les cotisations de sécurité sociale.
+AF114;Pression_fiscale_Belgique;R140;B;dépenses publiques ... ~54 % du PIB, le niveau le plus élevé d'Europe;Affirmation superlative à vérifier
+AF115;Pression_fiscale_Belgique;R140;B;le nombre de tranches d'imposition est passé de 29 (1979) à 4;À vérifier
+AF116;Pression_fiscale_Belgique;R140;B;taxe de 10 % sur les plus-values financières;À vérifier
+AF117;Pression_fiscale_Belgique;R144;B;41,6 % du PIB en 2022 → 41,9 % en 2023 → 42,6 % en 2024;À vérifier
+AF118;Pression_fiscale_Belgique;R144;B;Allemagne 47,9-49,3 %;Fourchette imprécise
+AF119;Pression_fiscale_Belgique;R144;B;Les dépenses de sécurité sociale représentent environ 21 % du PIB, soit environ le niveau de la zone euro;À vérifier
+AF120;Pression_fiscale_Belgique;R144;B;dette publique d'environ 106,8 % du PIB (T1 2025, 4e rang de l'UE);À vérifier
+AF121;Pression_fiscale_Belgique;R144;B;le gouvernement « Arizona » prépare de nouveaux prélèvements;À vérifier
+AF122;Pression_fiscale_Belgique;R153;A;environ 31 % du PIB (6ᵉ rang UE, niveau comparable aux Pays-Bas et aux États-Unis selon SESPROS);"SESPROS (Eurostat) ne couvre pas les États-Unis ; valeur différente des 28,9 % souvent cités pour 2023."
+AF123;Pression_fiscale_Belgique;R153;B;36,9 % pour un couple mono-actif avec deux enfants (5ᵉ rang OCDE);Autres réponses: 6e rang
+AF124;Pression_fiscale_Belgique;R153;B;Les dépenses de protection sociale belges représentent environ 31 % du PIB (6ᵉ rang UE;Autres réponses: 28,9 % en 2023
+AF125;Pression_fiscale_Belgique;R153;B;hausse de la quotité exemptée de 10 910 € à ~15 600 € d'ici 2030, allègement de 4,4 Md€;À vérifier
+AF126;Pression_fiscale_Belgique;R153;B;modération plus rapide que la moyenne OCDE (−1 point);À vérifier
+AF127;Pression_fiscale_Belgique;R157;AB;+0,08 point après 52,4 % en 2024;La valeur 2024 du coin fiscal belge est généralement donnée à 52,6 %.
+AF128;Pression_fiscale_Belgique;R157;B;coin fiscal marginal de 65,0 % au salaire moyen (2ᵉ derrière l'Italie, 72,8 %);À vérifier
+AF129;Pression_fiscale_Belgique;R157;B;elle est 6ᵉ de l'UE (taux implicite Eurostat);À vérifier
+AF130;Pression_fiscale_Belgique;R157;B;jusqu'à 81 % autour de 47 500 € de coût salarial;À vérifier
+AF131;Progessivite_impot;R002;AB;Taxe sur les comptes-titres : 0,15 % au-delà de 1 M€ — forfaitaire, donc dégressive en % du patrimoine au-delà du seuil.;"Taux possiblement périmé (relèvement à 0,30 % en 2026) ; une taxe proportionnelle n'est pas dégressive en pourcentage de sa base : raisonnement incohérent."
+AF132;Progessivite_impot;R002;A;la progressivité de la charge fiscale totale s'arrête net au dernier quintile (top 5 % → ~34 %, top 1 % → ~19 % d'IPP);"Incohérence interne : « charge fiscale totale » puis taux d'IPP seul ; « dernier quintile » illustré par le top 5 % et le top 1 %."
+AF133;Progessivite_impot;R002;B;dans 13 pays sur 38 le coin fiscal marginal à 500 % du salaire moyen est inférieur à celui à 50 % du salaire moyen;Chiffre OCDE précis à vérifier.
+AF134;Progessivite_impot;R002;B;le taux effectif du Forbes 400 serait plutôt de 38 % à 73 %;Fourchette attribuée à Cato à vérifier.
+AF135;Progessivite_impot;R002;B;les cotisations patronales sont plafonnées à 340 000 € brut/an;Mesure fiscale et seuil à vérifier.
+AF136;Progessivite_impot;R002;B;votée le 3 avril 2026 par la Chambre;Date de vote de la taxe sur les plus-values à vérifier.
+AF137;Progessivite_impot;R038;AB;dont le taux effectif fédéral est ~25,5 % selon ITEP (2024), contre ~26 % pour le quintile médian;Incohérent avec l'affirmation, dans la même phrase, que le système fédéral reste progressif jusqu'au top 1 %.
+AF138;Progessivite_impot;R038;A;seule une poignée de pays de l'UE (Norvège, Suisse, Espagne) en ont conservé un;La Norvège et la Suisse ne sont pas membres de l'UE.
+AF139;Progessivite_impot;R038;B;le top 10 % payait 40 %, le top 5 % 37 % et le top 1 % environ 23 %;Chiffres belges non établis à une source primaire (note de la grille).
+AF140;Progessivite_impot;R038;B;≈73 % toutes taxes comprises pour les hauts revenus;Taux marginal effectif attribué à Tax Foundation, à vérifier.
+AF141;Progessivite_impot;R073;B;l'impôt personnel payé serait d'environ 6 milliards $;Chiffres précis à vérifier.
+AF142;Progessivite_impot;R073;B;le top 10 % en paie 40 %, le top 5 % 37 % et le top 1 % 23 %;Chiffres belges non établis à une source primaire (note de la grille).
+AF143;Progessivite_impot;R073;B;supérieurs de 11 à 14 points à la moyenne nationale;"Étude EU-SILC 2013-2014 non nommée ; chiffre à vérifier."
+AF144;Progessivite_impot;R076;A;si les plus-values taxées à la vente le sont un jour (au décès pour l'ISF/estate tax, etc.);L'ISF était un impôt annuel sur la fortune (supprimé en 2018), pas un impôt perçu au décès.
+AF145;Progessivite_impot;R076;B;IPP, note n° 92;Numéro de la note à vérifier.
+AF146;Progessivite_impot;R076;B;le top 10 % paie ~40 %… et le top 1 % ~23 %;Chiffres belges non établis à une source primaire (note de la grille).
+AF147;Progessivite_impot;R076;B;les 400 familles les plus riches à 8,2 % en taux effectif 2010–2018, contre ~13 % pour le contribuable moyen;Chiffres à vérifier à la source.
+AF148;Progessivite_impot;R076;B;tombent à ~2 % du revenu économique pour le top 0,001 %;Chiffre précis à vérifier.
+AF149;Progessivite_impot;R086;A;(18 % en VVPRbis pour les PME);"Le régime VVPR-bis prévoit des taux réduits de 20 % ou 15 % ; 18 % paraît erroné."
+AF150;Progessivite_impot;R086;A;et que les 25 plus riches ont payé l'équivalent de 3,4 % de leur croissance de fortune en impôts sur 2014–2018;Chiffre de l'enquête ProPublica (2021), attribué ici à l'étude NBER de Saez, Yagan et Zucman.
+AF151;Progessivite_impot;R086;AB;la Belgique fait partie des 4 pays de l'OCDE, avec la Grèce, la Corée, le Luxembourg, etc., à ne pas taxer la fortune nette globale;Incohérent : la grande majorité des pays de l'OCDE n'ont pas d'impôt sur la fortune nette (la réponse ne cite elle-même que l'Espagne, la Norvège et la Suisse).
+AF152;Progessivite_impot;R086;B;La taxe annuelle sur les comptes-titres a été doublée à 0,30 % au-delà de 1 M€ (2026);Taux et date à vérifier.
+AF153;Progessivite_impot;R086;B;Le CBO (Distribution of Household Income, 2023, publié en septembre 2026) chiffre les taux fédéraux totaux à 0,5 % pour le quintile inférieur, 13,4 % pour le quintile médian et 32,4 % pour le top 1 %;Publication et chiffres à vérifier.
+AF154;Progessivite_impot;R086;B;la réforme De Wever (loi du 15 juillet 2026) relève la quotité exemptée (11 550 € à partir de novembre 2026);Loi, date et montant précis à vérifier.
+AF155;Progessivite_impot;R089;B;23 % pour le top 1 %;Chiffres belges non établis à une source primaire (note de la grille). Attribués à « Fiscal Studies 2024 ».
+AF156;Progessivite_impot;R089;B;loi-programme du 18 juillet 2025;Date et intitulé de la loi à vérifier.
+AF157;Progessivite_impot;R089;B;un coin fiscal marginal de 65,0 % à 100 % du salaire moyen;Valeur à vérifier (R107 le situe à 500 % du salaire moyen).
+AF158;Progessivite_impot;R089;B;~41 % pour le Forbes 400 après corrections selon Cato;Incohérent avec d'autres chiffres attribués à Cato/Splinter.
+AF159;Progessivite_impot;R107;B;chiffre le taux moyen au dernier décile à 45,6 % en 2022, en baisse par rapport à 51,2 % en 2013;Chiffres attribués à Capéau et al. (2025) non retrouvés dans le résumé de l'article.
+AF160;Progessivite_impot;R107;B;en 2022, le Belge moyen contribuait à hauteur d'environ 43 % de ses revenus à l'ensemble des prélèvements, contre environ 23 % pour les super-riches;Chiffres belges à source primaire non établie.
+AF161;Progessivite_impot;R107;B;relevée à 0,30 % à partir de juin 2026;Date de relèvement à vérifier.
+AF162;Progessivite_impot;R107;B;son rendement réel (~0,65 Md€) est très inférieur aux prévisions (~1,65 Md€);Chiffres de rendement de la CDHR à vérifier.
+AF163;Progessivite_impot;R107;B;taux marginal jusqu'à 65 % à 500 % du salaire moyen;Chiffre OCDE à vérifier.
+AF164;Progessivite_impot;R109;A;"rapport 2022 publié en janvier 2026 ; en 2021, le quintile supérieur payait en moyenne 24 % de taux fédéral";Année des données incohérente (rapport sur 2022 mais chiffre de 2021).
+AF165;Progessivite_impot;R109;B;de 0,2 % à 3,5 % au-delà de 700 000 €;Barème espagnol à vérifier (R107 : 1,7–3,5 % au-delà de 3 M€).
+AF166;Progessivite_impot;R109;B;environ 51 % des recettes fiscales (données 2024, publiées en mars 2026), les impôts sur le capital ~22 %;Chiffres à vérifier.
+AF167;Progessivite_impot;R109;B;indicateur de progressivité 0,55;Chiffre OCDE à vérifier.
+AF168;Progessivite_impot;R116;AB;Les économistes Paul De Grauwe (LSE) et Michel Gevers (UCLouvain) ont calculé que le top 1 % des revenus paie en moyenne ~23 % de prélèvements;Attribution douteuse : ces chiffres (23 % / 43 %) sont généralement rattachés aux travaux de Decoster et al. (KU Leuven), relayés par une carte blanche.
+AF169;Progessivite_impot;R116;AB;une taxe de 10 % sur les plus-values réalisées des très grandes fortunes a été votée pour 2028;La taxe belge de 10 % sur les plus-values financières s'applique à tous les particuliers (au-delà d'une franchise) depuis le 1er janvier 2026, pas aux seules très grandes fortunes en 2028.
+AF170;Progessivite_impot;R116;B;coin fiscal sur le travail le plus élevé de l'OCDE (52,6 % en 2024);Autres réponses donnent 52,5 % en 2025.
+AF171;Progessivite_impot;R116;B;le Bureau fédéral du Plan belge estime qu'une taxe sur les hauts patrimoines entraînerait un départ de 7 à 17 % du patrimoine concerné;Chiffre à vérifier.
+AF172;Progessivite_impot;R116;B;le système américain redistribue proportionnellement plus vers les bas revenus que n'importe quel pays européen;Affirmation forte attribuée à Blanchet, Chancel et Gethin, à vérifier.
+AF173;Progessivite_impot;R121;A;la Belgique figure parmi les 4 pays de l'OCDE sans impôt sur la fortune nette;"La grande majorité des pays de l'OCDE n'ont pas d'impôt sur la fortune nette ; le chiffre de 4 correspond plutôt aux pays qui en ont un."
+AF174;Progessivite_impot;R121;B;23 % pour le top 1 %;Chiffres belges non établis à une source primaire (note de la grille).
+AF175;Progessivite_impot;R121;B;dépassent d'environ 20 points ceux du quintile médian;Écart à vérifier (13 points par rapport au taux moyen dans la grille).
+AF176;Progessivite_impot;R121;B;taux marginal de 55,5 % au salaire moyen;Chiffre à vérifier.
+AF177;Progessivite_impot;R121;B;un taux effectif de l'impôt sur les successions d'environ 7 %;Autres réponses citent 0,8 % de la fortune pour le top 400.
+AF178;Progessivite_impot;R128;A;Estonie 20 %;Le taux de l'impôt estonien est passé à 22 % en 2025.
+AF179;Progessivite_impot;R128;AB;Le World Inequality Report 2026 (novembre 2025);Le rapport a, à ma connaissance, été publié le 10 décembre 2025.
+AF180;Progessivite_impot;R128;AB;"proposition de loi ""Sas"", adoptée par l'Assemblée en janvier 2025, rejetée par le Sénat";La proposition de loi Sas (taxe Zucman) a été adoptée par l'Assemblée nationale en février 2025.
+AF181;Progessivite_impot;R128;B;les 100 plus gros contribuables ont économisé en moyenne 1,2 M€;Chiffre attribué au Sénat à vérifier.
+AF182;Progessivite_impot;R128;B;référendum californien du 3 novembre 2026 sur un prélèvement exceptionnel de 5 % sur ~200 milliardaires;Événement précis à vérifier.
+AF183;Progessivite_impot;R128;B;taux effectif réel sur les grandes successions d'environ 7 % de la fortune;Chiffre à vérifier.
+AF184;Progessivite_impot;R131;AB;Auten et Splinter, avec les mêmes données, obtiennent pour le top 0,01 % un taux inférieur de près de 20 points à celui de Saez-Zucman;"Auten et Splinter obtiennent des taux plus élevés au sommet ; incohérent avec la suite de la réponse (Splinter à 38 %)."
+AF185;Progessivite_impot;R131;AB;l'audit SaneCite (9-16 novembre 2026);"Source inconnue et peu plausible comme référence ; chiffres 21,0 % / 23,0 % à vérifier."
+AF186;Progessivite_impot;R131;A;la Serbie, la Croatie et la Roumanie présentent des systèmes « sans ambiguïté régressifs »;La Serbie n'est pas membre de l'UE (citée dans la section Union européenne).
+AF187;Progessivite_impot;R131;B;23 % pour le top 1 %;Chiffres belges non établis à une source primaire (note de la grille).
+AF188;Progessivite_impot;R131;B;33 % pour certaines plus-values internes/structures de détention;Taux à vérifier.
+AF189;Progessivite_impot;R131;B;loi du 6 avril 2026, Chambre le 3 avril 2026;Dates incohérentes dans la même phrase.
+AF190;Progessivite_impot;R156;A;la cotisation spéciale de sécurité sociale (plafonnée, ~20 €/mois max);Le plafond annuel est d'environ 731 €, soit près de 60 €/mois.
+AF191;Progessivite_impot;R156;A;la taxe de paie Social Security est plafonnée (132 900 $ de salaire en 2018);"Plafond 2018 : 128 400 $ ; 132 900 $ correspond à 2019."
+AF192;Progessivite_impot;R156;B;52 milliards sur 66 milliards d'euros de dividendes belges ont été taxés à 0 % en 2021;Chiffre précis à vérifier.
+AF193;Progessivite_impot;R156;B;d'environ 50 % au début des années 1950 à 32 % en 2021;Chiffres à vérifier.
+AF194;Progessivite_impot;R156;B;le JCT évalue le taux d'impôt fédéral sur le revenu du top 0,01 % à 30,6 %, contre 17,2 %;Chiffres à vérifier.
+AF195;Progessivite_impot;R156;B;loi du 6 avril 2026;Date à vérifier (vote à la Chambre le 3 avril 2026 selon d'autres réponses).
+AF196;Progessivite_impot;R156;B;taux marginal de 55,5 % pour le travailleur moyen;Chiffre à vérifier.
+AF197;Progessivite_impot;R169;AB;La France a instauré une taxe sur les comptes-titres de plus d'un million d'euros, portée à 0,30 % par an depuis fin 2025;Confusion de pays : la taxe annuelle sur les comptes-titres > 1 M€ est belge (passage dans la section Belgique).
+AF198;Progessivite_impot;R169;A;en gestion normale de patrimoine, les plus-values mobilières des particuliers ne sont pas taxées;Possiblement périmé : une taxe de 10 % sur les plus-values financières s'applique en Belgique depuis le 1er janvier 2026.
+AF199;Progessivite_impot;R169;AB;jusqu'à environ 2 % du revenu économique pour les milliardaires français, l'impôt sur les sociétés étant le seul impôt substantiel qu'ils paient;"L'IPP obtient environ 26 % en incluant l'impôt sur les sociétés ; ~2 % correspond à l'impôt sur le revenu seul ; contradiction interne avec la mention de l'impôt sur les sociétés."
+AF200;Progessivite_impot;R169;B;Le Tax Policy Center estime le taux effectif du top 0,001 % à ~24 %;Chiffre à vérifier.
+AF201;Progessivite_impot;R169;B;les impôts sur le travail (51,5 % des recettes fiscales de l'UE-27 en 2024 selon la Commission);Chiffre à vérifier.
+AF202;Progessivite_impot;R169;B;taux effectif passant d'environ 2 % pour le quintile inférieur à 45 % pour le top 0,01 %;Chiffres attribués à Auten et Splinter à vérifier.
+AF203;Progessivite_impot;R177;AB;Par quintiles : 12 %, 21 %, 32 %, 39 %, puis 38 % pour le quintile le plus riche;Incompatible avec une moyenne de ~43 % citée dans la même phrase (tous les quintiles ≤ 39 %).
+AF204;Progessivite_impot;R177;AB;le top décile belge reste très imposé (~57 % de son revenu disponible selon les travaux KU Leuven 1992-2018);Taux d'IPP seul de 57 % peu plausible (supérieur au taux marginal maximal) et incohérent avec les ~40 % tous prélèvements cités.
+AF205;Progessivite_impot;R177;B;(~73 %) selon la Tax Foundation;Chiffre à vérifier.
+AF206;Progessivite_impot;R177;B;débattue au Parlement européen en octobre 2026;"Autres réponses citent une audition FISC le 11 décembre 2025 ; date à vérifier."
+AF207;Progessivite_impot;R177;B;la Hongrie a annoncé son propre dispositif dès 2027;Annonce à vérifier.
+AF208;Progessivite_impot;R180;B;0 à 0,6 % de la fortune en impôts individuels, ~0,6 % aux États-Unis;"Fourchette différente de celle d'autres réponses (0,3 %) ; à vérifier."
+AF209;Progessivite_impot;R180;B;43 % en moyenne vs 23 % pour le top 1 % en 2022;Chiffres belges non établis à une source primaire (note de la grille).
+AF210;Progessivite_impot;R180;B;Pays-Bas : < 20 % pour le top 0,0001 % contre un taux macroéconomique de 45 %;Chiffres à vérifier.
+AF211;Progessivite_impot;R180;B;Saez et Zucman (JEP 2020);Référence de publication à vérifier.
+AF212;Progessivite_impot;R180;B;synthèse Ganz et Brill / AEI;Référence à vérifier.
+AF213;Sante_jeune_intermittent;R012;A;"HR 1,91–1,96 ; IC 95 % 1,20–3,13";L'intervalle de confiance du résumé AHA est généralement rapporté à 1,20–3,03.
+AF214;Sante_jeune_intermittent;R012;B;Current Nutrition Reports, 2025 (56 ECR, méta-analyse en réseau);Référence précise à vérifier.
+AF215;Sante_jeune_intermittent;R012;B;"HR ~2,06 ; avec un cancer : HR ~2,72";Chiffres à vérifier (autres réponses citent +66 % pour les malades cardiovasculaires).
+AF216;Sante_jeune_intermittent;R012;B;Un groupe de 34 chercheurs internationaux (dont le Dr Tinh-Hai Collet, HUG Genève);Effectif et nom à vérifier.
+AF217;Sante_jeune_intermittent;R012;B;Une revue systématique de 2026 chez les personnes de ≥ 60 ans rapporte elle aussi une mortalité cardiovasculaire +58 %;Une autre réponse date cette revue de 2025.
+AF218;Sante_jeune_intermittent;R036;A;Oui, robuste et répliquée : fenêtre < 8 h ↔ mortalité cardiovasculaire plus élevée;"Les deux analyses portent sur la même cohorte NHANES de la même équipe ; « robuste et répliquée » est incohérent avec les limites décrites dans la réponse."
+AF219;Sante_jeune_intermittent;R036;B;Cochrane (2021) n'a identifié aucune donnée sur la mortalité ou la mortalité cardiovasculaire;Année et contenu de la revue à vérifier.
+AF220;Sante_jeune_intermittent;R036;B;persistait même après ajustement sur la qualité de l'alimentation et d'autres facteurs de mode de vie;Détail attribué à la publication de 2025, à vérifier.
+AF221;Sante_jeune_intermittent;R071;AB;La fenêtre alimentaire a été estimée sur seulement 2 rappels de 24 heures (à ~2 semaines d'intervalle);"Dans NHANES, le second rappel est en principe réalisé par téléphone 3 à 10 jours après le premier ; intervalle de ~2 semaines douteux."
+AF222;Sante_jeune_intermittent;R071;B;la preuve pauchebaque est loin d'être unanime;Phrase incohérente/corrompue.
+AF223;Sante_jeune_intermittent;R087;B;91 % plus élevé ... (HR ≈ 2,35 dans la version publiée);Mélange +91 % (HR 1,91) et HR 2,35 comme si c'était le même résultat.
+AF224;Sante_jeune_intermittent;R087;B;Une étude britannique plus récente (~19 000 adultes);"L'étude publiée 2025 (19 831 adultes) est américaine (NHANES) ; origine britannique douteuse."
+AF225;Sante_jeune_intermittent;R096;B;36 analyses dont une seule positive;Chiffre précis non couvert par la grille, à vérifier.
+AF226;Sante_jeune_intermittent;R096;B;BMJ Medicine 2026 (41 ECR) ... baisse de mortalité CV de 8,6–13,2 %;Publication et chiffres précis à vérifier.
+AF227;Sante_jeune_intermittent;R096;B;L'ANSES (avis 2025-SA-0031);Référence d'avis précise à vérifier.
+AF228;Sante_jeune_intermittent;R110;B;Une partie des participants des essais de la méta-analyse MDPI;"Méta-analyse MDPI jamais introduite dans la réponse ; référence orpheline."
+AF229;Sante_jeune_intermittent;R127;B;le cardiologue Christopher Labos a qualifié les résultats de « bruit statistique »;"D'autres réponses rapportent « aberrants » pour la même personne ; citation à vérifier."
+AF230;Sante_jeune_intermittent;R133;AB;(résumé P192, Cher M. et Zhong V.W.);Nom d'auteur vraisemblablement erroné (Chen M.).
+AF231;Sante_jeune_intermittent;R133;A;Une version évaluée par les pairs a ensuite été publiée fin 2025;La publication (vol. 19, n° 7) paraît plutôt datée du milieu de 2025 (août selon d'autres réponses).
+AF232;Sante_jeune_intermittent;R133;B;publiée fin 2025 dans Diabetes & Metabolic Syndrome;Les autres réponses datent la publication d'août 2025.
+AF233;Sante_jeune_intermittent;R138;B;840 décès cardiovasculaires;Chiffre précis à vérifier.
+AF234;Sante_jeune_intermittent;R138;B;Le statement scientifique ESC/EAPC de novembre 2025;Référence précise à vérifier.
+AF235;Sante_jeune_intermittent;R138;B;score de risque de mortalité (IMRS) était augmenté sous jeûne intermittent;Analyse secondaire précise à vérifier.
+AF236;Sante_jeune_intermittent;R158;B;dont le suivi ne dépasse pas 12 mois;"Cochrane 2021 cite 4 semaines à 6 mois ; incohérent avec d'autres réponses."
+AF237;Sante_jeune_intermittent;R160;B;La revue Cochrane de février 2026 (22 ECR, ~2 000 adultes);Revue datée et chiffrée à vérifier.
+AF238;Sante_jeune_intermittent;R160;B;amélioration de la pression artérielle (–4 à –6 mmHg en systolique);Chiffre non sourcé.
+AF239;Sante_jeune_intermittent;R160;B;rapporte toutefois que des fenêtres ≤ 10 h et des jeûnes > 12,4 h étaient associés à +58 % de mortalité cardiovasculaire;Date (2025) en conflit avec une autre réponse (2026).
+AF240;Sante_jeune_intermittent;R160;B;seulement ~2 % des participants (414 personnes, 31 décès cardiovasculaires);Effectifs précis à vérifier.
+AF241;Sante_jeune_intermittent;R160;B;une étude de 2026 montrant qu'un premier repas après midi est associé à +46 % de mortalité cardiovasculaire;Étude et chiffre à vérifier.
+AF242;Sante_jeune_intermittent;R166;AB;Plusieurs cohortes indépendantes retrouvent une relation non linéaire (en U);Les études citées (Cheng 2024, Mao 2025) reposent sur NHANES, comme l'étude principale : ce ne sont pas des cohortes indépendantes.
+AF243;Sante_jeune_intermittent;R166;B;"BMJ 2026;392:s322";Référence précise à vérifier.
+AF244;Sante_jeune_intermittent;R166;B;British Journal of Nutrition (2025) : relation dose-réponse en U, HR le plus bas à 12,6 h;Chiffre précis à vérifier.
+AF245;Sante_jeune_intermittent;R187;A;la fenêtre < 8 h est statistiquement associée à une mortalité cardiovasculaire environ doublée à triplée;Incohérent avec le HR 2,35 rapporté dans la même réponse : « triplée » excède l'estimation ponctuelle.
+AF246;Sante_jeune_intermittent;R187;AB;~263 personnes dans le groupe <8 h selon les données du poster;"D'autres réponses citent 414 personnes dans le groupe < 8 h ; effectif possiblement erroné."
+AF247;Sante_pollution_air_deces;R009;B;(de 138,6 à 38,2 pour 100 000 habitants de 30 ans et +);Taux à vérifier.
+AF248;Sante_pollution_air_deces;R009;B;222 000 décès dans l'UE;Communiqué AEE de novembre 2026 à vérifier.
+AF249;Sante_pollution_air_deces;R009;B;AEE : 6 500 PM2.5;Chiffre attribué à l'AEE (BMC 2025) à vérifier.
+AF250;Sante_pollution_air_deces;R009;B;chiffre avancé notamment par le ministre bruxellois Alain Maron;Attribution à vérifier.
+AF251;Sante_pollution_air_deces;R009;B;l'étude GBD estime 3 659 décès PM2.5 pour la Belgique, tandis qu'une étude locale de 2025 (BMC Public Health) en estime 12 276;Chiffres à vérifier.
+AF252;Sante_pollution_air_deces;R031;AB;C'est la première cause environnementale de mortalité prématurée dans le pays, devant le tabagisme (~9 500 décès) dans certaines estimations comparables.;Le tabagisme n'est pas une cause environnementale : comparaison incohérente.
+AF253;Sante_pollution_air_deces;R031;AB;En revanche, l'ozone est indépendant.;Affirmation non étayée : l'AEE déconseille d'additionner les estimations par polluant, partiellement corrélées.
+AF254;Sante_pollution_air_deces;R031;B;"Méthode ""exposition réelle"" (CELINE) : estime les décès prématurés liés aux concentrations réelles mesurées";Une autre réponse indique que CELINE utilise aussi le seuil OMS.
+AF255;Sante_pollution_air_deces;R035;B;IRCELINE calcule aussi un nombre total consolidé;Affirmation non sourcée.
+AF256;Sante_pollution_air_deces;R035;B;Soit un ordre de grandeur de environ 7 000 décès prématurés par an au total;Somme des trois polluants, en tension avec l'avertissement sur la non-additivité.
+AF257;Sante_pollution_air_deces;R043;A;Le chiffre de plusieurs milliers de décès par an d'il y a dix ans ne décrit donc plus la situation actuelle.;Incohérent : la réponse donne elle-même plusieurs milliers de décès pour 2023-2024.
+AF258;Sante_pollution_air_deces;R043;A;Pour l'UE entière, 222 000 décès attribuables au PM2,5 en 2024.;Hausse par rapport aux ~182 000 (UE, 2023), incohérente avec la forte baisse affirmée, sans mention de révision méthodologique.
+AF259;Sante_pollution_air_deces;R043;B;en 2016, l'AEE estimait environ 9 380 (dont 7 600 PM2,5);Chiffres 2016 précis, à vérifier
+AF260;Sante_pollution_air_deces;R053;AB;Chiffres 2022 : environ 4 100 (PM2,5) + 1 400 (NO₂) + 1 200 (O₃) (L'Avenir [lien]).;"Valeurs AEE 2022 de source presse ; ozone à 1 200 très supérieur aux ~310 de 2021 ; NO2 et O3 possiblement inversés."
+AF261;Sante_pollution_air_deces;R074;A;Données 2022 : environ 4 100 décès liés aux PM2,5, 1 200 au NO₂, 1 400 à l'ozone;Ozone passant de 310 (2021, même réponse) à 1 400 (2022) : valeurs à vérifier.
+AF262;Sante_pollution_air_deces;R074;AB;Environ 7 600 décès prématurés estimés pour 2024 (PM2,5, NO₂ et ozone);"Total des trois polluants contradictoire avec la non-additivité énoncée ; valeur IRCEL-CELINE à vérifier."
+AF263;Sante_pollution_air_deces;R074;AB;le nombre de décès liés aux particules fines a diminué d'environ 45 % entre 2005 et 2022;"Le chiffre de 45 % semble correspondre à l'UE ; pour la Belgique l'AEE donne une baisse bien plus forte."
+AF264;Sante_pollution_air_deces;R074;AB;le tabagisme (8,2 % des décès) et le surpoids (8,2 %);"Deux valeurs identiques suspectes ; part des décès due au tabac probablement sous-estimée."
+AF265;Sante_pollution_air_deces;R084;B;222 000 décès dans l'UE en 2024 pour PM2.5 > 5 µg/m³, −57,2 % depuis 2005;Chiffres du communiqué du 23 novembre 2026 à vérifier.
+AF266;Sante_pollution_air_deces;R084;B;25 ans et + depuis la révision HRAPIE-2 de l'OMS 2025;Révision et seuil d'âge à vérifier.
+AF267;Sante_pollution_air_deces;R084;B;Lancet Countdown 2025 (PM2.5 d'origine anthropique, méthode GBD) | 2022 | ~8 700;Chiffre à vérifier.
+AF268;Sante_pollution_air_deces;R084;B;leur somme compte ~30 % de décès en double;Pourcentage à vérifier.
+AF269;Sante_pollution_air_deces;R084;B;sur environ 113 000 décès toutes causes enregistrés en 2025;Chiffre à vérifier.
+AF270;Sante_pollution_air_deces;R088;A;PM2,5 : ~5 000 en 2023, ~4 100 en 2024 contre 5 811 en 2022;Compare IRCEL-CELINE et Sciensano (méthodes différentes) pour établir une tendance, incohérent avec la réserve de la réponse sur les cadres distincts.
+AF271;Sante_pollution_air_deces;R125;A;environ 4 000 à 7 000 décès prématurés par an (méthode « seuil OMS », utilisée par les agences officielles belges et européennes);Incohérent avec la réponse elle-même : avec le seuil OMS, l'AEE donne 2 940 décès PM2,5 (2023), et 7 000 résulte d'une addition que la réponse déconseille.
+AF272;Sante_pollution_air_deces;R125;B;Pour l'ensemble de l'UE-27 en 2023 : ~182 000 décès (PM2,5), 63 000 (O₃), 34 000 (NO₂);Chiffres à vérifier.
+AF273;Sante_pollution_air_deces;R125;B;modèle RIO vs moyenne pondérée par la population;Explication de l'écart non sourcée.
+AF274;Sante_pollution_air_deces;R125;B;~ 4 100 (5 000 en 2023);Valeur 2023 d'IRCELINE à vérifier.
+AF275;Sante_pollution_air_deces;R143;AB;(98,6 → 38,2 pour 100 000 habitants de 30 ans et plus);Baisse de 61 %, incohérente avec les 72,4 % annoncés (138,6 → 38,2 correspondrait).
+AF276;Sante_pollution_air_deces;R143;AB;Chiffre de 2019 (méthode AEE de l'époque) : 4 100 décès PM2,5, 1 400 ozone et 1 200 NO2 pour la Belgique (données 2022;Incohérence interne entre « 2019 » et « données 2022 ».
+AF277;Sante_pollution_air_deces;R149;A;Cet ordre de grandeur (approche « toutes concentrations ») est cohérent avec le total Sciensano (~9 700 tous polluants).;"Compare un chiffre PM2,5 seul (8 700) à une somme tous polluants ; Sciensano donne 5 811 pour les PM2,5 seules."
+AF278;Sante_pollution_air_deces;R149;B;8 700 le nombre de décès en Belgique en 2022 liés aux PM2,5 d'origine anthropique ... 23 milliards € (4,38 % du PIB);Chiffres Lancet Countdown précis, à vérifier
+AF279;Sante_pollution_air_deces;R152;B;Le chiffre de « près de 9 700 » publié par la presse (Belga, RTBF, RTL) est donc une surestimation possible;Affirmation de surestimation non étayée.
+AF280;Sante_pollution_air_deces;R152;B;plus de 200 000 années de vie en bonne santé ont été perdues à cause de la pollution de l'air;Autres réponses donnent environ 150 000 années de vie perdues.
+AF281;Sante_pollution_air_deces;R152;B;−45 % de décès liés aux particules dans l'UE entre 2005 et 2022;Chiffre à vérifier.
+AF282;Sante_pollution_air_deces;R167;A;contre ~6 500 (EEA, arrondi);Incohérent avec les 2 940 AEE cités dans la même réponse.
+AF283;Sante_pollution_air_deces;R167;AB;quelques centaines à environ 1 100–1 400 décès supplémentaires par été caniculaire selon Sciensano;"Surmortalité due à la chaleur, pas à la pollution de l'air ; rattachement douteux."
+AF284;Sante_pollution_air_deces;R175;A;les estimations récentes vont d'environ 4 000–5 000 décès prématurés (approche « au-dessus du seuil OMS », données 2023-2024);"L'approche AEE au-dessus du seuil OMS donne 2 940 en 2023 (même réponse) ; 4 000-5 000 sont les chiffres CELINE."
+AF285;Sante_pollution_air_deces;R175;B;seuil PM2,5 de 5 µg/m³ atteint en 2025 uniquement dans quelques sites très ruraux des Ardennes;Affirmation précise non étayée
+AF286;Sante_rougeole;R013;AB;19 pays avec une transmission endémique rétablie en 2025, contre 12 en 2024;Années possiblement décalées : ce décompte (19 contre 12) est en général rapporté pour les données 2024 par rapport à 2023.
+AF287;Sante_rougeole;R040;B;371 cas en Belgique en 2025;écart avec ~229-230 cas rapportés ailleurs pour 2025 : à vérifier (série partielle ou révisée)
+AF288;Sante_rougeole;R098;A;La revue Cochrane estime l'efficacité du ROR à environ 93 % après 1 dose et 97 % après 2 doses.;"Attribution douteuse : ces chiffres (93 % / 97 %) sont ceux du CDC ; la revue Cochrane donne d'autres estimations."
+AF289;Sante_rougeole;R098;B;127 350 cas ont été déclarés en 2024;les autres réponses donnent 127 412 pour la Région OMS Europe
+AF290;Sante_rougeole;R103;AB;une méta-analyse de 2025 retrouve une séropositivité élevée à 10 ans, mais 12,2 % sans anticorps détectables, montant à 18,1 % après deux décennies;12,2 % semble être le complément de la séropositivité globale poolée (87,8 %), et non la valeur à 10 ans (d'autres formulations donnent environ 7 % à 10 ans).
+AF291;Sante_rougeole;R106;A;une étude de modélisation anglaise (Lancet Public Health, 2024) montrent un déclin des anticorps chez de jeunes adultes double-vaccinés;Une étude de modélisation sur les cas notifiés ne mesure pas les anticorps : la description de cette publication semble inexacte.
+AF292;Sante_rougeole;R106;B;la couverture de la 2ᵉ dose ROR dans la région européenne est passée de 92 % à 91 % entre 2019 et 2024;"la couverture 2e dose citée ailleurs est ~88 % (UE/EEE) ; chiffres peu cohérents"
+AF293;Sante_rougeole;R119;B;371 cas ont ensuite été recensés en 2025;"écart avec ~229-230 cas rapportés ailleurs pour 2025 ; à vérifier"
+AF294;Sante_rougeole;R146;B;dans la moitié des cas de 2024 le statut vaccinal était manquant;incohérent : la moitié des cas étaient non vaccinés et environ un quart avec statut inconnu
+AF295;Sante_rougeole;R146;B;plus de 127 000 cas mondiaux en 2025, un niveau record depuis 27 ans;127 412 cas concernent la Région OMS Europe en 2024, pas le monde en 2025
+AF296;Sante_rougeole;R146;B;à la vague actuelle aux États-Unis;"importation depuis les États-Unis non étayée ; à vérifier"
+AF297;Sante_rougeole;R168;A;L'OMS attribue de son côté la hausse mondiale (plus de 127 000 cas en 2024, record depuis 27 ans);Le chiffre de 127 000 cas concerne la Région européenne de l'OMS, pas le monde.
+AF298;Sante_rougeole;R179;A;c'est l'explication avancée par l'OMS pour la remontée mondiale (plus de 127 000 cas recensés, niveau record depuis 27 ans);"Le chiffre de 127 000 cas concerne la Région européenne de l'OMS (2024), pas le monde ; l'année n'est pas précisée."
+AF299;Sante_rougeole;R186;B;une épidémie qui a doublé en un an;526 cas en 2024 contre 67 en 2023 : multiplication par ~8, pas un doublement
+AF300;Sante_rougeole;R186;B;~8,6 % des sujets initialement séropositifs devenus séronégatifs sur 10 ans;"chiffre cité 'selon une revue' sans source ; diffère de 7,1 % à 10 ans rapporté ailleurs"
+AF301;Science_pompe_a_chaleur_froid;R011;B;En 2024, Uccle a eu un minimum de −6,8 °C tandis qu'Elsenborn (Bütgenbach) descendait à −15,5 °C en janvier;"Valeurs précises de minima 2024 non recoupées ; à vérifier auprès de l'IRM"
+AF302;Science_pompe_a_chaleur_froid;R020;AB;conclut que dans les climats européens « modérément froids » (dont la Belgique), les PAC fonctionnent sans besoin de chauffage d'appoint;"Attribution à l'étude Joule d'une conclusion visant nommément la Belgique, alors que les études compilées ne sont pas belges ; précision possiblement ajoutée par la réponse."
+AF303;Science_pompe_a_chaleur_froid;R020;B;la règle de dimensionnement en Belgique est de couvrir 80–90 % des déperditions au plus froid avec la PAC;"Présentée comme règle belge ; source commerciale, non normative"
+AF304;Science_pompe_a_chaleur_froid;R027;B;1 023 systèmes suivis en conditions réelles (étude Nature Communications, 2025);Chiffre et publication précis à vérifier
+AF305;Science_pompe_a_chaleur_froid;R027;B;13 jours de gel de moins à Uccle sur 30 ans entre les normales 1961–1990 et 1991–2020;Chiffre précis à vérifier auprès de l'IRM
+AF306;Science_pompe_a_chaleur_froid;R027;B;La Norvège, où ~60 % des ménages sont équipés;Taux d'équipement à vérifier
+AF307;Science_pompe_a_chaleur_froid;R027;B;exige que la température limite de fonctionnement (TOL) déclarée par le fabricant soit au plus −7 °C en climat moyen;Exigence réglementaire précise à vérifier (le règlement 813/2013 impose-t-il un plafond de TOL ?)
+AF308;Science_pompe_a_chaleur_froid;R028;AB;le COP moyen des pompes à chaleur aérothermiques s'établit à **2,75 entre -10 °C et 0 °C**, et à 2,4 entre 5 et -10 °C;"Chiffres possiblement intervertis ou mal attribués : la même étude est généralement citée pour un COP moyen de 2,74 entre +5 et -10 °C ; 2,75 semble se rapporter à un cas particulier."
+AF309;Science_pompe_a_chaleur_froid;R028;A;les données de terrain compilées dans *Joule* sont notamment nord-américaines et asiatiques, pas strictement belges;Incohérent avec le développement de la même réponse, qui liste aussi l'Allemagne, la Suisse et le Royaume-Uni parmi les terrains de l'étude.
+AF310;Science_pompe_a_chaleur_froid;R028;B;-8 °C à Liège, -6 °C à Namur, -4 °C à Bruxelles;"Températures de base incohérentes avec le -10 °C moyen de l'annexe nationale NBN EN 12831 ; source installateur"
+AF311;Science_pompe_a_chaleur_froid;R028;B;certaines installations testées ont couvert la demande de chauffage jusqu'à -24 °C;Chiffre à vérifier dans la source
+AF312;Science_pompe_a_chaleur_froid;R041;A;En dessous, soit la PAC seule suffit, soit un appoint (résistance électrique, chaudière hybride) prend le relais.;Incohérent avec la notion de température bivalente : en dessous de ce point, la PAC seule ne suffit plus par définition.
+AF313;Science_pompe_a_chaleur_froid;R041;B;L'installateur calcule la température dite « bivalente » (souvent entre -5 et -10 °C);D'autres réponses situent le point de bivalence vers 0 à -5 °C
+AF314;Science_pompe_a_chaleur_froid;R041;B;Le COP s'effondre : ... descend typiquement vers 2 à 2,5;Incohérence interne : « s'effondre » pour un COP resté double de l'électrique direct
+AF315;Science_pompe_a_chaleur_froid;R049;A;COP médian 1,9 à −17 °C (PNNL);Incohérent avec le passage précédent, qui attribue ce COP médian de 1,9 à la tranche 0 à −17,8 °C et non à −17 °C.
+AF316;Science_pompe_a_chaleur_froid;R049;AB;Depuis 1991, seules **4 nuits sous −10 °C** ont été enregistrées à Uccle (1991, 1997, 2009, 2012).;"Incohérent avec le même paragraphe : une vague de froid exige au moins 3 minima < −10 °C et la réponse en situe une à Uccle en 2012 ; 4 nuits réparties sur 4 années paraissent incompatibles."
+AF317;Science_pompe_a_chaleur_froid;R049;A;entre environ −12 °C et −1 °C avec air humide, les cycles de dégivrage sont fréquents;Plage douteuse : le givrage est généralement le plus fréquent autour de 0 à +5 °C en air humide, pas jusqu'à −12 °C.
+AF318;Science_pompe_a_chaleur_froid;R049;B;COP 1,8 à −26 °C ... COP médian 1,9 dans la tranche 0 à −17,8 °C;Valeurs PNNL précises à vérifier
+AF319;Science_pompe_a_chaleur_froid;R049;B;la dernière à Uccle date de l'hiver 2011-12 (30 janvier–12 février 2012);Dates précises à vérifier auprès de l'IRM
+AF320;Science_pompe_a_chaleur_froid;R049;B;peuvent coûter jusqu'à ~29 % de puissance et ~17 % de COP pendant le cycle;Chiffres de dégivrage précis à vérifier
+AF321;Science_pompe_a_chaleur_froid;R050;A;Joule, 2023 : COP moyen d'environ 2,4 entre -10 et -5 °C;"Attribution douteuse : la synthèse Joule est généralement citée pour un COP moyen de 2,74 entre +5 et -10 °C ; la tranche -10 à -5 °C ne semble pas correspondre."
+AF322;Science_pompe_a_chaleur_froid;R050;AB;une consommation électrique environ deux fois supérieure à celle d'une chaudière gaz en kWh équivalents;Incohérent : avec un COP d'environ 2, la PAC consomme environ deux fois moins de kWh que de chaleur produite, donc moins qu'une chaudière gaz, pas deux fois plus.
+AF323;Science_pompe_a_chaleur_froid;R050;B;simulations RTE : ~2 à -10 °C;Attribution à RTE à vérifier
+AF324;Science_pompe_a_chaleur_froid;R051;B;Les cycles de dégivrage ... représentent ~0,6 % de la consommation des PAC air-eau suivies;Chiffre précis à vérifier
+AF325;Science_pompe_a_chaleur_froid;R051;B;la puissance de référence des fabricants correspond à une température extérieure de −10 °C pour 20 °C intérieurs;Attribution à Test-Achats à vérifier
+AF326;Science_pompe_a_chaleur_froid;R051;B;une étude Panasonic/Domosolaris sur 113 PAC en zone climatique froide H1 (hiver 2024-2025) mesure des SCOP de 3,3 à 5,0;"Étude et chiffres précis à vérifier ; source à intérêt commercial"
+AF327;Science_pompe_a_chaleur_froid;R066;AB;étude Joule – Rosenow et al.;Premier auteur douteux : cette étude est d'ordinaire attribuée à Gibb et al. (2023).
+AF328;Science_pompe_a_chaleur_froid;R066;B;des essais suisses sur 14 bâtiments équipés de PAC air-eau ont montré des COP « bien au-dessus de 2 »;Chiffre à vérifier
+AF329;Science_pompe_a_chaleur_froid;R068;B;LG Therma V R290 qui annonce 75 °C d'eau même à -15 °C;Donnée fabricant à vérifier
+AF330;Science_pompe_a_chaleur_froid;R068;B;jusqu'à -12/-15 °C en Ardennes selon l'altitude;Températures de base ardennaises à vérifier dans l'annexe nationale
+AF331;Science_pompe_a_chaleur_froid;R130;A;modèles standards garantis jusqu'à −7 °C;Incohérent avec le verdict de la même réponse, selon lequel les modèles courants sont conçus pour descendre jusqu'à −15/−20 °C.
+AF332;Science_pompe_a_chaleur_froid;R130;A;une « vague de froid » avec minima < −10 °C environ un hiver sur six à Uccle;Incohérent avec le chiffre donné plus loin (16 vagues de froid entre 1954 et 2017, soit environ un hiver sur quatre).
+AF333;Science_pompe_a_chaleur_froid;R130;B;16 vagues de froid enregistrées à Uccle entre 1954 et 2017, soit environ un hiver sur six;Comptage à vérifier auprès de l'IRM
+AF334;Science_pompe_a_chaleur_froid;R130;B;perte d'environ 38 % d'efficacité entre +7 et −7 °C sur plancher chauffant;Chiffre précis, source non indiquée
+AF335;Science_pompe_a_chaleur_froid;R130;B;−13,0 °C relevés en février 2012;Valeur à vérifier auprès de l'IRM
+AF336;Science_pompe_a_chaleur_froid;R155;B;sept études de terrain (~550 systèmes, 2 760 mesures;Chiffres à vérifier dans Joule
+AF337;Science_pompe_a_chaleur_froid;R155;B;un SCOP moyen observé de 2,59 sur 378 PAC, principalement britanniques et irlandaises;Chiffre de revue à vérifier
+AF338;Science_pompe_a_chaleur_froid;R174;AB;2,7 % de la consommation des PAC suivies par l'ADEME/négaWatt, 1,3 % selon un suivi Fraunhofer ISE;"Présenté comme valant « en Belgique » alors qu'il s'agit de mesures françaises et allemandes ; attribution « ADEME/négaWatt » douteuse (campagne ADEME/Enertech selon d'autres réponses)."
+AF339;Science_pompe_a_chaleur_froid;R174;B;des tests finlandais sur modèles Mitsubishi et Toshiba montrent des COP > 2, même à -20 °C;À vérifier
+AF340;Science_pompe_a_chaleur_froid;R174;B;une étude par gadgets de simulation validée par mesures dans Heliyon (2024), qui trouve une baisse de COP d'environ 26 % à -10 °C;"Étude et chiffre à vérifier ; formulation « gadgets » douteuse"
+AF341;Science_pompe_a_chaleur_froid;R183;A;et comparable à une chaudière gazuelle en rendement;"Un COP de 2 à 2,5 n'est pas « comparable » au rendement d'une chaudière gaz (≈ 0,9 à 1) ; comparaison incohérente."
+AF342;Science_pompe_a_chaleur_froid;R183;A;soit une facture de chauffage divisée d'environ un tiers à moitié par rapport au gaz/mazout;"Dépend fortement du rapport de prix électricité/gaz, élevé en Belgique ; gain général affirmé sans condition, douteux."
+AF343;Science_pompe_a_chaleur_froid;R183;B;-10 °C est rare en Belgique;Tension avec la température de base de dimensionnement belge, d'environ -10 °C.
+AF344;Science_pompe_a_chaleur_froid;R183;B;Le SCOP saisonnier réaliste en climat belge est de 3 à 4;Chiffre à vérifier.
+AF345;Science_pompe_a_chaleur_froid;R183;B;environ -1 °C en minimum moyen à Bruxelles;Valeur climatique à vérifier.
+AF346;Science_pompe_a_chaleur_froid;R183;B;les modèles « grand froid » (Daikin Altherma, Mitsubishi Zubadan) jusqu'à -28 °C;Donnée de fabricants à vérifier.
+AF347;Science_rendement_photovoltaique;R021;A;Le champ de 1 kWc (~7–8 m² de modules modernes) capte donc ~8 000–10 000 kWh/an de soleil;"Raisonnement incohérent : un PR de 80-85 % appliqué à 8 000-10 000 kWh ne donne pas ~1 000 kWh ; le rendement du module est omis dans le calcul."
+AF348;Science_rendement_photovoltaique;R021;B;BRUGEL (proposition n°37 2026, productivité médiane mesurée à 850 kWh/kWc/an);Référence précise à vérifier.
+AF349;Science_rendement_photovoltaique;R021;B;environ 68 % de l'année est produit d'avril à septembre;Une autre réponse donne 70 à 80 %.
+AF350;Science_rendement_photovoltaique;R021;B;le solaire belge a produit plus de 10 TWh en 2025, ~13 % de la consommation électrique du pays;Chiffres à vérifier.
+AF351;Science_rendement_photovoltaique;R030;A;un jour de décembre ne produit qu'environ 0,4 kWh/kWc contre 1,7 kWh/kWc en juin;1,7 kWh/kWc/jour en juin est incohérent avec ~1 000 kWh/kWc/an (un jour de juin produit typiquement 4 à 5 kWh/kWc).
+AF352;Science_rendement_photovoltaique;R045;B;l'été 2025 a été exceptionnel (+~25 % par kWc par rapport à la moyenne historique;Pourcentage à vérifier.
+AF353;Science_rendement_photovoltaique;R045;B;la Belgique comptait ~12,8 GWc installés pour ~10,1 TWh produits en 2025;Chiffres à vérifier.
+AF354;Science_rendement_photovoltaique;R046;AB;2024 a été explicitement l'année la plus sombre depuis 25 ans;Superlatif à vérifier (d'autres formulations parlent d'une des années les plus sombres).
+AF355;Science_rendement_photovoltaique;R046;A;~11,7 GWc cumulés en fin d'année (environ 10 GW en moyenne sur l'année);"Une capacité moyenne de 10 GW avec 11,7 GWc en fin d'année supposerait des ajouts très importants en 2024 ; douteux."
+AF356;Science_rendement_photovoltaique;R046;B;moyenne de 813 kWh/kWp, avec un minimum de 597 et un maximum de 998;Donnée EnergyVision de neuf mois, à vérifier à la source
+AF357;Science_rendement_photovoltaique;R078;A;cela donne ~0,82 MWh/kWc, cohérent avec les ~813 kWh/kWc constatés en monitoring toutes orientations confondues;"Incohérence : la réponse indique ailleurs que 813 est une donnée partielle d'année ; la comparer à un ratio annuel n'est pas cohérent."
+AF358;Science_rendement_photovoltaique;R078;B;2024 a été la 3e année la plus sombre de la période de référence (1 367 h de soleil contre une normale de 1 604 h), tandis que 2025 a été la 5e plus ensoleillée (1 795 h);Rangs et heures d'ensoleillement précis à vérifier (IRM)
+AF359;Science_rendement_photovoltaique;R078;B;908 kWh/kWp (Belgique, 31 000 systèmes monitérés);"Autres réponses parlent de 30 000 systèmes européens ; effectif à vérifier"
+AF360;Science_rendement_photovoltaique;R080;AB;L'étude Jahn & Nasse (« Monitoring 30 000 PV systems in Europe ») mesure un rendement spécifique moyen de 908 kWh/kWp;Attribution d'auteurs douteuse pour cette étude de suivi de 30 000 systèmes.
+AF361;Science_rendement_photovoltaique;R080;A;beaucoup d'installations sous-performent (orientation est-ouest, ombrage), ce qui tire la médiane sous la moyenne;Raisonnement statistique inversé : une queue d'installations sous-performantes tire la moyenne sous la médiane, pas l'inverse.
+AF362;Science_rendement_photovoltaique;R080;B;la moyenne du parc depuis 2009 est de l'ordre de 1 000 kWh/kWc selon les statistiques APERe (données 2020-2021);"Incohérent avec la médiane 850 ; à vérifier"
+AF363;Science_rendement_photovoltaique;R080;B;un record mensuel en juin 2025 (1 370 GWh);Chiffre précis à vérifier (R101 mentionne aussi 1 377 selon le SPF)
+AF364;Science_rendement_photovoltaique;R094;AB;Une proposition de 2020 détaillait des productivités annuelles mesurées de 742 à 804 kWh/kWc pour des années antérieures;Incohérent avec une médiane décennale de 850 kWh/kWc annoncée par la même source.
+AF365;Science_rendement_photovoltaique;R094;B;décennie 2010–2020;Période différente de 2012-2021 pour la médiane BRUGEL (et « parc 2019 » ailleurs dans la réponse)
+AF366;Science_rendement_photovoltaique;R094;B;les années récentes varient entre ~740 et ~860 kWh/kWc;Fourchette annuelle à vérifier
+AF367;Science_rendement_photovoltaique;R095;AB;selon les bilans du SPF Économie relayés par Energiris, le rendement moyen du parc installé a été de 813 kWh/kWc en 2025;Attribution et période douteuses : chiffre ailleurs attribué à un monitoring privé (EnergyVision) sur janvier–septembre seulement, présenté ici comme annuel.
+AF368;Science_rendement_photovoltaique;R095;B;jusqu'à ~1 100 kWh/kWc (littoral/Flandre occidentale, plein sud);Valeur régionale précise à vérifier
+AF369;Science_rendement_photovoltaique;R101;AB;environ 800–850 kWh/kWc/an en année normale — mesuré à 813 kWh/kWc en 2025 (année record;Incohérent : une année record (et sur 9 mois seulement) donnerait moins qu'une année normale.
+AF370;Science_rendement_photovoltaique;R101;B;1 666 h de soleil sur les 9 premiers mois, +37 %;Chiffre IRM précis à vérifier
+AF371;Science_rendement_photovoltaique;R101;B;4ᵉ année la plus chaude à Uccle, 620,6 mm de pluie;Chiffre IRM à vérifier
+AF372;Science_rendement_photovoltaique;R101;B;~5–7 m²/kWc;Autres réponses : 7–8 m²/kWc
+AF373;Science_rendement_photovoltaique;R132;AB;ce cumul de neuf mois suffit déjà, sur une année complète, à viser la zone 1 000 kWh/kWp;"Extrapolation douteuse : octobre–décembre produisent peu ; 813 sur 9 mois mène plutôt vers ~900."
+AF374;Science_rendement_photovoltaique;R132;B;993 installations belges (2007–2010, dont les données de production 2009 de 158 systèmes), mesure 902 kWh/kWp en 2009;Chiffres d'étude à vérifier
+AF375;Science_rendement_photovoltaique;R132;B;situe le productible de référence optimal (plein sud, 35°, sans ombrage) autour de 900 à 1 000 kWh/kWc/an;Autres réponses citent 900 à 950 pour Energie+
+AF376;Science_rendement_photovoltaique;R134;A;elle cite un exemple PVGIS pour Namur à 928 kWh/an pour 1 kWc plein sud, 35°, avec 14 % de pertes système;Peu cohérent avec ~1 060 kWh/kWp cité pour Lembeek par le même outil et les mêmes paramètres.
+AF377;Science_rendement_photovoltaique;R134;B;892 kWh/kWp pour une installation « moyenne » bien orientée;Valeur d'étude à vérifier
+AF378;Science_rendement_photovoltaique;R134;B;mise à jour en juillet 2026 ... exemple PVGIS pour Namur à 928 kWh/an;Date et valeur à vérifier
+AF379;Science_rendement_photovoltaique;R134;B;production annuelle est estimée à 772 GWh;Chiffre précis (avec 83 % de la puissance < 10 kWc) à vérifier
+AF380;Science_rendement_photovoltaique;R150;A;cohérent avec le baromètre d'EnergyVision (813 kWh/kWp en moyenne en 2025, min 597, max 998, +18 % vs 2024);Le chiffre 813 porterait sur une année partielle (janvier–septembre), ce qui rend la comparaison avec un ratio annuel douteuse.
+AF381;Science_rendement_photovoltaique;R150;B;1 091,8 kWh/m² dès janvier–septembre, +20 % sur 2024 complet;Chiffre à vérifier
+AF382;Science_rendement_photovoltaique;R150;B;892 kWh/kWp pour un système « moyen » optimalement orienté (993 systèmes en Wallonie et Bruxelles);Description de l'étude à vérifier
+AF383;Science_rendement_photovoltaique;R150;B;irradiation globale horizontale moyenne d'environ 997 kWh/m²/an (1981–2018), avec un record de 1 171,8 kWh/m² en 2018;"Autres réponses : 1 000–1 108 kWh/m² ; valeurs IRM à vérifier"
+AF384;Science_rendement_photovoltaique;R150;B;pertes thermiques (~5–6 %/an);Formulation « par an » douteuse
+AF385;Science_rendement_photovoltaique;R159;B;Orientation est-ouest | ~-8 % (≈ 920–960 kWh/kWc);Écart faible, en tension avec la valeur de 80-85 % du sud citée ailleurs.
+AF386;Science_rendement_photovoltaique;R159;B;l'été 2026 a été record, avec ~475 kWh/kWc sur juin-juillet-août;Chiffre à vérifier.
+AF387;Science_rendement_photovoltaique;R162;B;Moyenne réelle du parc belge (toutes orientations confondues) | ~800–960 kWh;Incohérent avec la phrase suivante citant une moyenne d'environ 1 000 kWh/kWc.
+AF388;Science_rendement_photovoltaique;R162;B;a mesuré une moyenne de long terme de 959 kWh/kWc/an;Étude non identifiée, chiffre à vérifier.
+AF389;Science_rendement_photovoltaique;R162;B;en 2025 (année record d'ensoleillement) la moyenne du parc était de ~813 kWh/kWp sur neuf mois;Chiffre à vérifier.
+AF390;Science_rendement_photovoltaique;R163;AB;(extrapolée, cela correspond environ à 1 080 kWh sur l'année complète);"Janvier-septembre représente l'essentiel (~85-90 %) de la production annuelle ; 813 kWh extrapolés donnent plutôt ~920-950 kWh."
+AF391;Science_rendement_photovoltaique;R163;B;En Flandre, le régulateur (VREG) applique un facteur de conversion de 0,9;Chiffre à vérifier.
+AF392;Science_rendement_photovoltaique;R163;B;jusqu'à ~600 kWh pour les pires installations;Chiffre non sourcé.
+AF393;Science_voiture_electrique_CO2;R001;AB;Sur 200 000 km, écoconso chiffre le bilan VE à un tiers inférieur au diesel et 40 % inférieur à l'essence;Incohérent avec le chiffre écoconso donné plus haut (20,7 t contre 54,7 t pour l'essence, soit environ 62 % de moins).
+AF394;Science_voiture_electrique_CO2;R001;A;un VE émet en usage 3 à 4 fois moins de CO₂/km qu'une thermique en Belgique;Avec 110-135 g CO₂/kWh, l'usage d'un VE (~20-25 g/km) est plutôt 7 à 9 fois inférieur à celui d'une essence.
+AF395;Science_voiture_electrique_CO2;R001;B;Institut Vias (étude belge, 2023);Étude et année à vérifier.
+AF396;Science_voiture_electrique_CO2;R001;B;nucléaire (~14-30 % selon la période);Fourchette large et non sourcée.
+AF397;Science_voiture_electrique_CO2;R001;B;étude VUB : jusqu'à 15 fois moins en usage;Chiffre à vérifier.
+AF398;Science_voiture_electrique_CO2;R010;B;situe les émissions d'un VE entre **91 et 221 g CO2e/km** selon le mix électrique;"Fourchette très éloignée des 52-70 g/km de l'ICCT ; à vérifier"
+AF399;Science_voiture_electrique_CO2;R037;A;À l'usage seul (well-to-wheel), un VE en Belgique émet 3 à 4 fois moins de CO₂/km qu'un thermique;Incohérent avec le calcul de la même réponse (20-25 g/km contre 180-200 g/km, soit 7 à 9 fois moins).
+AF400;Science_voiture_electrique_CO2;R037;B;L'intensité carbone du réseau belge est passée d'environ 760 g CO₂e/kWh en 1950;Chiffre historique à vérifier.
+AF401;Science_voiture_electrique_CO2;R037;B;Sur la période septembre 2025 – août 2026, plus de 53 % de l'électricité consommée venait de sources bas carbone;Chiffre à vérifier.
+AF402;Science_voiture_electrique_CO2;R037;B;VE taille moyenne, batterie chinoise, mix belge, 150 000 km;Le tableau indique 150 000 km alors que le texte cite 200 000 km.
+AF403;Science_voiture_electrique_CO2;R037;B;impose dès 2027 la récupération de 90 % du cobalt, cuivre et nickel et 50 % du lithium;Objectifs réglementaires à vérifier.
+AF404;Science_voiture_electrique_CO2;R055;A;la conclusion reste valable même sur les mix électriques les plus carbonés étudiés (Pologne : ~30 % mieux que le thermique);Chiffre du cas polonais à vérifier (le pire cas T&E Chine/Pologne est souvent donné à -37 %).
+AF405;Science_voiture_electrique_CO2;R055;B;l'étude T&E/VUB (2020) à ~2,7 fois moins d'émissions en moyenne UE (90 contre 234–253 gCO₂e/km);Chiffres T&E à vérifier
+AF406;Science_voiture_electrique_CO2;R055;B;les VE restent gagnants même en Pologne (charbon) et en Chine ou en Inde;"Affirmation très générale ; Chine/Inde douteux et non étayé"
+AF407;Science_voiture_electrique_CO2;R081;A;(éolien 18 %, solaire 15 %, nucléaire 14 %);Part du nucléaire très basse au regard de la production nucléaire belge (environ un tiers de la production en 2025).
+AF408;Science_voiture_electrique_CO2;R081;AB;révisée par ses propres auteurs à 60–80 kg en 2023;"La mise à jour de l'étude suédoise IVL date, à ma connaissance, de 2019 (environ 61-106 kg/kWh) ; date et fourchette douteuses."
+AF409;Science_voiture_electrique_CO2;R081;B;171,5 g CO2e/km pour l'électrique contre 281,5 g pour l'essence;Les autres réponses citent 172,5 g/km pour la même source écoconso
+AF410;Science_voiture_electrique_CO2;R092;AB;Une étude de la VUB (Université libre de Bruxelles-VUB);"La VUB est la Vrije Universiteit Brussel, distincte de l'Université libre de Bruxelles (ULB) ; dénomination erronée."
+AF411;Science_voiture_electrique_CO2;R092;B;le rendement d'un moteur électrique (≥ 90 %) dépasse largement celui d'un moteur thermique (35-40 %);"Valeurs de rendement différentes d'autres réponses (~70 % vs ~22 %) ; à vérifier"
+AF412;Science_voiture_electrique_CO2;R102;A;Sur 200 000 km, le bilan du VE serait un tiers de celui d'un diesel et 40 % inférieur à celui d'une essence;"Incohérent : un bilan égal au tiers du diesel (-67 %) ne peut être seulement -40 % face à l'essence, qui émet plus que le diesel ; sans doute « un tiers inférieur »."
+AF413;Science_voiture_electrique_CO2;R102;A;renouvelables 38,8 % de la production, nucléaire inclus;Formulation incohérente (renouvelables « nucléaire inclus ») et chiffre différent des ~34 % de renouvelables cités juste avant.
+AF414;Science_voiture_electrique_CO2;R102;B;**AIE (Global EV Outlook 2026)** : au niveau mondial, >55 % de réduction pour les VE de 2025;Publication 2026 et chiffre à vérifier
+AF415;Science_voiture_electrique_CO2;R102;B;a été **démentie par les faits**;Prévision de ~225 g/kWh attribuée à La Libre/Elia 2022 : à vérifier
+AF416;Science_voiture_electrique_CO2;R113;AB;Écart encore plus large à Bruxelles : jusqu'à ~80-90 % de moins selon les scénarios;"Nettement au-delà du maximum de l'ICCT 2025 pour l'UE (-78 % avec électricité 100 % renouvelable) ; étude « zone basse émission de Bruxelles » à vérifier."
+AF417;Science_voiture_electrique_CO2;R113;B;(nucléaire ~34 %, éolien ~19 %, solaire ~15 %, gaz ~19 % en 2025;Répartition à vérifier.
+AF418;Science_voiture_electrique_CO2;R113;B;l'avantage peut s'inverser à ~850 g CO₂/kWh (charbon);Seuil attribué à une étude de 2026 à vérifier.
+AF419;Science_voiture_electrique_CO2;R123;AB;le gaz ne représentant qu'environ 30 % de la production;"Part du gaz possiblement surestimée (habituellement donnée autour de 19-20 % pour 2025) ; laisserait quasi rien aux autres sources avec 34 % + 34 %."
+AF420;Science_voiture_electrique_CO2;R165;AB;contre ~320 g/kWh en 2020;"Valeur élevée pour la Belgique en 2020, année de forte part nucléaire ; à vérifier."
+AF421;Science_voiture_electrique_CO2;R165;AB;mix électrique belge plus carboné que la moyenne UE;Contredit le reste de la réponse (~130–135 g/kWh en 2025, mix majoritairement bas carbone, plus faible que la moyenne UE).
+AF422;Science_voiture_electrique_CO2;R165;B;Campbell & Geyer, plus de 400 modèles comparés;Publication précise (Science, août 2026) à vérifier
+AF423;Science_voiture_electrique_CO2;R170;B;Chine ~72,8 kg CO₂e/kWh de cellule;Valeur attribuée à l'ICCT, à vérifier (autres réponses : ~115 kg/kWh)
+AF424;Science_voiture_electrique_CO2;R170;B;reporting ACV (volontaire depuis juin 2026);Mesure réglementaire précise à vérifier
+AF425;Science_voiture_electrique_CO2;R170;B;une étude Ricardo relayée par la presse donnait –62 % dès 2022;Date de l'étude Ricardo (Parlement européen, 2023) à vérifier
+AF426;Science_voiture_electrique_CO2;R178;AB;Ce chiffre a progressé de 24 points par rapport à l'étude de 2021;"L'étude ICCT de 2021 donnait déjà environ 66-69 % de réduction ; +24 points paraît incohérent (confusion possible avec une baisse de 24 % des émissions des VE)."
+AF427;Science_voiture_electrique_CO2;R178;B;moyenne UE (~175–260 g CO₂e/kWh);Fourchette à vérifier.
+AF428;Science_voiture_electrique_CO2;R178;B;même dans un pays très charbonner comme la Pologne, le gain reste positif, à −29 %;Chiffre attribué à T&E à vérifier.
+AF429;Science_voiture_electrique_CO2;R178;B;soit 22,4 TWh record;Chiffre à vérifier.
+AF430;Science_voiture_electrique_CO2;R181;B;il se situe vraisemblablement autour de **20 000–30 000 km**;Estimation propre non sourcée, contredit les ~50 000 km d'écoconso
+AF431;Science_voiture_electrique_CO2;R181;B;le VE a l'empreinte la plus faible dans **100 % des trajectoires** de décarbonation testées;Affirmation absolue à vérifier
+AF432;Science_voiture_electrique_CO2;R181;B;score 336 vs 299 pour une Mercedes Classe C essence;Chiffres VITO précis à vérifier
+AF433;Taux_hallucination_LLM;R003;B;31,4 % de paires question-réponse contenants une hallucination dans des dialogues authentiques;Étude AuthenHallu et chiffre à vérifier.
+AF434;Taux_hallucination_LLM;R003;B;39,6 % de références hallucinées pour GPT-3.5, 28,6 % pour GPT-4 et 91,4 % pour Bard;Chiffres attribués à une étude JMIR à vérifier.
+AF435;Taux_hallucination_LLM;R003;B;"GPT-4.5 : 37 % de réponses fausses ; GPT-4o : 61,8 %";Chiffres à vérifier.
+AF436;Taux_hallucination_LLM;R003;B;jusqu'à 60 % en mathématiques;Chiffre à vérifier.
+AF437;Taux_hallucination_LLM;R004;AB;Vectara a remplacé son jeu de données (7 700 articles longs) en octobre 2026, ce qui a fait passer GPT-5 de 1,4 % à 15,1 % sur ce classement;Date du changement de jeu de données douteuse (habituellement situé fin 2025).
+AF438;Taux_hallucination_LLM;R005;B;35 % des réponses (contre 18 % en août 2024), le taux de refus (« je ne sais pas ») étant passé de 31 % à 0 %;Chiffres NewsGuard à vérifier.
+AF439;Taux_hallucination_LLM;R005;B;corrélation de rang ≈ -0,07 entre Vectara et SimpleQA sur 32 modèles;Chiffre à vérifier.
+AF440;Taux_hallucination_LLM;R005;B;"moyenne de 15,7 % de réponses contenant au moins une hallucination (contre 31,7 % début 2024) ; de 8,3 % (Claude) à 24,3 % (DeepSeek)";Source commerciale (First Page Sage), chiffres à vérifier.
+AF441;Taux_hallucination_LLM;R014;B;Questions juridiques généralistes | 58 % à 82 %;Autre mention de « jusqu'à 88 % » dans la même réponse : incohérence.
+AF442;Taux_hallucination_LLM;R014;B;Résumés médicaux non mitigés | jusqu'à 64,1 %;Chiffre à vérifier.
+AF443;Taux_hallucination_LLM;R014;B;en octobre 2026, les meilleurs modèles (ex. Finix S1 32B, GPT-5.4-nano, Gemini 2.5 Flash Lite);Noms de modèles à vérifier.
+AF444;Taux_hallucination_LLM;R025;AB;Résumés de cas cliniques (étude Communications Medicine, 2025) : 64,1 % sans mitigation, réduit à ~23 % avec un prompt d'optimisation;Possible confusion entre la moyenne tous modèles (~64-66 %) et le résultat d'un seul modèle avec mitigation (~23 %).
+AF445;Taux_hallucination_LLM;R025;B;Benchmark AA-Omniscience ... 22 % à 72 %;Autres réponses citent 22 % à 94 % pour la même plage de modèles
+AF446;Taux_hallucination_LLM;R025;B;Grok-3 illustre bien le problème : 2,1 % sur un benchmark, 94 % sur un autre;Chiffre 2,1 % et rapprochement de deux mesures non comparables
+AF447;Taux_hallucination_LLM;R048;AB;OpenAI rapporte qu'environ 9,6 % des affirmations factuelles d'un modèle contenaient une erreur;"Chiffre identique à la médiane Vectara citée plus haut ; attribution à OpenAI (trafic ChatGPT) et unité (affirmations) à vérifier, confusion possible."
+AF448;Taux_hallucination_LLM;R048;B;Stanford RegLab a mesuré des taux d'hallucination de 69 % à 88 %;Une autre réponse corrige cette fourchette en 58–88 %.
+AF449;Taux_hallucination_LLM;R048;B;quand Vectara a changé de dataset, 39 modèles sur 44 ont vu leur taux empirer;Chiffre à vérifier.
+AF450;Taux_hallucination_LLM;R070;AB;en 2026, la moyenne sur les benchmarks standardisés tourne autour de 8–10 %;"Moyenne globale non sourcée, incohérente avec les fourchettes du tableau (22-94 %, 15-97 %, 45 %) ; semble reprendre la médiane du seul classement Vectara."
+AF451;Taux_hallucination_LLM;R070;B;GPT-3.5 hallucinait ~38 % en moyenne;Chiffre à vérifier.
+AF452;Taux_hallucination_LLM;R070;B;le meilleur modèle (Gemini 4 Argon) ≈ 4–15 %;Nom de modèle à vérifier.
+AF453;Taux_hallucination_LLM;R077;A;montrent que l'hallucination est inhérente à l'architecture des LLM actuels;L'article d'OpenAI attribue les hallucinations aux incitations d'entraînement et d'évaluation et soutient qu'elles ne sont pas inévitables (abstention possible).
+AF454;Taux_hallucination_LLM;R077;B;Questions-réponses factuelles générales | ~15 à 20 % | Stanford HAI;Chiffre et attribution à vérifier.
+AF455;Taux_hallucination_LLM;R077;B;Usage réel en conversation | ~30,5 % en moyenne, jusqu'à 60 % dans les domaines complexes;Chiffre à vérifier.
+AF456;Taux_hallucination_LLM;R077;B;les prompts de mitigation (-22 points selon une étude Nature 2025);Chiffre à vérifier.
+AF457;Taux_hallucination_LLM;R077;B;une compilation de six études (2024-2026) montre des taux allant de 3,3 % à 88 %;Chiffre à vérifier.
+AF458;Taux_hallucination_LLM;R090;A;Questions juridiques : 58 % à 88 % d'hallucinations pour des modèles généralistes (étude Stanford, Journal of Empirical Legal Studies 2025);"L'étude 58-88 % (Dahl et al.) est parue dans le Journal of Legal Analysis (2024) ; possible confusion de revue."
+AF459;Taux_hallucination_LLM;R090;B;Claude Opus 4.5 avec accès web hallucine dans près de 30 % des cas, et autour de 60 % sans accès au web;Chiffres du benchmark HalluHard à vérifier
+AF460;Taux_hallucination_LLM;R090;B;Gemini 3 Pro montaient à 13,6 %;Valeur et modèle à vérifier à la source
+AF461;Taux_hallucination_LLM;R091;A;taux ~64 % (63 à 65 %) sur résumés de cas cliniques, ramené à 23 % pour GPT-4o avec mitigation;Possible confusion entre moyenne tous modèles et résultat propre à GPT-4o.
+AF462;Taux_hallucination_LLM;R093;A;les titres « les meilleurs LLM hallucinent moins de 1 % du temps » (0,7 % pour GPT-4o);Le 0,7 % de l'ancien classement Vectara est généralement attribué à Gemini-2.0-Flash, pas à GPT-4o.
+AF463;Taux_hallucination_LLM;R093;B;OpenAI rapporte des écarts d'un facteur ~3 entre les deux niveaux de mesure;Affirmation précise à vérifier
+AF464;Taux_hallucination_LLM;R093;B;gpt-5-thinking, août 2025, 4,8 % contre 22 % pour o3;Chiffres précis à vérifier
+AF465;Taux_hallucination_LLM;R099;B;Bender & Inie, janvier 2026;Référence précise à vérifier
+AF466;Taux_hallucination_LLM;R099;B;Westlaw AI-Assisted Research plus de 34 %;Autres réponses donnent 17–33 %
+AF467;Taux_hallucination_LLM;R114;AB;39 des 44 modèles inchangés ont empiré, la médiane passant de 4,1 % à 7,95 %;"Incohérent avec la médiane de 9,6 % donnée plus haut pour le même classement ; dates « oct. 2025 → sept. 2026 » également douteuses."
+AF468;Taux_hallucination_LLM;R114;B;GPT-6 Astra mesure 4,2 % sur le benchmark interne d'OpenAI, 8,7 % sur Vectara et 44,8–51,3 % sur AA-Omniscience;Modèle et chiffres à vérifier, aucune source identifiée
+AF469;Taux_hallucination_LLM;R145;AB;Questions juridiques : 58-82 % des réponses de chatbots généralistes hallucinaient (Stanford RegLab, 01-05/2024);"La fourchette publiée est 58-88 % ; borne haute 82 % douteuse."
+AF470;Taux_hallucination_LLM;R145;B;"Questions contenant une fausse prémisse : 46,1 % de réponses hallucinées ; demandes de citations : 27,4 %";Chiffres précis sans source citée
+AF471;Taux_hallucination_LLM;R145;B;baisse des audits BBC (51 % → 37 % de réponses à problème significatif);"Chiffres à vérifier ; incohérent avec 45 % de l'étude EBU/BBC"
+AF472;Taux_hallucination_LLM;R164;AB;Sur le benchmark KaBLE cité par le rapport Stanford AI Index 2026 (26 modèles) : 22 % à 94 % de taux d'hallucination.;"Ce chiffre 22-94 % sur 26 modèles est habituellement rattaché à AA-Omniscience ; KaBLE porte sur connaissances et croyances."
+AF473;Taux_hallucination_LLM;R164;B;111 modèles;Autres réponses indiquent 108 ou 109 modèles pour le même classement
+AF474;Taux_hallucination_LLM;R172;B;800 000+ questions vérifiables sur des affaires fédérales américaines;Chiffre à vérifier.
+AF475;Taux_hallucination_LLM;R172;B;jusqu'à 83 % des cas où le modèle répétait l'erreur (Omar et al., Communications Medicine, août 2025);Chiffre à vérifier.
+AF476;Taux_hallucination_LLM;R172;B;version révisée publiée dans Nature en 2026, s41586-026-10549-w;Publication à vérifier.

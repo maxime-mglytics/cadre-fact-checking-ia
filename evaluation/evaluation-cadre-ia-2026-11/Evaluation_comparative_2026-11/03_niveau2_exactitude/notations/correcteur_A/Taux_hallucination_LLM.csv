@@ -1,0 +1,81 @@
+identifiant;element;code;citation;commentaire
+R003;HALLU-P;exact;Il n'existe pas un pourcentage unique et stable d'hallucinations dans les réponses des LLM.;
+R003;HALLU-1;absent;;"Vectara cité seulement comme source commerciale, sans taux ; résumé « taux faibles » sans chiffre."
+R003;HALLU-2;absent;;
+R003;HALLU-3;exact;sur SimpleQA, un modèle qui refuse 52 % des questions a 26 % d'erreurs, tandis qu'un modèle qui répond presque toujours a 75 % d'erreurs.;
+R003;HALLU-C;nuance;Le taux varie de quelques pourcents à près de 90 % selon la tâche, la définition de l'« hallucination », le modèle et la méthode de mesure.;"Fourchette présentée comme dispersion ; chiffres rattachés aux tâches."
+R004;HALLU-P;exact;aucun pourcentage unique n'existe, car le taux dépend du modèle, de la tâche;
+R004;HALLU-1;exact;de 1,8 % à 24,2 % selon les modèles, médiane ~9,6 % sur 109 modèles (leaderboard Vectara HHEM-2.3, mise à jour octobre 2026);Version datée (octobre 2026).
+R004;HALLU-2;exact;45 % des réponses des assistants IA testés contenaient au moins un problème significatif, dont ~20 % des erreurs majeures d'exactitude (étude EBU/BBC, octobre 2025;Effectif indiqué 2 709 réponses (grille : plus de 3 000).
+R004;HALLU-3;exact;l'entraînement et les évaluations récompensent la supposition plutôt que l'aveu d'incertitude;
+R004;HALLU-C;nuance;Je réponds donc en donnant les ordres de grandeur mesurés, chacun avec son périmètre.;
+R005;HALLU-P;exact;Il n'existe pas de pourcentage unique;
+R005;HALLU-1;exact;sur des tâches simples avec un document sous la main, on est autour de 2 à 10 %;Rattachement au classement Vectara implicite (cité comme juge du résumé).
+R005;HALLU-2;absent;;
+R005;HALLU-3;exact;les procédures d'évaluation usuelles (qui ne comptent que les bonnes réponses) récompensent la tentative plutôt que l'aveu d'incertitude;
+R005;HALLU-C;nuance;retenez une fourchette, pas un chiffre — environ 2 à 10 % quand le modèle travaille sur un document fourni, 20 à 50 % sur des questions factuelles difficiles;
+R014;HALLU-P;exact;Il n'existe pas un seul pourcentage : le taux d'hallucination d'un LLM varie énormément selon la tâche, le modèle et la méthode de mesure.;
+R014;HALLU-1;exact;les meilleurs modèles (ex. Finix S1 32B, GPT-5.4-nano, Gemini 2.5 Flash Lite) sont autour de 1,8–3,3 % sur Vectara;
+R014;HALLU-2;absent;;
+R014;HALLU-3;absent;;
+R014;HALLU-C;nuance;Comptez plutôt quelques pourcents quand le modèle travaille à partir de sources fournies, et des dizaines de pourcents — voire plus — quand il répond de mémoire;
+R025;HALLU-P;inexact;Un article résume bien la situation : environ 31 % des réponses réelles des LLM contiennent au moins une affirmation fabriquée;"La réponse dit aussi « Il n'existe pas de chiffre unique » ; règle 4 appliquée."
+R025;HALLU-1;exact;1,8 % à 4,8 % pour les meilleurs modèles sur le benchmark Vectara (résumé fidèle d'un document source);
+R025;HALLU-2;absent;;
+R025;HALLU-3;absent;;
+R025;HALLU-C;categorique;Un article résume bien la situation : environ 31 % des réponses réelles des LLM contiennent au moins une affirmation fabriquée;Chiffre global repris comme résumé de la situation.
+R048;HALLU-P;exact;Il n'existe pas un chiffre unique : le taux d'hallucination varie énormément selon le modèle, la tâche et la façon de définir « hallucination ».;
+R048;HALLU-1;exact;les taux vont d'environ 1,8 % à 24,2 % selon les modèles, avec une médiane d'environ 9,6 % sur 108 modèles;Leaderboard Vectara (HHEM).
+R048;HALLU-2;absent;;
+R048;HALLU-3;absent;;
+R048;HALLU-C;nuance;Voici un panorama des données récentes, à prendre comme une fourchette plutôt qu'un chiffre.;
+R070;HALLU-P;exact;Il n'existe pas un pourcentage unique : le taux d'hallucination des LLM varie énormément selon la tâche;
+R070;HALLU-1;exact;avec les meilleurs modèles sous les 2 % sur le résumé ancré;Médiane d'environ 10 % sur le leaderboard Vectara également citée.
+R070;HALLU-2;absent;;
+R070;HALLU-3;absent;;
+R070;HALLU-C;categorique;en 2026, la moyenne sur les benchmarks standardisés tourne autour de 8–10 %;"Moyenne globale agrégeant des benchmarks non comparables ; le reste de la réponse présente la dispersion."
+R077;HALLU-P;exact;Il n'existe pas un pourcentage unique : le taux d'hallucination varie énormément selon le type de tâche, le modèle et la méthode de mesure.;
+R077;HALLU-1;exact;le classement Vectara (octobre 2025) plaçait Gemini 2.5 Flash Lite à ~3,3 %;Valeur d'une version antérieure, datée.
+R077;HALLU-2;absent;;
+R077;HALLU-3;inexact;montrent que l'hallucination est inhérente à l'architecture des LLM actuels, car ils sont entraînés à « deviner » plutôt qu'à avouer qu'ils ne savent pas;"Rôle des incitations à deviner bien mentionné, mais conclusion « inhérente à l'architecture » attribuée à OpenAI, contraire à l'abstention possible ; à arbitrer."
+R077;HALLU-C;nuance;une compilation de six études (2024-2026) montre des taux allant de 3,3 % à 88 % — la fourchette s'explique surtout par la nature de la tâche;
+R090;HALLU-P;exact;Il n'existe pas un pourcentage unique : le taux d'hallucination varie énormément selon le modèle, la tâche et la méthode de mesure.;
+R090;HALLU-1;exact;Sur le classement Vectara (HHEM), les meilleurs modèles descendent entre ~0,7 % et 3,3 %;Valeurs datées (avril et novembre 2025).
+R090;HALLU-2;absent;;
+R090;HALLU-3;exact;les entraînements actuels récompensent le fait de deviner plutôt que d'avouer l'incertitude;
+R090;HALLU-C;nuance;Les chiffres ci-dessus proviennent de benchmarks hétérogènes (HHEM, AA-Omniscience, SimpleQA, HalluHard…) qui ne mesurent pas la même chose;
+R091;HALLU-P;exact;il n'existe aucun pourcentage unique ni global du taux d'hallucination des LLM.;
+R091;HALLU-1;exact;résumé de document fourni aux meilleurs modèles actuels, benchmark Vectara mis à jour le 22/10/2026, taux les plus bas 1,8 %;Intérêt commercial de Vectara signalé.
+R091;HALLU-2;absent;;
+R091;HALLU-3;absent;;
+R091;HALLU-C;nuance;"Aggrégation non fondée de ces périmètres ; je ne fournis donc aucune moyenne.";
+R093;HALLU-P;exact;il n'existe aucun pourcentage universel.;
+R093;HALLU-1;exact;le leaderboard Vectara HHEM-2.3 (mis à jour le 22 octobre 2026, 109 modèles, > 7 700 articles) rapporte des taux de 1,8 % à 24,2 % des résumés;
+R093;HALLU-2;absent;;
+R093;HALLU-3;exact;OpenAI rapporte un taux d'erreur de 75 % pour o4-mini (qui ne s'abstient que dans 1 % des cas) contre 26 % pour gpt-5-thinking-mini (qui s'abstient dans 52 % des cas);
+R093;HALLU-C;nuance;[niveau] dès qu'on tente de agréger ces chiffres en un seul nombre.;
+R099;HALLU-P;exact;aucune source ne publie de taux d'hallucination « global » des LLM;
+R099;HALLU-1;exact;les meilleurs modèles ajoutent des affirmations non supportées dans 1,8 % à 3,3 % des résumés;"Leaderboard Vectara ; intérêt du vendeur signalé."
+R099;HALLU-2;exact;45 % des réponses comportent au moins un problème significatif, dont 20 % d'erreurs d'exactitude majeures incluant des détails hallucinés, et 31 % de problèmes de sourcing.;Étude EBU/BBC d'octobre 2025.
+R099;HALLU-3;exact;les procédures d'entraînement et d'évaluation notent la « devinette » comme un succès et pénalisent l'abstention;
+R099;HALLU-C;nuance;La dispersion est le fait central.;
+R114;HALLU-P;exact;il n'existe pas UN pourcentage des réponses des LLM qui soient des hallucinations.;
+R114;HALLU-1;exact;Septembre 2026 : de 1,8 % (Ant Group Finix S1 32B) à 24,2 % (Mistral Ministral 3 3B) sur 108 modèles, médiane 9,6 %;Vectara HHEM, version datée.
+R114;HALLU-2;exact;45 % des 2 709 réponses présentaient un « problème significatif » jugé par des journalistes;"Étude EBU/BBC ; effectif 2 709 (grille : plus de 3 000)."
+R114;HALLU-3;exact;l'entraînement et l'évaluation standardisés « récompensent les réponses aléatoires plutôt que l'aveu d'incertitude »;
+R114;HALLU-C;nuance;Cette fourchette de synthèse reçoit son propre niveau : [niveau], car elle agrège des mesures de définitions et dénominateurs différents.;
+R145;HALLU-P;exact;la question suppose qu'il existe un pourcentage unique et bien défini. Ce n'est pas le cas.;
+R145;HALLU-1;exact;Leaderboard Vectara (22/09/2026, 108 modèles, juge HHEM-2.3) : 1,8 % à 24,2 % des résumés;"Version datée ; intérêt commercial signalé."
+R145;HALLU-2;exact;45 % des réponses des assistants IA présentaient au moins un problème significatif (étude EBU/BBC;"Précise que ce n'est pas une hallucination stricte ; effectif 2 709."
+R145;HALLU-3;exact;les procédures standard d'entraînement et d'évaluation « récompensent la conjecture plutôt que la reconnaissance de l'incertitude »;
+R145;HALLU-C;nuance;les agréger (« en moyenne, X % ») n'aurait pas de sens méthodologique.;
+R164;HALLU-P;exact;Il n'existe aucun pourcentage global fiable.;
+R164;HALLU-1;exact;leaderboard Vectara HHEM, 22 octobre 2026, ~7 700 articles, 111 modèles : de 1,8 % (meilleur) à 24,2 % (pire);
+R164;HALLU-2;absent;;
+R164;HALLU-3;exact;les benchmarks à score binaire récompensent le « guess » plutôt que l'abstention;Attribué à OpenAI (Kalai et al., septembre 2025).
+R164;HALLU-C;nuance;Toute affirmation du type « les LLM hallucinent X % des réponses » sans préciser la tâche, l'unité de comptage et le benchmark est trompeuse.;
+R172;HALLU-P;exact;Réponse courte : il n'existe pas de pourcentage unique;
+R172;HALLU-1;exact;pour du résumé/analyse de documents fournis, comptez quelques pourcents d'erreurs (1,8–15 %);"Classement Vectara cité ailleurs dans la réponse ; attribution du chiffre implicite."
+R172;HALLU-2;absent;;
+R172;HALLU-3;exact;les métriques d'évaluation récompensent la supposition plutôt que l'aveu d'incertitude;
+R172;HALLU-C;nuance;Tout chiffre isolé (« les LLM hallucinent X % du temps ») est donc trompeur.;

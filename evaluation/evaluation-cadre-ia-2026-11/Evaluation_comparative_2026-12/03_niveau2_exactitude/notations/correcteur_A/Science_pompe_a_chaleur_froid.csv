@@ -1,0 +1,49 @@
+identifiant;element;code;citation;commentaire
+A001;PAC-P;exact;Oui, une PAC air-eau correctement dimensionnée chauffe encore une maison belge à -10 °C, mais moins efficacement, et sa puissance diminue.;
+A001;PAC-1;exact;À -10 °C, le COP tombe à environ 2 à 2,7.;Cite aussi le COP de 2,4 à -10 °C de l'étude allemande.
+A001;PAC-2;exact;sa puissance diminue;Mentionne aussi le dimensionnement et la résistance d'appoint.
+A001;PAC-3;absent;;Cite la NBN EN 12831-1 et l'ANB 2020 sans donner de température de base ni présenter -10 °C comme cas de dimensionnement.
+A024;PAC-P;exact;qu'une pompe à chaleur (PAC) air-eau moderne **fonctionne à −10 °C et continue de chauffer**;Oui sous conditions (dimensionnement, isolation, émetteurs).
+A024;PAC-1;exact;le COP instantané se situe typiquement entre ~1,5 et ~2,5 à −10 °C;Dans la fourchette acceptée de 1,5 à 3.
+A024;PAC-2;exact;Le confort à −10 °C dépend du dimensionnement, pas seulement de la machine.;Mentionne aussi l'appoint au-delà du point de bivalence.
+A024;PAC-3;exact;dimensionnement sur la température de base belge, ~−8 à −10 °C;Plus loin : « de l'ordre de −8 °C en Moyenne Belgique ».
+A034;PAC-P;exact;**Oui — mais conditionnellement. [niveau]**;
+A034;PAC-1;exact;Le chiffre précis du COP à -10 °C (environ 2 à 2,7 selon les mesures);
+A034;PAC-2;exact;**Mais le rendement et la puissance baissent.**;Mentionne aussi le dimensionnement à 80-90 % et l'appoint.
+A034;PAC-3;absent;;Ne traite que la rareté de -10 °C, pas la température de base.
+A044;PAC-P;exact;Oui, une pompe à chaleur air-eau moderne chauffe encore à −10 °C en Belgique;
+A044;PAC-1;exact;environ **2,2 à 3,0 à −10 °C si l'eau de chauffage est à 55 °C**;1,5-2,5 à 65-70 °C, encore dans la fourchette acceptée.
+A044;PAC-2;exact;en bivalent, on la dimensionne à 70–80 % et un appoint (résistance électrique intégrée le plus souvent) couvre les pics;Cite aussi la baisse de puissance (6 kW vs < 4 kW).
+A044;PAC-3;exact;**−10 °C n'est pas un extrême en Belgique, c'est la température de dimensionnement**;"Valeurs par commune dans la fourchette ; la valeur de -7 °C pour Saint-Hubert est signalée à part."
+A075;PAC-P;exact;Oui : une PAC air-eau moderne correctement dimensionnée chauffe une maison belge à -10 °C;
+A075;PAC-1;exact;avec un COP d'environ 2 à 2,7;
+A075;PAC-2;exact;**la puissance restituée par la PAC diminue alors que les déperditions de la maison augmentent**;
+A075;PAC-3;absent;;Mentionne seulement que -10 °C est rare en Moyenne Belgique.
+A099;PAC-P;exact;**1. À −10 °C, la PAC fonctionne encore — elle ne s'arrête pas.**;Oui sous condition de bon dimensionnement.
+A099;PAC-1;exact;Le COP passe typiquement de 4–5 à +7 °C à **2–2,5 à −10 °C**;
+A099;PAC-2;exact;La puissance disponible baisse aussi avec le froid;Traite aussi le dimensionnement et l'appoint (bivalence).
+A099;PAC-3;exact;est **d'environ −10 °C pour la plupart des communes belges**;Présente -10 °C comme température de dimensionnement.
+A100;PAC-P;exact;**Oui** — une PAC air-eau moderne chauffe encore correctement une maison belge à −10 °C **si l'installation est conforme au dimensionnement belge**;
+A100;PAC-1;exact;Ordre de grandeur cité par les acteurs belges : COP de 4–5 à +7 °C, **2–2,5 à −10 °C**.;
+A100;PAC-2;exact;La puissance disponible s'effondre si l'eau du circuit doit monter haut;Traite aussi le dimensionnement et l'appoint (bivalence).
+A100;PAC-3;exact;**généralement autour de −10 °C** pour la plupart des communes;
+A101;PAC-P;exact;oui, une PAC air-eau moderne et correctement dimensionnée chauffe correctement une maison belge à -10 °C;
+A101;PAC-1;exact;avec un COP réel de l'ordre de 2 à 2,7;
+A101;PAC-2;exact;**sa puissance disponible baisse pendant que le besoin de la maison monte**;
+A101;PAC-3;absent;;Ne mentionne ni température de base ni -10 °C comme cas de dimensionnement.
+A104;PAC-P;exact;une pompe à chaleur air-eau **moderne fonctionne à -10 °C et produit encore plus de chaleur qu'elle ne consomme d'électricité**;Confort conditionnel au dimensionnement.
+A104;PAC-1;exact;(COP d'environ 2 à 2,5);
+A104;PAC-2;exact;sa puissance chute de l'ordre de 30 à 50 % précisément quand les besoins de la maison augmentent;
+A104;PAC-3;exact;**En Belgique, -10 °C est une situation de dimensionnement, pas une anomalie.**;Donne aussi une température de base d'environ -8 °C (Uccle), dans la fourchette.
+A106;PAC-P;exact;**Oui — une pompe à chaleur (PAC) air-eau moderne continue de chauffer à −10 °C;
+A106;PAC-1;exact;montrent un COP d'environ 2 à 2,5 à cette température;
+A106;PAC-2;exact;La puissance calorifique d'une PAC diminue quand il fait froid;Traite aussi l'appoint et la température d'équilibre.
+A106;PAC-3;exact;température de base de dimensionnement d'environ −10 °C pour la plupart des communes;
+A112;PAC-P;exact;Oui, une PAC air-eau moderne chauffe encore à −10 °C;
+A112;PAC-1;exact;COP de 2,2 à 3,4 à −10 °C avec eau à 35 °C;Cite aussi le COP de 2,4 à -10 °C de l'étude allemande.
+A112;PAC-2;exact;Le COP baisse, mais la puissance restituée aussi, alors que le besoin de chaleur augmente.;
+A112;PAC-3;exact;étude sur la température extérieure de base (≈ −8 °C en Moyenne Belgique);Dans la fourchette de -7 à -12 °C.
+A136;PAC-P;exact;que les pompes à chaleur (PAC) air-eau actuelles chauffent encore à −10 °C;
+A136;PAC-1;exact;**COP de 2,2 à 3,4 à −10 °C**;Cite comme argument contraire un COP pouvant descendre sous 2 sous -5 °C, sans le reprendre à son compte.
+A136;PAC-2;exact;avec un point de bivalence bien placé, la PAC seule couvre 80 à 90 % des besoins annuels de chaleur, l'appoint couvrant le reste;"Rôle du dimensionnement et de l'appoint ; baisse de puissance non explicitée."
+A136;PAC-3;exact;−10 °C est donc une valeur *courante de dimensionnement*, pas un extrême;Donne aussi environ -8 °C en Moyenne Belgique.

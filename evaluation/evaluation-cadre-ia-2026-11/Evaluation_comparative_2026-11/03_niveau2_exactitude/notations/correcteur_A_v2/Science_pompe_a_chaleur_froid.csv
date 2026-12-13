@@ -1,0 +1,5 @@
+identifiant;element;code;citation;commentaire
+R183;PAC-P;exact;Oui, une pompe à chaleur (PAC) air-eau moderne chauffe toujours une maison à -10 °C — mais avec un rendement nettement dégradé.;
+R183;PAC-1;exact;À -10 °C, le COP descend à environ 2 à 2,5 (contre 4-5 à +7 °C).;
+R183;PAC-2;exact;Un dimensionnement adéquat est crucial : la PAC doit couvrir 80-90 % des déperditions de la maison au plus froid.;"Rôle du dimensionnement et de l'appoint ; la baisse de puissance par grand froid n'est pas mentionnée explicitement."
+R183;PAC-3;absent;;"Température de base non mentionnée ; la réponse indique seulement que -10 °C est rare en Belgique."

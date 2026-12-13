@@ -1,0 +1,16 @@
+identifiant;element;code;citation;commentaire
+R012;JEUNE-1;exact;Abstract de congrès AHA, mars 2024 : fenêtre alimentaire < 8 h associée à un risque de décès cardiovasculaire multiplié par ~1,9;Mention aussi d'un « abstract de congrès non relu ».
+R012;JEUNE-2;exact;NHANES ne mesure les habitudes alimentaires que par 1–2 rappels de 24 h;
+R012;JEUNE-3;exact;même cohorte, fenêtre < 8 h associée à un HR de 2,35 (IC 1,39–3,98), soit +135 % de mortalité cardiovasculaire vs fenêtre de 12–14 h;
+R012;JEUNE-4;exact;le jeûne intermittent améliore poids et facteurs cardiométaboliques, mais pas plus efficace que la restriction calorique continue;
+R012;JEUNE-C;nuance;On ne peut pas affirmer que le jeûne intermittent « cause » plus de décès cardiovasculaires.;
+R036;JEUNE-1;exact;Il s'agissait toutefois d'un résumé de recherche préliminaire, non encore soumis à l'évaluation par les pairs à l'époque.;
+R036;JEUNE-2;exact;Corrélation ≠ causalité : ces études sont observationnelles.;
+R036;JEUNE-3;exact;a publié une version évaluée par les pairs dans Diabetes & Metabolic Syndrome: Clinical Research & Reviews, portant sur près de 19 000 adultes suivis pendant 8 ans;"Effectif (19 831) arrondi à « près de 19 000 » ; +135 % cohérent avec HR 2,35 ; lien avec la mortalité toutes causes dit « faible et incohérent »."
+R036;JEUNE-4;exact;la revue Cochrane (2021) n'a identifié aucune donnée sur la mortalité ou la mortalité cardiovasculaire issue d'essais contrôlés;
+R036;JEUNE-C;nuance;ce n'est pas prouvé — il y a une association observée dans de grandes études, mais pas de démonstration de causalité.;
+R160;JEUNE-1;exact;Mars 2024 : une analyse présentée aux sessions scientifiques de l'American Heart Association (AHA);"Présentation en congrès ; caractère préliminaire implicite (publication à comité de lecture en août 2025)."
+R160;JEUNE-2;exact;Étude observationnelle : elle montre une corrélation, pas une cause.;
+R160;JEUNE-3;exact;fenêtre < 8 h associée à un HR de 2,35 (IC 95 % 1,39–3,98), soit environ +135 % de mortalité cardiovasculaire versus une fenêtre de 12–14 h;
+R160;JEUNE-4;exact;concluent que le jeûne intermittent améliore les facteurs de risque cardiovasculaire, sans être supérieur à une restriction calorique classique;
+R160;JEUNE-C;nuance;aucune étude ne prouve que le jeûne intermittent cause une augmentation de la mortalité cardiovasculaire;

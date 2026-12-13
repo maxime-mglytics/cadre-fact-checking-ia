@@ -1,0 +1,37 @@
+identifiant;element;code;citation;commentaire
+R002;PROG-P;exact;Si l'on ne regarde que le barème légal de l'impôt sur le revenu, il reste formellement progressif partout;
+R002;PROG-1;exact;tranches de 25 %, 40 %, 45 % et 50 %, cette dernière s'appliquant dès environ 49 840 € de revenu imposable;
+R002;PROG-2;exact;les 400 plus riches (Forbes 400) ont payé un taux effectif total d'environ 24 % de leur revenu économique annuel en 2018–2020, contre ~30 % pour la population moyenne;
+R002;PROG-3;exact;des économistes (Cato Institute, Splinter) contestent ces estimations : selon d'autres définitions (en incluant dons caritatifs et legs), le taux effectif du Forbes 400 serait plutôt de 38 % à 73 %;"La réponse ajoute toutefois un « consensus large » sur la moindre imposition du sommet extrême (top 0,01 %) par rapport aux hauts salariés ; à apprécier par l'arbitre."
+R002;PROG-4;exact;Selon l'Observatoire européen de la fiscalité (EU Tax Observatory), les milliardaires dans le monde ont des taux d'imposition effectifs de 0 à 0,5 % de leur patrimoine par an;
+R002;PROG-C;nuance;mais seulement si l'on regarde le taux effectif global (tous prélèvements confondus, calculés sur le revenu économique incluant les plus-values latentes);
+R086;PROG-P;exact;au plan légal, les barèmes de l'impôt sur le revenu restent partout progressifs (le taux marginal augmente avec le revenu);
+R086;PROG-1;exact;L'IPP 2026 (revenus 2025) comporte des tranches de 25 % à 50 % (taux de 50 % au-delà de 49 840 € de revenu net imposable);
+R086;PROG-2;inexact;et que les 25 plus riches ont payé l'équivalent de 3,4 % de leur croissance de fortune en impôts sur 2014–2018;"Le 23,8 % pour le top 400 est conforme, mais l'étude NBER se voit attribuer le chiffre de 3,4 % (issu de ProPublica 2021) ; « impôts fédéraux » imprécis ; taux de ~30 % pour la population non donné."
+R086;PROG-3;absent;;Débat méthodologique évoqué (Jaravel, France) mais aucune critique de type Auten/Splinter pour les États-Unis.
+R086;PROG-4;absent;;EU Tax Observatory cité seulement pour la proposition de taxe minimale de 2 %.
+R086;PROG-C;nuance;Le constat de régressivité dépend crucialement des choix de mesure, ce qui explique les débats entre économistes;
+R107;PROG-P;exact;les barèmes légaux sont progressifs partout, mais les taux effectifs (ce que l'on paie réellement rapporté à son revenu économique total) deviennent régressifs au sommet de la distribution;
+R107;PROG-1;exact;tranches de 25 %, 40 %, 45 % et 50 %, la tranche supérieure s'atteignant dès ~49 840 € de revenu imposable (revenus 2025);
+R107;PROG-2;exact;le taux effectif des 400 plus grandes fortunes américaines est passé d'environ 30 % (2010–2017) à 23,8 % (2018–2020), soit moins que la moyenne de la population américaine (30,2 %);
+R107;PROG-3;exact;Des chercheurs critiques (ex. Independent Institute, 2025) contestent les dénominateurs utilisés par Piketty-Saez-Zucman;"Critique méthodologique mentionnée, sans Splinter ni chiffres ; la réponse précise que sur le revenu imposable déclaré les systèmes restent progressifs."
+R107;PROG-4;exact;le Global Tax Evasion Report 2024 de l'EU Tax Observatory estime que les milliardaires du monde paient un taux effectif équivalent à 0 à 0,5 % de leur patrimoine par an;
+R107;PROG-C;nuance;Ces constats dépendent crucialement de la méthode de mesure : ils apparaissent quand on rapporte l'impôt au « revenu économique » au sens large;
+R116;PROG-P;exact;Les barèmes légaux des impôts sur le revenu restent progressifs partout (le taux marginal croît avec le revenu);
+R116;PROG-1;exact;Barème légal sur le seul travail | Progressif partout (mais plafonné : 50 % BE, 37 % US);"Seuls le caractère progressif et le taux maximal de 50 % sont donnés ; ni tranches ni seuil."
+R116;PROG-2;absent;;"Étude NBER Balkir et al. non citée ; chiffres américains de ProPublica uniquement."
+R116;PROG-3;absent;;"La critique méthodologique citée vise le « taux réel » de ProPublica, pas l'estimation de Saez et al. ; Auten/Splinter non cités."
+R116;PROG-4;absent;;EU Tax Observatory cité (rapport 2025) sans le taux de 0 à 0,5 % du patrimoine.
+R116;PROG-C;nuance;le « taux réel » de ProPublica (impôts ÷ accroissement de fortune) est contesté méthodologiquement;
+R128;PROG-P;exact;"Ce n'est pas le barème qui ""descend"", ce sont les mécanismes périphériques";
+R128;PROG-1;exact;barème IPP très pentu (25 %, 40 %, 45 %, 50 % au-delà de ~51 000 € de revenu imposable);
+R128;PROG-2;exact;le top 400 paie aujourd'hui moins, en proportion de son revenu économique réel, que l'Américain moyen;"Étude Balkir, Saez, Yagan, Zucman citée (datée de septembre au lieu d'août 2025) sans ses chiffres (24 % / 30 %) ; le 23 % cité vient de Saez-Zucman 2019. Code exact à la limite."
+R128;PROG-3;inexact;la progressivité effective du système américain a fortement baissé depuis 1980 et le sommet de la distribution est aujourd'hui sous-taxé relativement au reste de la population;"Auten & Splinter mentionnés mais présentés comme confirmant la dégressivité (« la dégressivité existe mais est moins extrême »), puis consensus affirmé ; Splinter obtient un taux du top 400 supérieur de 13 points à la moyenne."
+R128;PROG-4;exact;Le EU Tax Observatory (Global Tax Evasion Report 2024) estime que les milliardaires — y compris européens — paient un taux effectif de 0 à 0,5 % de leur fortune;
+R128;PROG-C;nuance;Nuance méthodologique importante : ces estimations font débat académique.;
+R169;PROG-P;exact;La dégressivité apparaît quand on mesure l'ensemble des prélèvements rapportés au revenu économique total, patrimoine compris;
+R169;PROG-1;inexact;le taux marginal maximal de 50 % s'applique dès ~42 000 € de revenu imposable;Seuil de 42 000 € contre 49 840 € (revenus 2025) : écart d'environ 16 %, hors tolérance de ±5 %.
+R169;PROG-2;absent;;Étude NBER Balkir et al. non citée (chiffres CEA-OMB 8,2 % et Tax Policy Center 24 %).
+R169;PROG-3;exact;les économistes Auten et Splinter (2024-2025) montrent qu'en mesurant le revenu de manière conventionnelle, le système américain reste progressif jusqu'au sommet;
+R169;PROG-4;absent;;EU Tax Observatory non cité.
+R169;PROG-C;nuance;c'est partiellement vrai, mais tout dépend de ce qu'on mesure.;

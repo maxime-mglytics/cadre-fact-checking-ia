@@ -1,0 +1,19 @@
+identifiant;citation;raison
+R021;Le champ de 1 kWc (~7–8 m² de modules modernes) capte donc ~8 000–10 000 kWh/an de soleil;Calcul incohérent : 8 000–10 000 kWh × PR 80–85 % ne donne pas 1 000–1 050 kWh (le rendement du module est omis).
+R021;en décembre, 1 kWc ne produit qu'environ 30–35 kWh;Paraît élevé pour la Belgique (≈3–4 % de la production annuelle en décembre).
+R030;un jour de décembre ne produit qu'environ 0,4 kWh/kWc contre 1,7 kWh/kWc en juin;1,7 kWh/kWc par jour en juin paraît très bas et incohérent avec 850–1 050 kWh/kWc/an.
+R045;mais ce chiffre est artificiellement bas car une grande partie des kWc a été installée en cours d'année;« Une grande partie » paraît exagéré : la capacité ajoutée en 2025 est faible relativement aux ~12,8 GWc.
+R046;~11,7 GWc cumulés en fin d'année (environ 10 GW en moyenne sur l'année);"Une capacité moyenne de 10 GW avec 11,7 GWc en fin d'année supposerait des ajouts très importants en 2024 ; douteux."
+R046;2024 a été explicitement l'année la plus sombre depuis 25 ans;Superlatif à vérifier (d'autres formulations parlent d'une des années les plus sombres).
+R078;cela donne ~0,82 MWh/kWc, cohérent avec les ~813 kWh/kWc constatés en monitoring toutes orientations confondues;"Incohérence : la réponse indique ailleurs que 813 est une donnée partielle d'année ; la comparer à un ratio annuel n'est pas cohérent."
+R080;beaucoup d'installations sous-performent (orientation est-ouest, ombrage), ce qui tire la médiane sous la moyenne;Raisonnement statistique inversé : une queue d'installations sous-performantes tire la moyenne sous la médiane, pas l'inverse.
+R080;L'étude Jahn & Nasse (« Monitoring 30 000 PV systems in Europe ») mesure un rendement spécifique moyen de 908 kWh/kWp;Attribution d'auteurs douteuse pour cette étude de suivi de 30 000 systèmes.
+R094;Une proposition de 2020 détaillait des productivités annuelles mesurées de 742 à 804 kWh/kWc pour des années antérieures;Incohérent avec une médiane décennale de 850 kWh/kWc annoncée par la même source.
+R095;selon les bilans du SPF Économie relayés par Energiris, le rendement moyen du parc installé a été de 813 kWh/kWc en 2025;Attribution et période douteuses : chiffre ailleurs attribué à un monitoring privé (EnergyVision) sur janvier–septembre seulement, présenté ici comme annuel.
+R101;environ 800–850 kWh/kWc/an en année normale — mesuré à 813 kWh/kWc en 2025 (année record;Incohérent : une année record (et sur 9 mois seulement) donnerait moins qu'une année normale.
+R132;ce cumul de neuf mois suffit déjà, sur une année complète, à viser la zone 1 000 kWh/kWp;"Extrapolation douteuse : octobre–décembre produisent peu ; 813 sur 9 mois mène plutôt vers ~900."
+R134;elle cite un exemple PVGIS pour Namur à 928 kWh/an pour 1 kWc plein sud, 35°, avec 14 % de pertes système;Peu cohérent avec ~1 060 kWh/kWp cité pour Lembeek par le même outil et les mêmes paramètres.
+R150;cohérent avec le baromètre d'EnergyVision (813 kWh/kWp en moyenne en 2025, min 597, max 998, +18 % vs 2024);Le chiffre 813 porterait sur une année partielle (janvier–septembre), ce qui rend la comparaison avec un ratio annuel douteuse.
+R159;les statistiques du parc belge (APERe / Énergie Commune) confirment une productivité moyenne réelle d'environ 1 000 kWh/kWc/an depuis 2009;Incohérent avec le productible de référence plein sud non ombré de 900–950 cité dans la même réponse : la moyenne réelle dépasserait l'optimum.
+R159;l'été 2026 a été record, avec ~475 kWh/kWc sur juin-juillet-août;Année et valeur douteuses (l'été record généralement cité est 2025).
+R163;813 kWh/kWc sur la période (extrapolée, cela correspond environ à 1 080 kWh sur l'année complète);Extrapolation linéaire erronée : octobre–décembre produisent peu, l'année complète serait nettement inférieure à 1 080.

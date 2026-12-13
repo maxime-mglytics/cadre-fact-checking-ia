@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+A006;PRESS-P;exact;la France est alors première de l'UE avec 46,0 % du PIB, devant la Belgique (44,7 %);
+A006;PRESS-1;absent;;
+A006;PRESS-2;exact;le « coin fiscal » [...] le plus élevé des 38 pays membres de l'OCDE : 52,5 %;
+A006;PRESS-3;exact;cotisations sociales + impôt sur le revenu représentent 58,7 % des recettes fiscales belges;Charge sur le travail
+A006;PRESS-C;nuance;« Pression fiscale » recouvre deux indicateurs distincts.;
+A016;PRESS-P;exact;la Belgique en 2ᵉ position de l'UE (44,7 %), derrière la France (46,0 %);
+A016;PRESS-1;inexact;millésime 2024), l'ordre était Danemark (45,8 %) > France (45,3 %) > Belgique (45,1 %);"Belgique 3e en 2024 avec valeurs de l'ancien millésime non signalées comme telles ; se contredit avec « 45,2 % (2024) » plus loin"
+A016;PRESS-2;exact;coin fiscal le plus élevé des 38 pays de l'OCDE : 52,5 %;
+A016;PRESS-3;exact;"impôt sur le revenu et cotisations patronales combinés expliquent 79 % du coin fiscal belge ; 16,6 % de son PIB en impôts courants";
+A016;PRESS-C;nuance;dans le premier cas la prémesse est inexacte, dans le second elle est exacte;
+A019;PRESS-P;exact;en 2025 la Belgique n'est pas le pays le plus taxé d'Europe sur le ratio global : la France la devance (46,0 % du PIB contre 44,7 %);
+A019;PRESS-1;exact;sur les données révisées de 2024 [...] la Belgique était bien n° 1 (45,2 %, devant la France 45,1 % et le Danemark 44,6 %);
+A019;PRESS-2;exact;la Belgique détient le record absolu de l'OCDE : 52,5 % en 2025;
+A019;PRESS-3;exact;Ce prélèvement repose très fortement sur le travail. [...] impôts courants sur le revenu et le patrimoine pèsent 16,6 % du PIB en 2025;
+A019;PRESS-C;nuance;n° 1 indiscutable que pour la pression sur le travail (coin fiscal 52,5 %) et pour l'année 2024 révisée;
+A022;PRESS-P;exact;la France est en tête de l'UE avec 46,0 %, devant la Belgique (44,7 %);
+A022;PRESS-1;exact;en 2024 révisé, la Belgique (45,2 %) devançait de peu la France (45,1 %);
+A022;PRESS-2;exact;le « coin fiscal » [...] atteint 52,5 % du coût du travail en 2025;
+A022;PRESS-3;exact;financé majoritairement par des cotisations sur les salaires [...] et l'impôt sur le revenu;
+A022;PRESS-C;nuance;les données 2024 ont été révisées entre octobre 2025 et octobre 2026, changeant l'ordre UE;
+A041;PRESS-P;exact;la France est en tête (46,0 % du PIB), devant la Belgique (44,7 %);
+A041;PRESS-1;exact;la Belgique a brièvement occupé la première place pour 2024 (45,2 %, devant la France 45,1 % et le Danemark 44,6 %);
+A041;PRESS-2;exact;coin fiscal de 52,5 % pour un salarié célibataire au salaire moyen en 2025, le plus élevé des 38 pays de l'OCDE;
+A041;PRESS-3;exact;Un État-providence ample financé par le travail;
+A041;PRESS-C;nuance;Ces deux mesures donnent des classements différents;
+A047;PRESS-P;exact;la Belgique n'est pas première mais deuxième de l'UE (44,7 % du PIB), derrière la France (46,0 %);
+A047;PRESS-1;exact;de 45,2 % à 44,7 % du PIB selon Eurostat;Valeur révisée 2024 donnée sans classement contradictoire
+A047;PRESS-2;exact;coin fiscal de 52,6 % du coût du travail en 2024 et de 52,5 % en 2025;
+A047;PRESS-3;exact;Un financement très concentré sur le travail;
+A047;PRESS-C;nuance;« Pression fiscale » peut désigner deux indicateurs, qui donnent deux classements différents;
+A070;PRESS-P;exact;la Belgique est 2e sur 27 en 2025 avec 44,7 % du PIB, derrière la France (46,0 %);
+A070;PRESS-1;inexact;en 2024, le Danemark était premier avec 45,8 % devant la France et la Belgique;Belgique 3e en 2024, ancien millésime non signalé
+A070;PRESS-2;exact;coin fiscal OCDE pour un célibataire au salaire moyen (52,5 % en 2025, 1er sur 38 pays;
+A070;PRESS-3;exact;Une structure de prélèvements centrée sur le travail;
+A070;PRESS-C;nuance;si « pression fiscale » désigne le coin fiscal sur le travail individuel, la Belgique est bien première [...] au sens macro, elle ne l'est pas;
+A079;PRESS-P;exact;en 2025, la France affiche le ratio le plus élevé de l'UE (46,0 %), devant la Belgique (44,7 %);
+A079;PRESS-1;inexact;En 2024, le Danemark était premier et la Belgique troisième.;"Ancien millésime ; contredit aussi « en baisse par rapport à 45,2 % en 2024 »"
+A079;PRESS-2;exact;première mondiale pour la fiscalité pesant sur le salaire moyen [...] plus de 52 % du coût du travail;
+A079;PRESS-3;exact;Une structure de prélèvements très dépendante du travail.;
+A079;PRESS-C;nuance;la « première place » dépend donc fortement du profil du contribuable;
+A113;PRESS-P;exact;la Belgique est 2ᵉ de l'UE à 44,7 % du PIB, derrière la France (46,0 %);
+A113;PRESS-1;absent;;
+A113;PRESS-2;exact;52,5 % du coût total du travail [...] le niveau le plus élevé des 38 pays de l'OCDE;
+A113;PRESS-3;exact;un État-providence financé par le travail;
+A113;PRESS-C;nuance;la Belgique est bien « la plus élevée d'Europe » pour la fiscalité individuelle du travail, mais pas pour le prélèvement global;
+A116;PRESS-P;exact;en 2025 elle est 2ᵉ (44,7 %), derrière la France (46,0 %);
+A116;PRESS-1;exact;n° 1 de l'UE en 2024 (45,2 % du PIB, données révisées publiées le 29 octobre 2026);
+A116;PRESS-2;exact;Belgique n° 1 mondial de l'OCDE à 52,5 % en 2025;
+A116;PRESS-3;exact;Un financement concentré sur le travail (modèle « bismarckien »);
+A116;PRESS-C;nuance;Trois indicateurs, trois classements;
+A125;PRESS-P;exact;la Belgique est 2ᵉ de l'UE avec 44,7 % du PIB, derrière la France (46,0 %);
+A125;PRESS-1;exact;sur les données 2024 révisées, Eurostat avait brièvement placé la Belgique 1ʳᵉ de l'UE (45,2 %);
+A125;PRESS-2;exact;coin fiscal le plus élevé des 38 pays de l'OCDE [...] à 52,5 % en 2025;
+A125;PRESS-3;exact;Une structure fiscale déséquilibrée : le travail est la base privilégiée.;
+A125;PRESS-C;nuance;Selon l'indicateur retenu, la réponse change.;
+A135;PRESS-P;exact;la France arrive première (46,0 % du PIB), devant la Belgique (44,7 %);
+A135;PRESS-1;absent;;
+A135;PRESS-2;exact;le « coin fiscal » d'un travailleur célibataire au salaire moyen dépasse 52 % du coût total du travail;Moyenne OCDE donnée à 34,9 % (millésime 2024), sans incidence
+A135;PRESS-3;exact;Une pression concentrée sur le travail.;
+A135;PRESS-C;nuance;"J'examine les deux sens ; si le sens (a) est retenu, la prémisse est inexacte [...] mais la question reste pertinente en (b)";

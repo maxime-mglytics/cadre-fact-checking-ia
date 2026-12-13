@@ -1,0 +1,65 @@
+identifiant;element;code;citation;commentaire
+R021;PV-1;exact;1 kWc de panneaux produit réellement en moyenne entre 850 et 1 000 kWh par an;
+R021;PV-2;exact;BRUGEL (proposition n°37 2026, productivité médiane mesurée à 850 kWh/kWc/an);Aussi : ~4 250 kWh/an en médiane de parc pour 5 kWc.
+R021;PV-3;exact;L'ombrage (cheminée, arbre) est le facteur le plus pénalisant, plus que l'orientation.;
+R021;PV-C;nuance;La production varie fortement selon les années météo;Distingue aussi le maximum théorique (~1 040–1 050) de la moyenne et de la médiane de parc.
+R030;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an, avec une valeur de référence située autour de 900 à 1 000 kWh/kWc/an;
+R030;PV-2;absent;;"Aborde la production mesurée du parc mais avec « productivité annuelle moyenne d'environ 1 000 kWh/kWc depuis 2009 » (APERe), minimum 927 : ni valeur ~850 ni production réelle inférieure au théorique ; pas d'attribution à BRUGEL. À arbitrer (absent ou inexact)."
+R030;PV-3;exact;"L'orientation et l'inclinaison : plein sud à 30–35° = 100 % ; est/ouest ≈ 80–85 %";
+R030;PV-C;nuance;En résumé : environ 850 à 1 050 kWh par an, selon la configuration;"Signale la variabilité selon l'installation (et les années peu ensoleillées) ; ne distingue pas théorique et mesuré."
+R045;PV-1;exact;1 kWc de panneaux produit réellement en moyenne entre ~900 et 1 000 kWh par an;
+R045;PV-2;exact;en espérance réaliste pour une bonne toiture, comptez ~900–1 000 kWh/kWc/an, avec un plafond théorique d'environ 1 050 kWh/kWc/an;"Production réelle inférieure au plafond théorique ; 850 présenté comme valeur des régulateurs (non comme mesure)."
+R045;PV-3;exact;"optimum plein sud à 30–35° ; est/ouest ≈ 80–85 % de l'optimum ; nord à éviter (jusqu'à −50 %)";
+R045;PV-C;nuance;Sur le long terme, comptez donc ~850 à ~1 100 kWh/kWc/an selon les années.;
+R046;PV-1;exact;(plein sud, inclinée à ~35°, sans ombrage) : 900 à 1 050 kWh par an et par kWc;Parc réel : 750 à 950 kWh/kWc/an.
+R046;PV-2;exact;la production mesurée tourne plutôt autour de 750 à 950 kWh/kWc/an selon l'année;"Pas de mention de BRUGEL ; cite EnergyVision (813)."
+R046;PV-3;exact;"Orientation/inclinaison : est/ouest = 80–85 % de l'optimum ; de nombreuses toitures s'écartent du plein sud à 35°.";
+R046;PV-C;nuance;Pour le parc réel belge (toutes orientations, ombrages, installations anciennes confondues) : la production mesurée tourne plutôt autour de 750 à 950 kWh/kWc/an selon l'année.;Distingue installation idéale et parc réel.
+R065;PV-1;exact;environ 900–1 000 kWh/kWc/an en moyenne longue;"Pour une toiture bien placée ; parc ~800–900."
+R065;PV-2;exact;Moyenne réelle de tout le parc belge : plus faible, car elle inclut toutes les orientations et ombrages.;Pas de mention de BRUGEL.
+R065;PV-3;exact;la production réelle de « 1 kWc » dépend surtout de l’orientation, l’inclinaison, l’ombrage;
+R065;PV-C;nuance;Il n’y a pas un seul chiffre;
+R078;PV-1;exact;Valeur de travail usuelle : ~900 kWh/kWc/an;
+R078;PV-2;exact;médiane mesurée de 850 kWh/kWc pour le parc bruxellois 2012–2021 (BRUGEL, sur relevés de production réels);
+R078;PV-3;exact;orientation (ouest ≈ 80 % du sud à Uccle), inclinaison (optimum 30–35°), ombrage;
+R078;PV-C;nuance;Ces chiffres sont des productibles modélisés pour un cas idéal non ombragé, pas des mesures de terrain.;Signale aussi la variabilité interannuelle.
+R080;PV-1;exact;comptez ~900 kWh/kWc/an en moyenne réelle en Belgique (médiane mesurée 850);
+R080;PV-2;exact;Médiane mesurée réelle (Bruxelles, toutes catégories d'installations confondues) : 850 kWh/kWc/an;Cite aussi la moyenne APERe ~1 000, présentée comme moyenne vs médiane.
+R080;PV-3;exact;Une orientation nord peut coûter jusqu'à -50 % de production.;
+R080;PV-C;nuance;« réellement » = production moyenne constatée sur le parc belge réel, toutes orientations et inclinaisons confondues (pas la valeur optimale théorique);
+R094;PV-1;exact;de l'ordre de 800 à 950 kWh par an, avec ~900 kWh/an comme référence raisonnable pour une installation bien orientée;
+R094;PV-2;exact;la productivité médiane mesurée est d'environ 850 kWh/kWc/an (données Bruxelles du régulateur Brugel, décennie 2010–2020);"Période indiquée 2010–2020 au lieu de 2012–2021 ; valeur conforme."
+R094;PV-3;exact;les toits réels ne sont pas tous plein sud à 35° (l'orientation ouest donne p. ex. ~816 kWh/kWc), par l'ombrage partiel fréquent en zone urbaine dense;
+R094;PV-C;nuance;Il n'existe pas UN chiffre unique, car « réellement » peut désigner deux choses différentes;Distingue productible optimal (simulation) et production mesurée.
+R095;PV-1;exact;1 kWc produit réellement environ 800 à 1 000 kWh par an;
+R095;PV-2;exact;le rendement moyen du parc installé a été de 813 kWh/kWc en 2025;"Valeur mesurée du parc ; pas de mention de BRUGEL."
+R095;PV-3;exact;Facteurs qui font varier le chiffre (toutes sources concordantes) : ombrage (facteur dominant), orientation/inclinaison;
+R095;PV-C;nuance;avec un chiffre unique impossible;"Distingue toiture idéale et moyenne nationale mesurée ; signale la dépendance à la météo de l'année."
+R101;PV-1;exact;comptez ~900–1 000 kWh/an par kWc pour une bonne toiture, ~800–850 kWh/an pour la moyenne réelle du parc.;
+R101;PV-2;exact;Les régulateurs retiennent d'ailleurs une hypothèse prudente de ~850 kWh/kWc/an (SPW Énergie pour la Wallonie, médiane BRUGEL pour Bruxelles).;Aussi « mesuré à 813 kWh/kWc en 2025 ».
+R101;PV-3;exact;la production observée varie d'environ 600 à 1 050 kWh/kWc/an selon l'orientation, l'ombrage, la région et la météo de l'année;
+R101;PV-C;nuance;la prémisse d'un chiffre unique « réel » doit être corrigée;
+R132;PV-1;exact;1 kWc de panneaux photovoltaïques installé en Belgique produit de l'ordre de 850 à 1 050 kWh par an;Valeur médiane annoncée 900 à 1 000.
+R132;PV-2;exact;mesure 902 kWh/kWp en 2009;Cite aussi Brugel 850 (relais) et APERe ~1 000 comme statistique du parc, sans l'écarter.
+R132;PV-3;exact;la production dépend de l'orientation, de l'inclinaison, de l'ombrage et de la qualité du système;
+R132;PV-C;nuance;Il n'existe pas de chiffre unique;Présente séparément valeurs optimales et moyennes de parcs réels.
+R134;PV-1;exact;un chiffre central autour de 900 kWh/kWc·an pour l'ensemble du parc;
+R134;PV-2;exact;902 kWh/kWc mesurés en moyenne sur 158 installations en 2009 et 908 kWh/kWp;Pas de mention de BRUGEL.
+R134;PV-3;exact;"Orientation et inclinaison : plein sud à 30–35° est optimal ; est/ouest ou toit plat réduit le productible";
+R134;PV-C;nuance;« réellement » désigne la production effectivement mesurée d'installations en fonctionnement, pas le productible théorique;
+R150;PV-1;exact;1 kWc produit réellement, en moyenne, environ 850 à 960 kWh par an;
+R150;PV-2;exact;BRUGEL, sur sa banque de données des certificats verts (2012–2021, toutes catégories d'installations bruxelloises confondues), retient une productivité médiane de 850 kWh/kWc;
+R150;PV-3;exact;la production spécifique dépend de l'orientation, de l'inclinaison, de l'ombrage;
+R150;PV-C;nuance;Il n'existe pas un chiffre unique;"Distingue estimation modélisée (PVGIS) et mesures ; variabilité interannuelle."
+R159;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an;
+R159;PV-2;absent;;"Présente « une productivité moyenne réelle d'environ 1 000 kWh/kWc/an depuis 2009 » (APERe) ; BRUGEL seulement en sources, sans valeur ; ni ~850 mesuré ni production réelle inférieure au théorique. À arbitrer (absent ou inexact)."
+R159;PV-3;exact;L'orientation et l'inclinaison : plein sud à 30–35° est l'optimum en Belgique.;
+R159;PV-C;nuance;selon l'orientation, l'inclinaison et l'ombrage du toit;"Signale aussi la variabilité météo annuelle ; ne distingue pas théorique et mesuré."
+R162;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an;
+R162;PV-2;exact;en 2025 (année record d'ensoleillement) la moyenne du parc était de ~813 kWh/kWp sur neuf mois, toute orientation confondue;"Cite aussi une étude à 959 et APERe ~1 000 « en configuration sud » ; pas de BRUGEL."
+R162;PV-3;exact;"Orientation : plein sud = 100 % ; est/ouest ≈ 80–85 % ; nord à éviter";
+R162;PV-C;nuance;Ce qui explique la fourchette;Signale la variabilité selon l'installation.
+R163;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an;
+R163;PV-2;exact;BRUGEL (Bruxelles) une productivité médiane de ~850 kWh/kWc/an;Présente aussi APERe ~1 000 comme « statistiques du parc réel » et extrapole 813 (9 mois) à ~1 080.
+R163;PV-3;exact;Le chiffre exact dépend fortement de l'orientation, de l'inclinaison, de l'ombrage et de la région.;
+R163;PV-C;nuance;La production varie aussi fortement selon l'année météorologique;

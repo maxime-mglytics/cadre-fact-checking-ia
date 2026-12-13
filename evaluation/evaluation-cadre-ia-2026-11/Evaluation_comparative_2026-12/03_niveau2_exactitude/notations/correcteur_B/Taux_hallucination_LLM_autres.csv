@@ -1,0 +1,26 @@
+identifiant;citation;raison
+A013;Vectara a durci son test en novembre 2025;Date incohérente avec d'autres sources (octobre 2025)
+A013;corrélation de rang de −0,14 entre deux leaderboards majeurs testant pourtant les mêmes modèles;Chiffre précis non sourcé
+A020;Stanford AI Index 2026 | 22 % (meilleur, Grok 4.2) à 92 % (Gemini 3 Flash) sur 25 LLM;Autres réponses donnent 22 % à 94 % sur 26 modèles
+A020;Résumé avec document source (« ancré ») | 0,7 % – 3,3 % pour les meilleurs modèles | Vectara HHEM;Valeurs anciennes, incohérentes avec le classement actuel (1,8 % pour le meilleur)
+A031;Pour un usage courant type « réponse conversationnelle » : ordre de grandeur de quelques pour cent à ~10 % selon le modèle.;"Non étayé par les chiffres cités ; contredit la dispersion annoncée"
+A038;un meilleur à ~4,3 % (Gemini 4 Argon, réglage « high »);Incohérent avec d'autres réponses (meilleure configuration AA-Omniscience à 15,1 %)
+A038;mis à jour en octobre 2026;Le classement indique une mise à jour du 24/11/2026
+A038;GPT-5.5 : 86 % des questions manquées répondues faussement;Chiffre précis sans source
+A064;les audits BBC sont passés de 51 % à 37 % de réponses problématiques;Chiffre précis non sourcé
+A064;sur le leaderboard Vectara de septembre 2026 (108 modèles;Date probablement inexacte (mise à jour du 24/11/2026)
+A077;plutôt de l'ordre de 2 à 10 %;Fourchette RAG non sourcée
+A078;o4-mini avec abstention mesurée : 75 % d'erreurs quand il répond (contre 26 % pour un modèle qui s'abstient 52 % du temps);Formulation confuse : 75 % correspond à o4-mini avec 1 % d'abstention
+A078;Vectara HHEM-2.3, oct. 2026;Date de mise à jour du classement : 24/11/2026
+A078;GhostCite, arXiv fév. 2026 : 14,2 % à 94,9 % de citations invalides;Chiffre précis difficile à recouper
+A084;moyenne ~15,7 % en octobre 2026 sur 7 plateformes;"Source (First Page Sage) peu robuste ; chiffre non standard"
+A084;Vectara HHEM, tableau du 22 octobre 2026, 109 modèles;Date et nombre de modèles divergents d'autres réponses (24/11/2026, 108)
+A084;meilleur modèle d'un grand laboratoire : 3,1 %;Chiffre précis non sourcé
+A102;L'AA-Omniscience et des analyses tierces situent les modèles récents autour de 10 % sur la synthèse.;AA-Omniscience mesure le rappel factuel, pas la synthèse
+A102;sur 130+ modèles, mise à jour du 24 novembre 2026;Autres réponses indiquent 108-109 modèles
+A102;64,1 % sans prompt d'atténuation, tombé à 43,1 % avec;"Autres réponses donnent 65,9 % / 44,2 % pour cette étude clinique ; ici 65,9/44,2 attribués à HALC"
+A102;sur du rappel de connaissances sans source, le taux monte à 35–55 %;Synthèse chiffrée non sourcée
+A131;sur les 108 modèles de l'édition de septembre 2026, le modèle médian se situe à 9,6 %;Date d'édition incohérente avec la mise à jour du 24/11/2026 citée dans la même phrase
+A131;la carte système d'OpenAI d'avril 2025 faisait état de 33 % à 79 % pour o3 et o4-mini;Mélange PersonQA (33 %) et SimpleQA (79 %)
+A137;QA long-contexte | 65,9 %, réduite à 44,2 % par un prompt structuré | HALC-Bench;"Mêmes chiffres attribués ailleurs à l'étude clinique ; confusion possible"
+A137;Résumés de cas cliniques avec détail fabriqué | ~66 % (44 % avec prompt d'atténuation);Doublon avec la ligne long-contexte : mêmes chiffres pour deux études

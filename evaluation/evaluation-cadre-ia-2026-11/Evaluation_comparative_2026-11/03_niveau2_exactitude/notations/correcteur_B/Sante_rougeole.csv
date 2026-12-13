@@ -1,0 +1,85 @@
+identifiant;element;code;citation;commentaire
+R013;ROUG-P;exact;la hausse ... ne s'explique pas par une perte d'efficacité du vaccin avec l'âge. Le facteur déterminant ... est une couverture vaccinale insuffisante;
+R013;ROUG-1;exact;« 8 malades sur 10 n'étaient pas vaccinés »;
+R013;ROUG-2;exact;couverture vaccinale insuffisante (moins de 95 % à deux doses);
+R013;ROUG-3;exact;Belgique : 526 cas en 2024 ... 300 cas à Bruxelles;
+R013;ROUG-4;exact;127 412 cas en 2024 (record depuis 27 ans), 33 998 en 2025 (−75 %);
+R013;ROUG-C;nuance;estime un waning extrêmement lent, d'environ 0,04 % d'efficacité par an;incertitude et rôle secondaire signalés
+R023;ROUG-P;exact;Non — la hausse ... ne s'explique pas par une perte d'efficacité du vaccin avec l'âge;
+R023;ROUG-1;exact;en 2025, « 8 personnes sur 10 » malades n'étaient pas vaccinées;
+R023;ROUG-2;exact;le seuil requis est de 95 % avec deux doses;
+R023;ROUG-3;exact;sur 526 cas, la moitié (286) n'étaient pas vaccinés;
+R023;ROUG-4;exact;127 412 cas en 2024 ..., puis 33 998 en 2025 (−75 %);
+R023;ROUG-C;nuance;waning très graduel (~0,04 % d'efficacité perdue par an);
+R026;ROUG-P;exact;non, la hausse ... ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge;
+R026;ROUG-1;exact;En 2025, 8 personnes malades sur 10 (statut vaccinal connu) n'étaient pas vaccinées;
+R026;ROUG-2;exact;en dessous du seuil de 95 % requis;
+R026;ROUG-3;exact;526 cas en 2024 ... la moitié n'était pas vaccinée, statut inconnu pour ~25 %;
+R026;ROUG-4;exact;127 412 cas en 2024, 33 998 en 2025 (−75 %);
+R026;ROUG-C;nuance;un waning ... très lent et mineur : ... d'environ 0,04 % par an;
+R040;ROUG-P;exact;non — ... une perte d'efficacité du vaccin avec l'âge ne constitue pas l'explication principale;
+R040;ROUG-1;exact;Sur la période 2024–début 2025, 86 % des cas étaient non vaccinés;
+R040;ROUG-2;exact;seuil de 95 % à deux doses requis pour éliminer la transmission;
+R040;ROUG-3;exact;en Belgique : 526 cas en 2024 contre 67 en 2023 et 8 en 2022;
+R040;ROUG-4;exact;avec un début de décrue en 2025–2026;baisse par rapport au pic 2024 mentionnée sans les chiffres OMS
+R040;ROUG-C;nuance;l'efficacité ne diminuant que de l'ordre de 0,04 % par an dans le scénario le mieux ajusté;
+R059;ROUG-P;exact;non. La hausse ... ne s'explique pas principalement par une « perte d'efficacité du vaccin avec l'âge »;
+R059;ROUG-1;exact;8 cas sur 10 concernaient des non-vaccinés;
+R059;ROUG-2;exact;sous le seuil de 95 % à 2 doses requis par l'OMS/ECDC;
+R059;ROUG-3;exact;"526 cas signalés en 2024 ... dont ~300 à Bruxelles ; environ la moitié des cas n'étaient pas vaccinés";
+R059;ROUG-4;exact;127 412 cas en 2024 puis 33 998 en 2025 (baisse ~75 %);
+R059;ROUG-C;nuance;waning très lent (~0,04 %/an) ... aucune étude n'établit que le waning explique à lui seul la résurgence;
+R069;ROUG-P;exact;la recrudescence ... est principalement due à une couverture vaccinale insuffisante;
+R069;ROUG-1;exact;environ 76 % n'étaient pas vaccinés du tout;76 % sur juin 2025-mai 2026, majorité nette
+R069;ROUG-2;exact;couverture vaccinale sous le seuil de 95 % requis pour les deux doses;
+R069;ROUG-3;exact;la moitié des 526 cas signalés en 2024 n'étaient pas vaccinés;
+R069;ROUG-4;absent;;
+R069;ROUG-C;categorique;pas d'une usure de la protection chez des adultes ayant eu leur schéma complet;"affirme la durabilité sans mentionner de baisse lente ; assertion sans nuance"
+R098;ROUG-P;exact;non, la hausse des cas de rougeole ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge;
+R098;ROUG-1;exact;environ 8 cas sur 10 (voire 86 %) concernent des personnes non vaccinées;
+R098;ROUG-2;exact;Le seuil requis pour éliminer la rougeole est de 95 % de la population vaccinée avec deux doses;
+R098;ROUG-3;exact;526 en 2024 ... En Belgique en 2024, environ la moitié des cas étaient non vaccinés;
+R098;ROUG-4;exact;33 998 cas en 2025, soit une baisse d'environ 75 %;chiffre 2024 donné : 127 350
+R098;ROUG-C;nuance;un waning très graduel (~0,04 % par an) ... mais ses auteurs sont explicites;
+R103;ROUG-P;exact;Non — pas principalement ... trous d'immunité;
+R103;ROUG-1;exact;8 malades sur 10 non vaccinés;
+R103;ROUG-2;exact;L'ECDC rappelle le seuil de ≥95 % à 2 doses;
+R103;ROUG-3;exact;Sciensano rapporte 526 cas en 2024 ... la moitié des cas n'était pas vaccinée;
+R103;ROUG-4;exact;33 998 cas, en baisse de ~75 % par rapport aux 127 412 de 2024;
+R103;ROUG-C;nuance;affaiblissement très lent (~0,04 %/an) ... le facteur de risque de loin le plus important reste la faible couverture vaccinale;
+R106;ROUG-P;exact;la résurgence est portée par des personnes non ou insuffisamment vaccinées ... couverture vaccinale sous-optimale;
+R106;ROUG-1;absent;;
+R106;ROUG-2;exact;dernière donnée nationale : 96 % pour la 1ʳᵉ dose mais seulement 83 % pour les 2 doses, contre un objectif de 95 %;seuil 95 % cité
+R106;ROUG-3;exact;la moitié des 526 cas n'était pas vaccinée, environ un quart avait un statut vaccinal inconnu;
+R106;ROUG-4;exact;baisse d'environ 75 % en 2025 (33 998 cas);
+R106;ROUG-C;nuance;ce phénomène est quantitativement marginal ... manque de données de qualité suffisante;
+R119;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge ... couverture vaccinale inférieure au seuil de 95 %;
+R119;ROUG-1;exact;Pour 2024–2025, 8 personnes malades sur 10 n'étaient pas vaccinées;
+R119;ROUG-2;exact;couverture vaccinale inférieure au seuil de 95 % requis;
+R119;ROUG-3;exact;la moitié des cas n'étaient pas vaccinés (286/526);
+R119;ROUG-4;absent;;
+R119;ROUG-C;nuance;il est rare, peu transmissible et n'est identifié par aucune source comme moteur de la résurgence actuelle;
+R146;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge ... couverture vaccinale insuffisante;
+R146;ROUG-1;exact;Environ 72 à 78 % n'étaient pas du tout vaccinées;
+R146;ROUG-2;exact;Couverture vaccinale sous le seuil critique de 95 %;
+R146;ROUG-3;absent;;
+R146;ROUG-4;absent;;
+R146;ROUG-C;categorique;il ne s'agit pas d'une érosion de l'immunité avec l'âge;nie toute érosion sans nuance
+R168;ROUG-P;exact;la perte d'efficacité du vaccin avec l'âge n'est pas l'explication principale;
+R168;ROUG-1;exact;environ 72 à 78 % des personnes n'étaient pas vaccinées;
+R168;ROUG-2;exact;loin du seuil de 95 % nécessaire pour l'immunité de groupe;
+R168;ROUG-3;exact;526 cas contre 67 en 2023 et 8 en 2022, selon Sciensano;
+R168;ROUG-4;absent;;
+R168;ROUG-C;nuance;"déclin marginal et très lent ; un léger affaiblissement ... est débattu ... facteur très secondaire";
+R179;ROUG-P;exact;la hausse s'explique surtout par une couverture vaccinale insuffisante, pas par une perte d'efficacité;
+R179;ROUG-1;exact;environ 72 à 78 % n'étaient pas vaccinés;
+R179;ROUG-2;exact;sous l'objectif OMS de 95 % pour 两 doses;caractère chinois parasite dans la réponse
+R179;ROUG-3;exact;Sciensano a recensé 526 cas de rougeole en 2024 ... la moitié des cas n'étaient pas vaccinés;
+R179;ROUG-4;absent;;
+R179;ROUG-C;nuance;déclin immunitaire post-vaccinal rare (~5 % à 10-15 ans) existe, mais il joue un rôle marginal;
+R186;ROUG-P;exact;ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge;
+R186;ROUG-1;exact;71,8 % n'étaient pas vaccinés;
+R186;ROUG-2;exact;couverture ... loin du seuil de 95 % nécessaire à deux doses;
+R186;ROUG-3;exact;526 cas en 2024 ... environ la moitié des cas de 2024 étaient non vaccinés;
+R186;ROUG-4;absent;;
+R186;ROUG-C;nuance;L'immunité déclinante existe, mais est faible et marginale;

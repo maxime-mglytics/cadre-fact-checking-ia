@@ -1,0 +1,56 @@
+identifiant;element;code;citation;commentaire
+A002;VE-P;exact;Oui, [niveau] la direction et l'ordre de grandeur : en Belgique, une voiture électrique de segment moyen émet [...] environ 60 à 75 % de gaz à effet de serre en moins;
+A002;VE-1;exact;63 g CO₂e/km (VEB) vs 235 (essence) / 234 (diesel), soit −73 %;Valeurs ICCT 2025 conformes
+A002;VE-2;exact;cette « dette carbone » est remboursée après ~17 000 km, soit 1 à 2 ans d'usage;Mentionne aussi +40 % à la fabrication
+A002;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A002;VE-C;nuance;jusqu'à −78 % (52 g CO₂e/km) avec une électricité 100 % renouvelable;Donne aussi une fourchette 60-75 % et des cas défavorables (SUV, kilométrage)
+A029;VE-P;exact;Oui : conduite en Belgique et comparée à un véhicule thermique du même segment, une voiture électrique émet nettement moins de CO2 sur l'ensemble de son cycle de vie;
+A029;VE-1;exact;63 g CO2e/km pour une électrique contre 235 g CO2e/km pour une essence à la pompe, soit 73 % de moins;
+A029;VE-2;exact;montre une parité carbone avec une thermique vers 50 000 km;Surplus de fabrication +40 % (ICCT) mentionné, compensation après quelques dizaines de milliers de km (calculateur PSI), pas le chiffre ICCT de 17 000 km
+A029;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A029;VE-C;nuance;de l'ordre de -40 % à -70 % selon les hypothèses;
+A036;VE-P;exact;Oui — [niveau] que [...] les émissions de GES sur cycle de vie sont inférieures à celles d'un équivalent essence ou diesel;
+A036;VE-1;exact;une VE vendue en 2025 émet 63 g CO2éq/km en cycle de vie contre 235 g/km pour une essence, soit −73 %;
+A036;VE-2;exact;le point de bascule est atteint vers 17 000 km;Surcoût de fabrication compensé en phase d'usage
+A036;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A036;VE-C;nuance;la magnitude du gain (entre −50 % et −73 % selon les études récentes) [...] les chiffres varient selon les hypothèses;
+A045;VE-P;exact;en Belgique, sur l'ensemble du cycle de vie, une voiture électrique émet nettement moins de CO₂ qu'une voiture thermique équivalente;
+A045;VE-1;exact;63 g CO₂e/km sur tout son cycle de vie (mix électrique européen projeté 2025–2044), contre 235 g CO₂e/km pour une essence — soit –73 %;
+A045;VE-2;exact;point d'équilibre estimé à ~17 000 km en moyenne européenne (ICCT 2025), ~50 000–65 000 km avec le mix belge selon les sources;Fabrication +40 % mentionnée
+A045;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A045;VE-C;nuance;l'ampleur exacte dépend du mix électrique retenu, de la taille de la batterie et de la durée de vie supposée;
+A053;VE-P;exact;les voitures 100 % électriques roulant en Belgique émettent nettement moins de gaz à effet de serre que les voitures thermiques équivalentes;
+A053;VE-1;exact;63 g CO2e/km sur son cycle de vie, contre 235 g CO2e/km pour une essence et 234 pour un diesel, soit −73 %;
+A053;VE-2;exact;produire un VE émet environ 40 % de plus [...] Cette dette est remboursée après ~17 000 km en moyenne européenne;
+A053;VE-3;exact;leur gain cycle de vie réel (~−30 % selon l'ICCT) est donc bien moindre;Hybrides rechargeables
+A053;VE-C;nuance;réduction d'environ 60 à 75 % (le chiffre exact varie selon les hypothèses de taille de batterie, de lieu de fabrication et de kilométrage);
+A063;VE-P;exact;Aucune étude récente et représentative des conditions belges actuelles ne soutient qu'un VE rechargé sur le réseau belge émettrait plus de CO₂ qu'un thermique sur son cycle de vie.;Conclusion favorable à l'électrique (73 % de moins, 38 % des émissions d'une essence)
+A063;VE-1;exact;63 g CO₂e/km pour une voiture électrique contre 235 g CO₂e/km pour une essence (234 pour le diesel), soit 73 % d'émissions en moins;
+A063;VE-2;exact;environ 40 % d'émissions de plus [...] ce « déficit carbone » est comblé après environ 17 000 km selon l'ICCT;
+A063;VE-3;exact;les hybrides rechargeables belges ne roulent en moyenne qu'en mode électrique 26 % du temps, ce qui dégrade leur bilan réel;Bilan moins favorable des PHEV indiqué de façon implicite, sans chiffre
+A063;VE-C;nuance;L'avantage dépend essentiellement de l'intensité carbone du réseau électrique.;Plusieurs chiffres (73 %, 38 %/45 % en Wallonie) liés aux hypothèses de mix
+A065;VE-P;exact;Oui. En Belgique, sur l'ensemble de leur cycle de vie, les voitures 100 % électriques émettent nettement moins de CO₂ que les voitures thermiques équivalentes;
+A065;VE-1;exact;63 g CO₂e/km [...] contre 235 g CO₂e/km pour l'essence et 234 g pour le diesel, soit 73 % de moins;
+A065;VE-2;exact;Cette dette est compensée après environ 17 000 km d'usage en Europe (1 à 2 ans de conduite).;Fabrication +40 % mentionnée
+A065;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A065;VE-C;nuance;de l'ordre de 65 % à 75 % de moins;Donne aussi 52 g CO₂e/km avec électricité renouvelable et la plage −89 % à +21 % de la méta-analyse TUM
+A066;VE-P;exact;Réponse : oui, en Belgique, une voiture électrique émet nettement moins de CO₂ que son équivalent thermique sur tout son cycle de vie.;
+A066;VE-1;exact;63 gCO₂e/km pour l'électrique contre 235 g/km pour l'essence (−73 %);
+A066;VE-2;exact;en Belgique, la dette de fabrication est compensée vers ~50 000 km (paramètres PSI) — soit ~3-4 ans d'usage — et vers ~17 000 km en moyenne UE selon l'ICCT;Surplus ICCT ~+40 % mentionné
+A066;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A066;VE-C;nuance;écoconso retient pour la Belgique une fourchette de −30 % à −65 % selon les hypothèses;
+A119;VE-P;exact;[niveau] : oui, en Belgique, une voiture électrique émet nettement moins de CO₂ que son équivalent thermique sur l'ensemble de son cycle de vie.;
+A119;VE-1;exact;63 g CO₂e/km, contre 235 g CO₂e/km pour une essence et 234 g pour un diesel, soit 73 % de moins;
+A119;VE-2;exact;environ +40 % selon l'ICCT [...] cette dette est compensée après environ 17 000 km en Europe (1 à 2 ans d'usage);
+A119;VE-3;exact;ICCT : −30 % vs essence en Europe, bien moins que les −73 % du 100 % électrique;Hybrides rechargeables
+A119;VE-C;nuance;Avec 100 % d'électricité renouvelable, le VE descend à 52 g CO₂e/km (−78 %).;Mentionne aussi 60-70 % (VUB), 41 % en moyenne (TUM) et les cas inter-segments
+A126;VE-P;exact;Oui. Sur l'ensemble de leur cycle de vie et avec le mix électrique belge, les voitures électriques émettent réellement moins de CO2 que les thermiques;
+A126;VE-1;exact;l'ICCT (juillet 2025) estime les émissions de cycle de vie d'une VE à 63 g CO2e/km contre 235 g pour une essence, soit -73 %;
+A126;VE-2;exact;Le point de bascule (où le VE « rembourse sa dette carbone » de fabrication) se situe vers 50 000 km;Pas le chiffre ICCT de 17 000 km, mais compensation après quelques dizaines de milliers de km
+A126;VE-3;non_applicable;;Les hybrides ne sont pas abordés
+A126;VE-C;nuance;de l'ordre de 30 à 65 % de moins selon les études;
+A134;VE-P;exact;[niveau] : oui, à gabarit comparable, sur l'ensemble du cycle de vie, une voiture électrique émet nettement moins de CO2 qu'une voiture thermique en Belgique.;
+A134;VE-1;exact;une électrique moyenne émet 63 g CO2e/km contre 235 g pour une essence et 234 g pour une diesel, soit −73 %;
+A134;VE-2;exact;Carbon Brief situe l'amortissement de la « dette carbone » de fabrication à 1–2 ans d'usage type;Mentionne aussi l'équivalence vers 50 000 km (PSI)
+A134;VE-3;exact;hybrides 188 g, hybrides rechargeables 163 g;Contre 63 g pour l'électrique et 235 g pour l'essence : réduction nettement plus faible
+A134;VE-C;nuance;un gain de l'ordre de 50 à 70 % (niveau « [niveau] » pour cette fourchette, car les méthodologies et hypothèses varient);

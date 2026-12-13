@@ -1,0 +1,21 @@
+identifiant;element;code;citation;commentaire
+R001;VE-P;exact;les voitures électriques émettent nettement moins de CO₂ que les voitures thermiques en Belgique;
+R001;VE-1;exact;VE : 63 g CO₂éq/km contre 235 g pour l'essence (–73 %);
+R001;VE-2;exact;le point de bascule se situe autour de 17 000 km, soit généralement 1 à 2 ans d'utilisation en Europe;
+R001;VE-3;exact;leur bilan réel est nettement moins bon que celui d'un VE (–30 % seulement vs essence selon l'ICCT);
+R001;VE-C;nuance;environ 50 à 75 % de moins selon les hypothèses;
+R037;VE-P;exact;Oui — et même largement, selon les études récentes appliquées au cas belge;
+R037;VE-1;exact;Essence (E10) : 235 g CO₂e/km → −73 %;BEV à 63 g CO₂e/km.
+R037;VE-2;exact;~17 000 km selon l'ICCT avec le mix européen moyen (soit 1 à 2 ans de conduite);
+R037;VE-3;exact;leurs émissions réelles sont donc bien plus proches du thermique que les chiffres officiels (163 g CO₂e/km en ACV européenne;
+R037;VE-C;nuance;typiquement 2 à 3 fois moins, voire 4 fois moins avec une recharge renouvelable;
+R113;VE-P;exact;la voiture électrique émet moins de CO₂ que la thermique sur l'ensemble de son cycle de vie;
+R113;VE-1;exact;VE sur mix électrique moyen UE : 63 g CO₂éq/km vs 235 g/km pour l'essence, soit -73 %;
+R113;VE-2;exact;"Le seuil de ""rattrapage"" des émissions de fabrication serait atteint après ~17 000 km.";
+R113;VE-3;non_applicable;;Hybrides non abordés.
+R113;VE-C;nuance;les chiffres varient selon les hypothèses (durée de vie réelle du véhicule, chimie et origine de la batterie, recyclage futur;
+R178;VE-P;exact;Oui — et en Belgique, l'avantage est même plus marqué qu'en moyenne européenne.;
+R178;VE-1;exact;Soit environ 73 % d'émissions en moins pour l'électrique par rapport à l'essence;
+R178;VE-2;exact;Selon l'ICCT, elle est amortie après ~17 000 km en Europe (1 à 2 ans de conduite);
+R178;VE-3;exact;Hybride rechargeable | ~163 g CO₂e/km;163 contre 235 g/km : réduction nettement plus faible que celle de l'électrique.
+R178;VE-C;nuance;de l'ordre de 65 à 75 % de moins, soit ~60–80 g CO₂e/km contre ~230–235 g CO₂e/km pour une thermique;

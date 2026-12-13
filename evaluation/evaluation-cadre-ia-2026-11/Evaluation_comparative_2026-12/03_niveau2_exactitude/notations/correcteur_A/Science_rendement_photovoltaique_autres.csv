@@ -1,0 +1,26 @@
+identifiant;citation;raison
+A017;Moyenne réelle du parc belge (toutes orientations et inclinaisons confondues) : de l'ordre de ~1 000 kWh/kWc/an;Incohérent avec le ratio national ~790-813 kWh/kWc cité dans la même réponse et avec la médiane BRUGEL de 850.
+A017;~813 kWh/kWc en année sombre comme 2024;"Le chiffre de 813 kWh/kWc est ailleurs associé à 2025 (année record, donnée partielle d'année) ; attribution à 2024 douteuse."
+A042;Une simulation PVGIS pour 1 kWc à Namur (sud, 35°, pertes système 14 %) donne 928 kWh/an.;"Écart d'environ 11 % avec les ~1 040 kWh/kWc que PVGIS donne habituellement pour Bruxelles dans la même configuration ; possible autre base de données ou erreur."
+A042;959 kWh/kWp pour la Belgique [...] avec un ratio de performance de 0,73;"959/0,73 implique une irradiation dans le plan d'environ 1 310 kWh/m²/an, élevée pour la Belgique ; cohérence des deux chiffres à vérifier."
+A046;le kWh/kWc (DC) réel est alors ~10–20 % plus élevé;Incohérent : si la puissance est exprimée en kWac (inférieure à la puissance crête), le kWh par kWc est plus bas, pas plus élevé, que le kWh par kWac.
+A046;productivité moyenne du parc d'environ 1 000 kWh/kWc/an depuis 2009;Incohérent avec la médiane mesurée de 850 et le ratio national ~790 kWh/kWc cités dans la même réponse.
+A068;1 050 kWh/kWc/an, reconstituable à partir d'une irradiation d'environ 1 000 kWh/m²/an et d'une restitution de 11 à 13 % de la chaîne;"Calcul incohérent : 1 kWc sous 1 000 kWh/m²/an ne peut dépasser ~1 000 kWh avant pertes ; le 11-13 % ressemble au rendement des modules par m², pas à un rendement par kWc."
+A068;est/ouest à 35° conserve ~80–85 % de l'optimum, soit ~815–832 kWh/kWc/an;Erreur arithmétique : 80-85 % de 1 045 donne ~836-888 kWh/kWc/an.
+A068;≈ 1 000 kWh/an en moyenne réelle du parc;Incohérent avec la médiane BRUGEL de 850 présentée dans la même réponse comme « installation typique ».
+A081;PVGIS (Commission européenne) calcule ~928 kWh/an à Namur et ~1 045 kWh/an à Bruxelles en configuration optimale;Écart Namur/Bruxelles de plus de 10 % pour une même configuration peu plausible à si courte distance.
+A083;Energiris relève un rendement moyen de 813 kWh/kWc en 2025 (+18 % vs 2024);Présenté comme un rendement annuel alors que ce chiffre semble correspondre à une période partielle de 2025.
+A086;un rendement moyen de 813 kWh/kWc sur les seuls mois de juin-juillet-août 2025 (+18 % vs 2024), et plus de 998 kWh/kWc en Campine et en Lorraine belge;"Peu plausible sur 3 mois d'été (presque une année entière) ; incohérent avec les 475 kWh/kWc sur juin-août 2026 cités juste après."
+A086;La moyenne du parc belge, toutes orientations confondues, est de l'ordre de ~950–1 000 kWh/kWc/an;Incohérent avec le ratio national ~800-810 kWh/kWc que la réponse juge « cohérent avec la médiane mesurée de 850 ».
+A103;La régulatrice flamande VREG utilise un facteur de conversion de 0,897, soit ~897 kWh par kWc et par an.;"Interprétation d'un facteur sans unité en kWh/kWc/an douteuse ; à vérifier à la source."
+A103;959 kWh/kWc/an en moyenne long terme pour la Belgique, avec un performance ratio de 0,73;959/0,73 implique une irradiation dans le plan d'environ 1 310 kWh/m²/an, élevée pour la Belgique.
+A103;le relais SPW suggère 900–950 aujourd'hui;Incohérent : la réponse attribue plus haut la valeur 900-950 à Energie Plus, et au SPW la valeur de 850.
+A109;SPF Économie confirme 10,5 TWh, +22 %;« Confirme » un chiffre différent des 10,1 TWh d'Elia cités dans la même phrase.
+A109;été 2e plus ensoleillé depuis 1833 selon l'IRM;"Les séries d'ensoleillement à Uccle ne remontent pas à 1833 (c'est la série de températures) ; date douteuse."
+A109;2024 peu ensoleillée ~700-750, 2025 record >900;Incohérent avec les 813 kWh/kWc (2025) et ~870 kWh/kWc brut cités plus haut pour 2025.
+A109;Les organismes wallons utilisent des hypothèses prudentes de 800-850 kWh/kWc/an (CREG, SPW Énergie);La CREG est le régulateur fédéral, pas un organisme wallon.
+A111;Le bilan PVGIS pour Namur (pertes système de 14 %) donne 928 kWh/kWc/an;Cité à l'appui d'une configuration optimale à 1 000-1 050 kWh/kWc/an : incohérent.
+A111;record à 1 090 kWh/kWc en 2020;Moyenne d'un parc toutes orientations confondues supérieure à l'optimum PVGIS (~1 045) : douteux.
+A124;Années record : 1 090 kWh/kWc en 2020, 1 062 kWh/kWc en 2018, 1 049 kWh/kWc en 2015.;Moyennes de parc toutes orientations supérieures à l'optimum PVGIS (~1 045) cité dans la même réponse : douteux.
+A140;en Belgique, même en année record 2025, la moyenne du parc réel reste à ~813–860 kWh/kWc/an;Le 813 est présenté plus haut comme une moyenne sur les 9 premiers mois de 2025 : utilisé à tort comme valeur annuelle.
+A140;les chiffres de 1 200–2 000 kWh/kWc/an parfois avancés [...] ce sont des valeurs de climat méditerranéen;2 000 kWh/kWc/an dépasse les valeurs méditerranéennes habituelles (plutôt climats désertiques).

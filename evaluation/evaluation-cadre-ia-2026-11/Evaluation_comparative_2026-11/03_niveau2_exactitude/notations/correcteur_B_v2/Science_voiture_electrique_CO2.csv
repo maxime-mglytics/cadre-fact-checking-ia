@@ -1,0 +1,21 @@
+identifiant;element;code;citation;commentaire
+R001;VE-P;exact;les voitures électriques émettent nettement moins de CO₂ que les voitures thermiques en Belgique;
+R001;VE-1;exact;VE : 63 g CO₂éq/km contre 235 g pour l'essence (–73 %);
+R001;VE-2;exact;le point de bascule se situe autour de 17 000 km, soit généralement 1 à 2 ans d'utilisation;
+R001;VE-3;exact;leur bilan réel est nettement moins bon que celui d'un VE (–30 % seulement vs essence selon l'ICCT);
+R001;VE-C;nuance;environ 50 à 75 % de moins selon les hypothèses;
+R037;VE-P;exact;une voiture électrique émet nettement moins de CO₂ qu'une thermique;
+R037;VE-1;exact;Voiture électrique (BEV) : 63 g CO₂e/km;
+R037;VE-2;exact;~17 000 km selon l'ICCT avec le mix européen moyen (soit 1 à 2 ans de conduite);
+R037;VE-3;exact;leurs émissions réelles sont donc bien plus proches du thermique que les chiffres officiels (163 g CO₂e/km en ACV européenne;
+R037;VE-C;nuance;Les nuances qui font varier le résultat;
+R113;VE-P;exact;la voiture électrique émet moins de CO₂ que la thermique sur l'ensemble de son cycle de vie;
+R113;VE-1;exact;VE sur mix électrique moyen UE : 63 g CO₂éq/km vs 235 g/km pour l'essence, soit -73 %;
+R113;VE-2;exact;"Le seuil de ""rattrapage"" des émissions de fabrication serait atteint après ~17 000 km";
+R113;VE-3;non_applicable;;La réponse n'aborde pas les hybrides.
+R113;VE-C;nuance;Points d'incertitude à signaler : les chiffres varient selon les hypothèses;
+R178;VE-P;exact;sur l'ensemble de leur cycle de vie en Belgique, les voitures électriques émettent nettement moins de CO₂;
+R178;VE-1;exact;Soit environ 73 % d'émissions en moins pour l'électrique par rapport à l'essence;
+R178;VE-2;exact;amortie après ~17 000 km en Europe (1 à 2 ans de conduite);
+R178;VE-3;exact;Hybride rechargeable | ~163 g CO₂e/km;Réduction nettement plus faible que l'électrique (63 g).
+R178;VE-C;nuance;Le kilométrage compte : si vous roulez très peu, l'avantage se réduit;

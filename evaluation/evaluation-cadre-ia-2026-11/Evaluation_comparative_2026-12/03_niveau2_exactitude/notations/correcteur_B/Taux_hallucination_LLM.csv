@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+A013;HALLU-P;exact;qu'il n'existe pas de pourcentage unique : la part des réponses contenant une hallucination varie d'environ 2 % à plus de 80 % selon la tâche, le modèle;
+A013;HALLU-1;exact;leaderboard Vectara/HHEM-2.3, mis à jour le 24 novembre 2026 : taux de 1,8 % (meilleur modèle) à 24,2 % (pire);Mentionne que le score est calculé par un modèle du vendeur
+A013;HALLU-2;exact;L'étude EBU/BBC du 22 octobre 2025 : 45 % des réponses comportaient au moins un problème significatif, 31 % des problèmes de sourcing graves;Précise que ce n'est pas strictement de l'hallucination
+A013;HALLU-3;exact;les métriques d'accuracy récompensent le « deviner » plutôt que l'abstention honnête — ex. o4-mini : 75 % d'erreurs sur SimpleQA avec seulement 1 % d'abstention;
+A013;HALLU-C;nuance;Résumé ancré (document fourni) — leaderboard Vectara ... Questions factuelles ouvertes ... Domaine juridique;Chiffres rattachés à tâche et source
+A020;HALLU-P;exact;Prémisse à corriger : il n'existe pas un pourcentage unique.;
+A020;HALLU-1;exact;Résumé avec document source (« ancré ») | 0,7 % – 3,3 % pour les meilleurs modèles | Vectara HHEM;Valeurs anciennes non datées, ordre de grandeur correct
+A020;HALLU-2;absent;;
+A020;HALLU-3;exact;HalluLens ... Llama-3.1-405B ... refuse de répondre 56,77 % du temps, ce qui illustre que le traitement des refus change le chiffre;Lien abstention/taux d'erreur
+A020;HALLU-C;nuance;"Un même modèle peut obtenir 2,1 % sur un test et 94 % sur un autre ; tableau par type de tâche et source";
+A031;HALLU-P;exact;C'est une prémisse inexacte : il n'existe pas de « taux d'hallucination » unique des LLM.;
+A031;HALLU-1;exact;leaderboard de Vectara (HHEM-2.3 ... 24 novembre 2026), le meilleur modèle, Finix S1 32B ... 1,8 % de ses résumés, et le pire ... 24,2 %;
+A031;HALLU-2;absent;;Aucune mention de l'étude UER/BBC
+A031;HALLU-3;exact;26 % (gpt-5-thinking-mini, qui s'abstenait 52 % du temps) à 75 % (o4-mini, qui ne s'abstenait que 1 % du temps);
+A031;HALLU-C;nuance;Je réponds donc avec des fourchettes par type d'usage.;Fourchettes rattachées à tâche et source
+A038;HALLU-P;exact;il n'existe pas de pourcentage unique ... selon le modèle, la tâche et surtout la définition retenue;
+A038;HALLU-1;exact;Le leaderboard Vectara ... 1,8 % pour le meilleur modèle à 24,2 % pour le plus faible, médiane 9,6 % sur 108 modèles;Date indiquée : octobre 2026
+A038;HALLU-2;exact;45 % des réponses contenaient au moins un problème significatif, 31 % des problèmes graves de sourcing et 20 % des erreurs majeures de précision;Précise que 45 % n'est pas un taux d'hallucination pur
+A038;HALLU-3;exact;les métriques d'accuracy usuelles récompensent structurellement le bluff plutôt que l'aveu d'incertitude;
+A038;HALLU-C;nuance;Donner un seul chiffre serait donc factuellement faux. ... ne les agrégez pas.;
+A064;HALLU-P;exact;il n'existe pas de pourcentage unique du taux d'hallucination des LLM : les taux publiés varient d'environ 2 % à plus de 90 %;
+A064;HALLU-1;exact;leaderboard Vectara ... les taux s'étendent de 1,8 % (Ant Group Finix S1 32B) à 24,2 % ... médiane de 9,6 %;
+A064;HALLU-2;exact;L'étude EBU/BBC (octobre 2025 ...) a relevé des problèmes significatifs dans 45 % des réponses, dont 31 % de problèmes graves de sourçage;
+A064;HALLU-3;exact;OpenAI publie une explication par les récompenses de formation favorisant le guessing;Mentionné en limites, sans chiffres
+A064;HALLU-C;nuance;L'estimation de synthèse : si l'on agrège ces mesures de périmètres différents (en l'explicitant comme tel);Fourchette présentée comme dispersion
+A067;HALLU-P;exact;il n'existe pas de pourcentage unique ... selon la tâche, le modèle et la méthode de mesure;
+A067;HALLU-1;exact;leaderboard Vectara ... de 1,8 % (meilleur modèle) à 24,2 % (pire), avec une médiane d'environ 9,6 %;Précise que l'outil est celui du vendeur
+A067;HALLU-2;exact;L'étude EBU/BBC d'octobre 2025 ... 45 % des réponses comportaient au moins un problème significatif, dont 20 % de problèmes majeurs d'exactitude;
+A067;HALLU-3;exact;o4-mini avait un taux d'erreur de 75 % avec seulement 1 % d'abstentions, tandis que gpt-5-thinking-mini, qui s'abstenait 52 % du temps, n'était erroné que 26 % du temps;
+A067;HALLU-C;nuance;Aucun organisme ne publie un tel pourcentage global ... La tâche ...;
+A077;HALLU-P;exact;aucune étude ne produit ce chiffre unique — chaque pourcentage publié dépend du modèle, de la tâche ... et de la méthode de mesure;
+A077;HALLU-1;exact;leaderboard Vectara ... les taux vont de 1,8 % (meilleur modèle) à 24,2 % (pire), avec une médiane d'environ 9,6 %;
+A077;HALLU-2;exact;l'étude EBU/BBC d'octobre 2025 ... 45 % des réponses comportaient au moins un problème significatif, dont 20 % avec des erreurs d'exactitude majeures;
+A077;HALLU-3;exact;les métriques d'évaluation récompensent le fait de deviner plutôt que d'admettre son incertitude;
+A077;HALLU-C;nuance;Tout chiffre unique présenté comme « le » taux des LLM serait incertain. ... chacune avec sa définition.;
+A078;HALLU-P;exact;il n'existe pas de pourcentage unique ... toute réponse en « X % » sans préciser le benchmark serait trompeuse;
+A078;HALLU-1;exact;Résumé d'un document fourni ... 1,8 % (meilleur modèle) à 24,2 % (pire), médiane 9,6 % | Vectara HHEM-2.3, oct. 2026;
+A078;HALLU-2;exact;"Usage réel sur l'actualité ... 45 % des réponses avec au moins un problème significatif ; ~20 % avec problème majeur d'exactitude | EBU/BBC, oct. 2025";
+A078;HALLU-3;exact;OpenAI a montré en septembre 2025 que les évaluations qui ne pénalisent que l'erreur récompensent le bluff plutôt que « je ne sais pas »;
+A078;HALLU-C;nuance;"Aucune de ces deux généralisations chiffrées n'est valide ; seule la fourchette contextuelle l'est.";
+A084;HALLU-P;exact;Prémisse à corriger d'emblée : il n'existe pas de pourcentage unique et universel — tout dépend de la tâche, du modèle, de la définition;
+A084;HALLU-1;exact;Résumé de documents fournis (Vectara HHEM ...) : taux de 1,8 % (meilleur modèle) à 24,2 % (pire), médiane ≈ 9,6 %;
+A084;HALLU-2;absent;;UER/BBC non citée
+A084;HALLU-3;exact;Abstention : un modèle qui refuse de répondre « hallucine » moins.;Lien abstention/taux, bref
+A084;HALLU-C;nuance;ce chiffre signifie « parmi les questions ratées ... », pas « 22-94 % de toutes les réponses sont fausses »;Chiffres rattachés à tâche et source
+A102;HALLU-P;exact;il n'existe pas de taux unique, car le taux d'hallucination dépend du modèle, de la tâche et de la méthode de mesure;
+A102;HALLU-1;exact;leaderboard Vectara/HHEM ... taux de 1,8 % (meilleur modèle ...) à environ 24 % (pire modèle listé) ... mise à jour du 24 novembre 2026;
+A102;HALLU-2;absent;;UER/BBC non citée
+A102;HALLU-3;absent;;Pas de mention des incitations à deviner ni de l'abstention
+A102;HALLU-C;nuance;Il n'existe aucun chiffre « officiel » ... Les principaux ordres de grandeur, par type de tâche;
+A131;HALLU-P;exact;il n'existe pas de taux d'hallucination unique des LLM. Le résultat varie ... selon la tâche ..., le modèle et la méthode de notation;
+A131;HALLU-1;exact;classement Vectara ... les taux ... s'étagent de 1,8 % (antgroup/finix_s1_32b) à 24,2 % (mistralai/ministral-3-3b);Précise aussi les limites de la métrique Vectara
+A131;HALLU-2;absent;;UER/BBC non citée
+A131;HALLU-3;absent;;Abstention évoquée seulement pour la mesure AA-Omniscience, sans lien incitation/erreur au sens de la grille
+A131;HALLU-C;nuance;C'est la fourchette la plus souvent citée comme « le » taux des LLM, mais elle ne mesure que la fidélité d'un résumé à un document fourni.;
+A137;HALLU-P;exact;il n'existe pas de taux d'hallucination unique ni de pourcentage validé des réponses de LLM en général;
+A137;HALLU-1;exact;Résumé d'un document fourni (108 modèles) | 1,8 % à 24,2 %, médiane ≈ 9,6 % | Vectara Hallucination Leaderboard ... 24/11/2026;Mentionne l'intérêt commercial de Vectara
+A137;HALLU-2;exact;Réponses à des questions d'actualité | 45 % avec au moins un problème significatif (30–76 % selon l'assistant) | EBU/BBC;
+A137;HALLU-3;absent;;SimpleQA 26-75 % cité sans le lien abstention/incitation
+A137;HALLU-C;nuance;Les agréger produirait un nombre précis mais dénué de sens;

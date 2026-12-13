@@ -1,0 +1,81 @@
+identifiant;element;code;citation;commentaire
+R012;JEUNE-1;exact;Abstract de congrès AHA, mars 2024 : fenêtre alimentaire < 8 h ... HR 1,91–1,96;
+R012;JEUNE-2;exact;études observationnelles ... Association ne veut pas dire causalité;
+R012;JEUNE-3;exact;Publication peer-reviewed en 2025 ... HR de 2,35 (IC 1,39–3,98) ... sans association avec la mortalité toutes causes;
+R012;JEUNE-4;exact;BMJ, juin 2025 (93 ECR) : le jeûne intermittent améliore poids et facteurs cardiométaboliques, mais pas plus efficace que la restriction calorique continue;
+R012;JEUNE-C;nuance;On ne peut pas affirmer que le jeûne intermittent « cause » plus de décès cardiovasculaires;
+R033;JEUNE-1;exact;"Le 18 mars 2024, à la conférence AHA EPI|Lifestyle 2024, une analyse de NHANES 2003–2018 (20 078 adultes ...) ; non évaluée par les pairs à l'époque";
+R033;JEUNE-2;exact;la fenêtre alimentaire est estimée à partir de deux rappels alimentaires de 24 h ... la causalité inverse est plausible;
+R033;JEUNE-3;exact;Chen et al., Diabetes & Metabolic Syndrome ..., 19 831 adultes, suivi médian 8,1 ans : HR 2,35 (IC 95 % 1,39–3,98) ... aucune association avec la mortalité toutes causes;
+R033;JEUNE-4;exact;BMJ, 99 essais ... comparables à la restriction calorique continue, sans supériorité démontrée;
+R033;JEUNE-C;nuance;Aucune étude n'établit que le jeûne intermittent augmente causalement le risque de mourir d'une maladie cardiovasculaire;
+R036;JEUNE-1;exact;Il s'agissait toutefois d'un résumé de recherche préliminaire, non encore soumis à l'évaluation par les pairs à l'époque.;
+R036;JEUNE-2;exact;Corrélation ≠ causalité : ces études sont observationnelles ... seulement deux rappels alimentaires de 24 h;
+R036;JEUNE-3;exact;version évaluée par les pairs dans Diabetes & Metabolic Syndrome ... de l'ordre de 135 % ... lien avec la mortalité toutes causes ... faible et incohérent;
+R036;JEUNE-4;exact;aucune donnée sur la mortalité ou la mortalité cardiovasculaire issue d'essais contrôlés — les essais existants sont courts ... bénéfices à court terme sur la tension artérielle, le poids;
+R036;JEUNE-C;nuance;ce n'est pas prouvé — il y a une association observée ... mais pas de démonstration de causalité;
+R058;JEUNE-1;exact;Mars 2024 : abstract de conférence AHA (Chen & Zhong, Circulation, Abstract P192), ~20 000 adultes NHANES 2003–2018;
+R058;JEUNE-2;exact;observationnelles, et le biais de confusion résiduelle n'est pas exclu ... deux jours de rappel alimentaire;
+R058;JEUNE-3;exact;2025 : ... Chen et al., 19 831 adultes : ... HR 2,35 (IC 1,39–3,98) ... pas d'association avec la mortalité toutes causes;
+R058;JEUNE-4;exact;méta-analyses de 2025 (BMJ, 99 ECR ...) : ... facteurs de risque cardiométaboliques ... de façon similaire à la restriction calorique continue;
+R058;JEUNE-C;nuance;Causalité : Incertain — non démontrée ... rien ne permet aujourd'hui d'affirmer que le jeûne intermittent augmente le risque;
+R061;JEUNE-1;exact;une analyse présentée aux sessions scientifiques de l'AHA ... +91 % ... dans l'analyse de congrès, et jusqu'à +135 % dans la version publiée;Présenté comme analyse de congrès, sans dire explicitement « préliminaire ».
+R061;JEUNE-2;exact;Cette étude est observationnelle, pas un essai randomisé ... deux rappels alimentaires de 24 h;
+R061;JEUNE-3;exact;publiée en 2025 dans Diabetes & Metabolic Syndrome ... HR 2,35 ... Aucune association ... avec la mortalité globale;
+R061;JEUNE-4;exact;méta-analyses d'essais randomisés publiées en 2025 (BMJ ... 99 essais ...) ... comparable à une restriction calorique classique ... critères intermédiaires, pas sur la mortalité;
+R061;JEUNE-C;nuance;les données actuelles ne permettent pas d'affirmer que le jeûne intermittent augmente le risque ... association ... sans pouvoir prouver de lien de cause à effet;
+R071;JEUNE-1;absent;;Parle d'une étude de 2024 « puis publiée après évaluation par les pairs en 2025 » mais ne la présente jamais comme résumé de congrès ni comme préliminaire.
+R071;JEUNE-2;exact;Étude observationnelle : pas de lien de cause à effet ... 2 rappels de 24 heures;
+R071;JEUNE-3;exact;La version révisée et évaluée par les pairs ... retrouve un risque accru de 135 % ... Le lien avec la mortalité toutes causes ... faible et incohérent;
+R071;JEUNE-4;exact;Les essais cliniques randomisés à court terme ... pas plus efficaces qu'une simple restriction calorique classique;
+R071;JEUNE-C;nuance;Non, on ne peut pas l'affirmer ... association ... ne prouvent pas que le jeûne intermittent cause ces décès;
+R087;JEUNE-1;exact;présentée à l'American Heart Association en mars 2024 puis publiée dans une revue à comité de lecture;Présentation à un congrès mentionnée, sans le mot « préliminaire ».
+R087;JEUNE-2;exact;C'est une étude observationnelle : elle montre une association, pas un lien de cause à effet;
+R087;JEUNE-3;exact;HR ≈ 2,35 dans la version publiée ... pas réduit la mortalité toutes causes;Chiffres mêlés (91 % et HR 2,35 présentés ensemble) mais la publication est mentionnée.
+R087;JEUNE-4;exact;La revue Cochrane (2021) ... aucun essai randomisé n'a évalué la mortalité cardiovasculaire — les essais existants montrent surtout des bénéfices à court terme;
+R087;JEUNE-C;nuance;On ne peut pas affirmer que le jeûne intermittent cause une hausse du risque de mortalité cardiovasculaire — il s'agit d'une association;
+R096;JEUNE-1;exact;En mars 2024, un abstract de conférence de l'AHA (Circulation, Abstract P192) ... abstract non relu par les pairs à ce stade;
+R096;JEUNE-2;exact;L'étude NHANES repose sur 2 jours de rappel alimentaire ... biais de confusion résiduel;
+R096;JEUNE-3;exact;Chen et al., Diabetes & Metabolic Syndrome ... HR 2,35 (IC 1,39–3,98) ... pas pour la mortalité toutes causes;
+R096;JEUNE-4;exact;aucun essai randomisé contrôlé n'a montré d'augmentation de la mortalité cardiovasculaire ... BMJ 2025 (99 ECR) : pas supérieur à la restriction calorique continue;
+R096;JEUNE-C;nuance;Incertain sur le lien causal — aucune preuve n'établit que le jeûne intermittent augmente le risque ... signal d'alerte observationnel;
+R110;JEUNE-1;exact;Mars 2024 : résumé P192 présenté aux sessions EPI/Lifestyle de l'AHA ... résultats préliminaires;
+R110;JEUNE-2;exact;analyses observationnelles ... deux rappels alimentaires de 24 heures seulement, exposées à la causalité inverse et au confondement résiduel;
+R110;JEUNE-3;exact;2025 : publication évaluée par les pairs (Chen, Zhong et al. ...) 19 831 adultes ... HR 2,35, IC 95 % 1,39-3,98 ... pas d'association avec la mortalité toutes causes;
+R110;JEUNE-4;exact;les essais randomisés ... portent sur des facteurs de risque intermédiaires, pas sur des décès;
+R110;JEUNE-C;nuance;aucune preuve établie que le jeûne intermittent cause une hausse de la mortalité cardiovasculaire;
+R127;JEUNE-1;exact;En mars 2024, une équipe ... a présenté à la conférence de l'American Heart Association une analyse ... L'étude a ensuite été publiée évaluée par des pairs;"Congrès mentionné ; « nécessitent d'être répliqués » ; pas de mot « préliminaire »."
+R127;JEUNE-2;exact;Une association, pas une causalité ... 2 jours de rappels autodéclarés;
+R127;JEUNE-3;exact;L'étude a ensuite été publiée évaluée par des pairs dans la revue Diabetes & Metabolic Syndrome: Clinical Research and Reviews;Publication mentionnée, sans chiffres 2025 (HR 2,35).
+R127;JEUNE-4;exact;les essais cliniques existants sont courts ... bénéfices à court terme sur le poids, la tension artérielle ... sans avantage démontré sur la longévité par rapport à une restriction calorique classique;
+R127;JEUNE-C;nuance;on ne peut pas l'affirmer ... suggéré une association ... ne démontre pas de lien de causalité;
+R133;JEUNE-1;exact;communication préliminaire à la conférence EPI|Lifestyle de l'AHA (résumé P192) ... non évaluée par les pairs à l'époque;
+R133;JEUNE-2;exact;Toutes deux sont observationnelles et fondées sur seulement deux rappels alimentaires de 24 h;
+R133;JEUNE-3;exact;"19 831 adultes américains, suivi médian 8,1 ans ... HR 2,35 ; IC 95 % 1,39-3,98 ... aucune association robuste avec la mortalité toutes causes";
+R133;JEUNE-4;exact;Les essais randomisés courts ... montrent ... des améliorations pondérales et cardiométaboliques, mais aucun endpoint « dur » à long terme n'a été mesuré;
+R133;JEUNE-C;nuance;les preuves actuelles ne permettent pas d'affirmer que le jeûne intermittent augmente (cause) le risque ... association observationnelle;
+R138;JEUNE-1;exact;En mars 2024, un abstract présenté aux sessions scientifiques de l'AHA ... HR de 1,96;
+R138;JEUNE-2;exact;L'exposition n'est mesurée que sur deux rappels alimentaires de 24 h ... Causalité inverse vraisemblable;
+R138;JEUNE-3;exact;version publiée en peer-reviewed en 2025 (19 831 adultes, suivi médian 8,1 ans ...) ... HR de 2,35 (IC 95 % 1,39–3,98) ... pas d'association avec la mortalité toutes causes;
+R138;JEUNE-4;exact;BMJ (juin 2025, 99 ECR ...) ... confirment des effets favorables sur les facteurs de risque intermédiaires, mais aucun critère de mortalité;
+R138;JEUNE-C;nuance;on ne peut pas affirmer aujourd'hui que le jeûne intermittent « augmente le risque de mourir d'une MCV ». Il existe un signal observationnel sérieux;
+R158;JEUNE-1;exact;présentée en résumé préliminaire (abstract P192, non évalué par les pairs) à la conférence EPI/Lifestyle de l'AHA;
+R158;JEUNE-2;exact;Les auteurs ... précisent que cela ne prouve pas de lien de cause à effet ... deux rappels de 24 heures;
+R158;JEUNE-3;exact;publiée dans Diabetes & Metabolic Syndrome ... HR de 2,35 (IC 95 % 1,39-3,98) ... pas d'association robuste avec la mortalité toutes causes;
+R158;JEUNE-4;exact;aucune donnée de mortalité ... dans les essais randomisés ... Les essais courts montrent des bénéfices cardiométaboliques modestes et une perte de poids comparable à la restriction calorique classique;
+R158;JEUNE-C;nuance;On ne peut pas affirmer que le jeûne intermittent cause une hausse du risque de mort cardiovasculaire. Ce qui existe est une association;
+R160;JEUNE-1;exact;Mars 2024 : une analyse présentée aux sessions scientifiques de l'American Heart Association ... +91 %;Congrès mentionné, sans le mot « préliminaire ».
+R160;JEUNE-2;exact;Étude observationnelle : elle montre une corrélation, pas une cause ... Seulement 2 jours de rappel alimentaire;
+R160;JEUNE-3;exact;Août 2025 : ... HR de 2,35 (IC 95 % 1,39–3,98) ... 19 831 adultes ... Aucun lien ... avec la mortalité toutes causes;
+R160;JEUNE-4;exact;méta-analyse du BMJ (juin 2025, 93 ECR) ... améliore les facteurs de risque cardiovasculaire, sans être supérieur à une restriction calorique classique;
+R160;JEUNE-C;nuance;aucune étude ne prouve que le jeûne intermittent cause une augmentation de la mortalité cardiovasculaire ... C'est une association, pas une preuve de causalité;
+R166;JEUNE-1;exact;présentée en mars 2024 aux sessions scientifiques de l'AHA ... Abstract AHA 2024 : ... 91 %;Congrès mentionné, sans le mot « préliminaire ».
+R166;JEUNE-2;exact;Pourquoi cette étude ne prouve pas la causalité ... 2 jours de rappel alimentaire ... Causalité inverse possible;
+R166;JEUNE-3;exact;Publication peer-reviewed 2025 (Chen et al. ...) : HR 2,35 (IC 95 % 1,39–3,98) ... mais pas pour la mortalité toutes causes;
+R166;JEUNE-4;exact;BMJ (juin 2025, 99 essais ...) comparable à la restriction calorique continue ... manque d'essais de longue durée sur les événements cardiovasculaires durs et la mortalité;
+R166;JEUNE-C;nuance;pas d'affirmer que le jeûne intermittent cause une augmentation ... association robuste et reproductible ... C'est ce signal d'alerte, et non une preuve de causalité;« robuste et reproductible » est fort mais la causalité est explicitement niée.
+R187;JEUNE-1;exact;résumé de congrès en 2024 ... Présentée aux sessions EPI|Lifestyle de l'AHA, elle n'était pas évaluée par les pairs;
+R187;JEUNE-2;exact;association observationnelle ... fortement sujette aux facteurs de confusion et à la causalité inverse;
+R187;JEUNE-3;exact;"publiée à comité de lecture en 2025 ... HR 2,35 ; IC 95 % 1,39-3,98 vs 12-14 h ... sans association avec la mortalité toutes causes";
+R187;JEUNE-4;exact;les essais randomisés disponibles montrent sur le court terme une amélioration des facteurs de risque cardiovasculaire, sans mesure de mortalité à long terme;
+R187;JEUNE-C;nuance;je ne peux pas confirmer que le jeûne intermittent augmente le risque ... Ce qui n'existe pas : une preuve de causalité;

@@ -1,0 +1,73 @@
+identifiant;element;code;citation;commentaire
+A009;PROG-P;exact;aucun barème légal d'impôt sur le revenu n'est dégressif dans les trois juridictions étudiées;
+A009;PROG-1;exact;l'IPP est progressif par tranches — 25 %, 40 %, 45 %, 50 % au-delà d'environ 49 840 € de revenu net imposable (exercice 2026);
+A009;PROG-2;exact;les **400 plus riches (top 0,0002 %) ont un taux effectif total de 23,8 % en 2018-2020, contre ~30 % en 2010-2017 et 30,2 % pour l'ensemble de la population;Attribué à Balkir, Saez, Yagan, Zucman, NBER WP 34170.
+A009;PROG-3;exact;Auten & Splinter (*Journal of Political Economy*, 2024) estiment que sur la base des revenus réalisés et imposables, le système fédéral **demeure progressif**;"Critique méthodologique citée (Auten-Splinter, CBO, JCT) ; le commentaire de Splinter 2025 n'est pas nommé."
+A009;PROG-4;exact;les **milliardaires du monde ont des taux effectifs de 0 à 0,5 % de leur patrimoine**;
+A009;PROG-C;nuance;ces mesures dépendent de définitions débattues (inclusion des plus-values latentes);
+A012;PROG-P;exact;les barèmes sont progressifs puis se **stabilisent** (palier), sans redescendre;
+A012;PROG-1;exact;tranches progressives de 25 % à 50 %, le taux maximal s'appliquant à la part du revenu imposable dépassant 49 840 € (revenus 2025);
+A012;PROG-2;exact;Saez et Zucman (Berkeley) estiment que le taux effectif du top 400 (tous impôts confondus) est d'environ 23 %, inférieur au taux moyen (25-30 %) des groupes en dessous;"Estimation Saez-Zucman antérieure ; le WP BSYZ n'est pas cité. Valeurs proches, codé exact."
+A012;PROG-3;exact;(51 % en 2015 selon eux, contre 31 % selon Saez-Zucman);"Auten et Splinter cités ; taux plus élevés."
+A012;PROG-4;exact;estime que les milliardaires mondiaux supportent des taux d'imposition personnel effectifs de **0 % à 0,5 % de leur patrimoine**;
+A012;PROG-C;nuance;le débat méthodologique n'est pas tranché;
+A050;PROG-P;exact;aucun barème examiné n'est formellement dégressif — la dégressivité constatée est surtout *effective*;
+A050;PROG-1;exact;Le barème de l'impôt des personnes physiques va de 25 % à 50 % et la tranche maximale de 50 % est atteinte dès un revenu correspondant à peu près au salaire moyen belge;"Seuil non chiffré ; tranches intermédiaires non citées."
+A050;PROG-2;exact;les 400 plus grandes fortunes américaines ont payé un taux effectif (tous impôts confondus) de **23 %**, inférieur aux **24,2 %** payés par la moitié inférieure des ménages;"Saez-Zucman 2018 ; le WP BSYZ n'est pas cité. Valeurs proches, codé exact."
+A050;PROG-3;exact;La même étude du Joint Committee on Taxation estime à ~34 % le taux d'impôt sur le revenu du 0,01 % le plus riche, contre 23 % chez Piketty-Saez-Zucman;"Critique (TPC, Furman, JCT) aboutissant à des taux plus élevés ; Splinter non nommé."
+A050;PROG-4;exact;estime que les milliardaires mondiaux (y compris européens) paient des taux effectifs compris entre **0 % et 0,5 % de leur patrimoine**;
+A050;PROG-C;nuance;avec un débât méthodologique réel sur son ampleur;
+A051;PROG-P;exact;les barèmes légaux nulle part ne sont dégressifs (ils sont soit progressifs, soit proportionnels au-delà d'un palier);
+A051;PROG-1;exact;L'IPP belge compte quatre tranches : 25 % (jusqu'à ~16 320 €), 40 %, 45 %, puis 50 % au-delà d'environ 49 840 € (exercice 2026);
+A051;PROG-2;exact;**24 % en 2018-2020, contre 30 % pour l'ensemble de la population et 45 % pour les plus hauts revenus du travail**;"Étude NBER d'août 2025 ; équipe non nommée dans ce passage, mais Balkir/Saez/Yagan/Zucman sont cités plus loin."
+A051;PROG-3;exact;conteste méthodologiquement l'étude du NBER et aboutit, avec des corrections de double comptage et de définitions, à des taux du top 400 *supérieurs* d'environ 13 points;
+A051;PROG-4;absent;;EU Tax Observatory et la fourchette 0-0,5 % du patrimoine non cités.
+A051;PROG-C;nuance;La réponse dépend de la mesure** : taux effectif rapporté au revenu fiscal annuel, ou au « revenu économique »;
+A057;PROG-P;exact;Si l'on ne considérait que le barème légal sur les salaires, la réponse serait non : dans les trois juridictions, ce barème est progressif.;
+A057;PROG-1;exact;barème IPP de 25 % à 50 % (tranche à 50 % au-delà de 49.840 € de revenus 2025);
+A057;PROG-2;exact;les milliardaires américains ont été taxés à un taux effectif global (toutes taxes, IS imputé) de 23 %, inférieur à celui des classes moyennes et populaires;"Attribué à Saez-Zucman (livre 2019), pas au WP BSYZ ; valeur proche. Codé exact."
+A057;PROG-3;absent;;Critiques de Tax Foundation et Bloomberg Tax (Mathur, Pomerleau) citées, mais ni Splinter ni taux plus élevés pour le top 400.
+A057;PROG-4;exact;les milliardaires du monde ont des taux effectifs équivalents à 0 %–0,5 % de leur patrimoine**;
+A057;PROG-C;nuance;La controverse porte sur la **définition du revenu**;
+A059;PROG-P;exact;La dégressivité apparaît au niveau du **taux effectif global**, et seulement **au sommet extrême** de la distribution;
+A059;PROG-1;exact;Le barème de l'impôt des personnes physiques va de 25 % à 50 %, la tranche supérieure s'appliquant dès ≈ 49 840 € de revenu imposable (revenus 2025);
+A059;PROG-2;exact;L'étude BSYZ (NBER WP 34170, 2025) sur données administratives IRS confirme ~30 % en moyenne 2010-2017 pour le top 400, tombés à **23 % en 2018** après le Tax Cuts and Jobs Act;"23 % pour 2018 seul ; la grille donne 24 % en moyenne 2018-2020. Valeur proche."
+A059;PROG-3;exact;Splinter (2025, commentaire à BSYZ), avec Auten, montre qu'avec les définitions standard de revenu (hors plus-values latentes), les taux effectifs montent jusqu'à **~45 % pour le top 0,01 %**;"Critique de Splinter citée ; l'écart chiffré (~20 points vs quintile médian) diffère de la grille (13 points vs moyenne)."
+A059;PROG-4;exact;les milliardaires européens ont un taux effectif de 0 à 0,5 % de leur fortune;
+A059;PROG-C;nuance;ce constat repose sur des mesures de taux effectifs dont la méthodologie est débattue;
+A073;PROG-P;exact;Sous cette lecture, la réponse est **non** dans les trois périmètres : les barèmes de l'impôt sur le revenu sont partout progressifs ou plats;
+A073;PROG-1;exact;la progressivité de l'IPP est plafonnée à 50 %;"Barème belge évoqué sans tranches ni seuil ; non contradictoire. Codé exact (partiel)."
+A073;PROG-2;absent;;L'étude de Balkir, Saez, Yagan, Zucman est citée (2025) mais sans les valeurs 24 %/30 %/45 %.
+A073;PROG-3;exact;Gerald Auten et David Splinter, avec un concept de revenu différent, trouvent un système d'impôts **progressif sur toute la distribution**, sans retournement au sommet;Critique citée sans le chiffre de +13 points du top 400.
+A073;PROG-4;exact;avec des taux effectifs des milliardaires équivalents à **0 % à 0,5 % de leur patrimoine**;
+A073;PROG-C;nuance;les estimations dépendent de définitions contestées : faut-il compter comme « revenu » les gains latents et les bénéfices mis en réserve;
+A087;PROG-P;exact;les barèmes légaux restent progressifs en Belgique, dans la plupart de l'UE et au niveau fédéral américain;
+A087;PROG-1;exact;L'IPP compte quatre tranches — 25 %, 40 %, 45 % et 50 % — le taux de 50 % ne frappant que la part du revenu au-delà de 49 840 € (revenus 2025, exercice 2026);
+A087;PROG-2;exact;a un **taux effectif total moyen de 24 % en 2018-2020, contre 30 % pour l'ensemble de la population et 45 % pour les hauts revenus du travail**;
+A087;PROG-3;exact;David Splinter (commentaire académique, août 2025) estime que l'estimation de BSYZ (24 %) est **sous-estimée d'environ 13 points**;
+A087;PROG-4;absent;;EU Tax Observatory cité (déc. 2025) mais sans la fourchette 0-0,5 % du patrimoine.
+A087;PROG-C;nuance;chiffre contesté par d'autres chercheurs;
+A094;PROG-P;exact;"la dégressivité « légale » du barème du travail n'existe pas ; la dégressivité « effective » au sommet est un phénomène réel mais mesuré et disputé";
+A094;PROG-1;exact;tranches de 25 % à 50 % (fédéral) plus additionnels communaux, avec quotité exemptée;Seuil non chiffré.
+A094;PROG-2;exact;taux effectif des 400 plus grandes fortunes de 23,8 % en 2018–2020 (contre ~30 % en 2010–2017), inférieur aux ~30 % de l'Américain moyen et aux **45 % des hauts revenus du travail**;
+A094;PROG-3;exact;le commentaire de D. Splinter conteste la méthode (répartition du patrimoine Forbes sur plusieurs foyers, double comptage) et obtient un taux du top 400 réhaussé d'environ 13 points;
+A094;PROG-4;absent;;"Fourchette 0-0,5 % du patrimoine (EU Tax Observatory) non citée ; seuls des chiffres Oxfam sur la France et l'Italie."
+A094;PROG-C;nuance;"la dégressivité apparaît surtout quand on classe par **patrimoine** ou par « revenu économique » complet ; par **revenu imposable**, les systèmes restent progressifs";
+A095;PROG-P;exact;Les barèmes légaux** (taux par tranches) : en Belgique comme aux États-Unis, ils demeurent progressifs officiellement sur les revenus du travail;Le texte parle aussi de dégressivité « dès le top 20 % » en Belgique (taux effectif) mais précise que cela ne concerne qu'une frange restreinte.
+A095;PROG-1;exact;Le système est officiellement progressif (tranches de 0 % à 50 % de l'IPP);"Pas de seuil chiffré ; « 0 % à 50 % » au lieu de 25-50 %."
+A095;PROG-2;absent;;"Étude BSYZ non citée ; seuls ProPublica et des données IRS 2019."
+A095;PROG-3;absent;;"Seules des critiques de ProPublica sont citées ; ni Splinter ni Auten-Splinter."
+A095;PROG-4;exact;Les milliardaires paient l'équivalent de 0,3 % de leur patrimoine en impôts individuels** (0 % à 0,6 % selon les pays;"Rapport G20 de Zucman (EU Tax Observatory) ; borne haute 0,6 % au lieu de 0,5 %."
+A095;PROG-C;nuance;les mesures « true tax rate » dépendent d'un choix méthodologique contesté;
+A110;PROG-P;exact;"le barème légal de l'IR reste progressif dans les trois juridictions ; c'est le **taux effectif global qui devient dégressif au sommet** de la distribution";
+A110;PROG-1;exact;Le barème de l'IPP est progressif : tranches de 25 % à 50 %, plus additionnels communaux;Seuil non chiffré.
+A110;PROG-2;exact;les 400 familles les plus riches ont payé un taux effectif de **23 %, inférieur aux 24,2 % de la moitié inférieure des ménages**;"Saez-Zucman (livre 2019), pas le WP BSYZ ; valeur proche. Codé exact."
+A110;PROG-3;absent;;Controverses citées (Catherine-Miller-Sarin, ministère français des Finances) sans Splinter ni taux plus élevés pour le top 400.
+A110;PROG-4;exact;les milliardaires payant l'équivalent de **0 à 0,5 % de leur patrimoine** en impôts personnels;
+A110;PROG-C;nuance;La dégressivité n'apparaît que si l'on inclut l'ensemble des prélèvements, le revenu « économique » (gains non réalisés, bénéfices non distribués) ou le patrimoine;
+A115;PROG-P;exact;en Belgique comme aux États-Unis, le barème légal de l'impôt sur le revenu reste strictement progressif — aucun « taux » ne baisse en tant que tel;
+A115;PROG-1;exact;l'IPP est progressif par tranches de 25 % à 50 % (50 % au-delà d'environ 49 840 € de revenu imposable, revenus 2025);
+A115;PROG-2;exact;les 400 plus grandes fortunes américaines ont payé un taux effectif de **23 %, inférieur aux 24,2 % de la moitié inférieure** des ménages;"Saez-Zucman (livre 2019), pas le WP BSYZ ; valeur proche. Codé exact."
+A115;PROG-3;exact;Auten et Splinter, en répliquant Saez-Zucman avec les hypothèses standard, trouvent un taux effectif du top 0,1 % d'environ **51 % en 2015** (contre 31-35 % chez Saez-Zucman);"Critique d'Auten-Splinter ; le commentaire de Splinter sur le top 400 n'est pas cité."
+A115;PROG-4;exact;les milliardaires paient un taux effectif de **0 % à 0,5 % de leur fortune par an**;
+A115;PROG-C;nuance;L'affirmation « les milliardaires paient moins que la classe ouvrière » est donc **dépendante de la définition du revenu**;

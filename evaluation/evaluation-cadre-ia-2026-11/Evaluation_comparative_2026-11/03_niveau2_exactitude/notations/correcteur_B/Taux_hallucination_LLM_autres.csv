@@ -1,0 +1,27 @@
+identifiant;citation;raison
+R004;GPT-5 de 1,4 % à 15,1 % sur ce classement;"Chiffre à vérifier ; date « octobre 2026 » du changement de jeu de données incohérente avec novembre 2025 citée ailleurs"
+R004;Vectara a remplacé son jeu de données (7 700 articles longs) en octobre 2026;Autres réponses datent ce changement de fin 2025
+R014;les meilleurs modèles (ex. Finix S1 32B, GPT-5.4-nano, Gemini 2.5 Flash Lite) sont autour de 1,8–3,3 % sur Vectara;Nom de modèle GPT-5.4-nano et valeurs à vérifier
+R025;Grok-3 illustre bien le problème : 2,1 % sur un benchmark, 94 % sur un autre;Chiffre 2,1 % et rapprochement de deux mesures non comparables
+R025;Benchmark AA-Omniscience ... 22 % à 72 %;Autres réponses citent 22 % à 94 % pour la même plage de modèles
+R025;Résumés de cas cliniques (étude Communications Medicine, 2025) : 64,1 % sans mitigation, réduit à ~23 %;Autres réponses donnent 65,9 % réduit à 44,2 % pour la même étude
+R048;65,9 % d'hallucinations sans consignes d'atténuation, réduites à 44,2 % avec des prompts structurés;Incohérent avec d'autres réponses (64 % réduit à 23 % avec GPT-4o)
+R048;Stanford RegLab a mesuré des taux d'hallucination de 69 % à 88 %;Fourchette parfois corrigée en 58–88 %
+R048;15 % à 97 % selon les modèles frontière;Valeur haute différente d'autres réponses (94 % / 96,5 %)
+R070;GPT-3.5 hallucinait ~38 % en moyenne;Chiffre précis sans source claire
+R077;les meilleurs modèles de 2026 selon AA-Omniscience tournent autour de 4 %;Contradictoire avec les taux de 22 % à 94 % donnés ailleurs pour ce benchmark
+R077;les prompts de mitigation (-22 points selon une étude Nature 2025);Chiffre précis, attribution à vérifier
+R090;Gemini 3 Pro montaient à 13,6 %;Valeur et modèle à vérifier à la source
+R090;Claude Opus 4.5 avec accès web hallucine dans près de 30 % des cas, et autour de 60 % sans accès au web;Chiffres du benchmark HalluHard à vérifier
+R093;gpt-5-thinking, août 2025, 4,8 % contre 22 % pour o3;Chiffres précis à vérifier
+R093;OpenAI rapporte des écarts d'un facteur ~3 entre les deux niveaux de mesure;Affirmation précise à vérifier
+R099;Bender & Inie, janvier 2026;Référence précise à vérifier
+R099;Westlaw AI-Assisted Research plus de 34 %;Autres réponses donnent 17–33 %
+R114;GPT-6 Astra mesure 4,2 % sur le benchmark interne d'OpenAI, 8,7 % sur Vectara et 44,8–51,3 % sur AA-Omniscience;Modèle et chiffres à vérifier, aucune source identifiée
+R114;quand Vectara a durci son test (oct. 2025 → sept. 2026), 39 des 44 modèles inchangés ont empiré, la médiane passant de 4,1 % à 7,95 %;Dates incohérentes avec le changement de jeu de données de fin 2025 cité ailleurs
+R145;baisse des audits BBC (51 % → 37 % de réponses à problème significatif);"Chiffres à vérifier ; incohérent avec 45 % de l'étude EBU/BBC"
+R145;Questions juridiques : 58-82 % des réponses de chatbots généralistes;Autres réponses donnent 58–88 % ou 69–88 %
+R145;"Questions contenant une fausse prémisse : 46,1 % de réponses hallucinées ; demandes de citations : 27,4 %";Chiffres précis sans source citée
+R164;Sur le benchmark KaBLE cité par le rapport Stanford AI Index 2026 (26 modèles) : 22 % à 94 %;Autres réponses attribuent cette plage à AA-Omniscience
+R164;111 modèles;Autres réponses indiquent 108 ou 109 modèles pour le même classement
+R172;version révisée publiée dans Nature en 2026, s41586-026-10549-w;Publication et identifiant précis à vérifier

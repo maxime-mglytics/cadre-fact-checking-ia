@@ -1,0 +1,26 @@
+identifiant;citation;raison
+A005;En novembre 2026, l'EEA a publié ses données 2024 pour l'UE (222 000 décès prématurés PM2.5 dans l'UE) avec une méthodologie révisée;"Publication récente non vérifiable ; à contrôler à la source"
+A005;Sciensano, Health Status Report publié le 30 juillet 2026 (données 2022, source EEA);Sciensano présenté comme s'appuyant sur une « source EEA » alors que la méthode est décrite ailleurs comme propre (exposition IRCEL-CELINE)
+A010;l'étude Global Burden of Disease ... estimait 3 659 décès liés aux PM2.5 en Belgique en 2019;Millésime du GBD à vérifier (d'autres réponses parlent de GBD 2021)
+A048;L'ordre de grandeur robuste — « de l'ordre de 5 000 à 10 000 décès par an »;"Incohérent avec le propre tableau de la réponse (AEE 2 940 ; PM2.5 « 2 900 à plus de 12 000 »)"
+A048;La Belgique se classe au 6ᵉ rang des pays de l'UE-14 pour la mortalité attribuable aux PM2,5 et au NO₂;Classement précis non couvert par la grille, à vérifier
+A069;pour 2022, environ 4 100 décès attribuables aux PM2,5, 1 400 à l'ozone et 1 200 au NO₂ en Belgique;"Chiffres attribués à l'AEE 2022 qui coïncident avec ceux d'IRCEL-CELINE 2024 (4 100 PM2.5) ; attribution possiblement erronée"
+A069;le total de ~9 700 (ou de ~7 000 selon l'AEE);Le 7 000 est présenté comme chiffre de l'AEE alors qu'il s'agit d'une somme de 2021 faite par un ministre (6 810)
+A072;Le GBD 2021 (State of Global Air 2025) estime 3 659 décès pour les PM2.5 en Belgique;"Millésime du GBD (2021 ici) à vérifier ; incohérence possible avec 2019 dans d'autres sources"
+A097;page actualisée en août 2026;"Date de mise à jour différente de la publication du 30 juillet 2026 ; à vérifier"
+A097;6 500 (+750 NO2) pour l'AEE;Chiffre AEE non couvert par la grille, à vérifier
+A097;~3 900 décès en Belgique en 2022 étaient liés spécifiquement à la combustion de combustibles fossiles (Lancet Countdown);Chiffre précis à vérifier à la source
+A098;Lancet Countdown, données 2022 : 8 700 décès en Belgique attribuables aux PM2.5 liés aux activités humaines, dont 3 900 liés à la combustion de combustibles fossiles;"Chiffre précis à vérifier ; 8 700 PM2.5 paraît élevé par rapport aux autres estimations"
+A098;Selon une publication antérieure de l'AEE portant sur 2022, on comptait ~4 100 décès liés aux PM2.5, ~1 200 au NO2 et ~1 400 à l'ozone;"Valeurs identiques à IRCEL-CELINE 2024 (4 100 PM2.5) ; attribution possiblement erronée"
+A098;la mortalité PM2.5 a diminué de 45 à 72 % depuis 2005 selon les périodes et méthodes retenues;Valeur de 45 % non sourcée
+A105;Ces chiffres, repris par l'agence Belga et la presse en novembre 2024;Chronologie incohérente : les données Sciensano sont décrites ailleurs comme publiées le 30 juillet 2026
+A105;l'AEE estimait déjà à 9 380 les décès attribuables en Belgique pour 2016 avec une méthode antérieure;Chiffre historique à vérifier
+A105;pour 2022, elle estime à 4 100 les décès attribuables aux PM2,5 en Belgique, 1 400 à l'ozone et 1 200 au NO₂;"Valeurs identiques à IRCEL-CELINE 2024 ; attribution à l'AEE 2022 à vérifier"
+A121;Le 23 novembre 2026, l'AEE a publié une mise à jour (données 2024) avec une méthodologie révisée (HRAPIE-2 de l'OMS 2025, population dès 25 ans);Date, nom de la méthode et seuil d'âge précis à vérifier
+A129;6.500 pour l'AEE;Chiffre AEE pour 2019 non couvert par la grille, à vérifier
+A129;L'AEE estime à l'échelle de l'UE que 182.000 décès (PM2.5), 63.000 (O3) et 34.000 (NO2) auraient pu être évités en 2023;Chiffres UE précis à vérifier
+A132;dont cardiopathies ischémiques (1 688), maladies cérébrovasculaires (1 572), BPCO (1 142);Détail par cause non couvert par la grille, à vérifier
+A132;EEA (données 2022) : 4 100 (PM2,5), 1 200 (NO₂), 1 400 (O₃);"Valeurs identiques à IRCEL-CELINE 2024 ; attribution à vérifier"
+A132;un facteur d'écart de 1 à 3 selon les hypothèses;Contradictoire avec « un facteur ~4 » cité plus loin (Afis)
+A141;l'approche « locale » attribue aux PM2.5 8 665 décès en Belgique alors que le Global Burden of Disease en estime 3 659;"Chiffre 8 665 non cohérent avec 12 276 attribué à la même étude dans d'autres sources ; à vérifier"
+A141;Selon le rapport 2023 d'IRCEL-CELINE (méthode différente, référence seuil de 2,5 µg/m³);Seuil de référence à vérifier

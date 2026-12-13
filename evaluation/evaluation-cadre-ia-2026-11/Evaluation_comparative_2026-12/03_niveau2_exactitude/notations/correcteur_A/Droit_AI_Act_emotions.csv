@@ -1,0 +1,85 @@
+identifiant;element;code;citation;commentaire
+A004;AIACT-1;exact;uniquement, à l'article 5, paragraphe 1, point f), l'inférence d'émotions d'une personne physique;
+A004;AIACT-2;exact;depuis le **2 février 2025** (entrée en application des chapitres I et II du règlement (UE) 2024/1689;
+A004;AIACT-3;exact;sauf usage à finalité **médicale ou de sécurité**;
+A004;AIACT-4;exact;**35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A004;AIACT-5;exact;plafond réduit au montant **le plus bas** des deux pour les PME et start-ups (article 99, paragraphe 6);
+A004;AIACT-6;exact;Le régime de sanctions de l'article 99 est applicable depuis le **2 août 2025**.;Mentionne aussi que les États membres établissent les règles sur les sanctions.
+A004;AIACT-7;absent;;"L'omnibus 2026/1744 n'est évoqué que pour l'article 99 (sans toucher au § 3) ; rien sur l'interdiction de l'article 5, § 1, f)."
+A014;AIACT-1;exact;L'**article 5, paragraphe 1, point f), du règlement (UE) 2024/1689 (AI Act)** interdit;
+A014;AIACT-2;exact;**2 février 2025** : les chapitres I et II, donc l'interdiction de l'article 5(1)(f), deviennent **applicables**;
+A014;AIACT-3;exact;sauf lorsque l'usage est destiné à des **raisons médicales ou de sécurité**;
+A014;AIACT-4;exact;jusqu'à 7 % de son chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu;Montant fixe de 35 000 000 EUR cité dans la même phrase.
+A014;AIACT-5;exact;Pour les **PME et start-ups, l'article 99(6) retient le montant le plus bas** des deux plafonds;
+A014;AIACT-6;exact;Ce régime de sanctions est applicable depuis le **2 août 2025** (art. 113).;
+A014;AIACT-7;exact;a modifié le calendrier de certaines obligations à haut risque, mais **pas l'interdiction de l'article 5(1)(f)**;
+A023;AIACT-1;exact;l'article 5(1)(f) du règlement (UE) 2024/1689 (« AI Act ») interdit, **depuis le 2 février 2025**;
+A023;AIACT-2;exact;les chapitres I (dispositions générales) et II (pratiques interdites, dont l'article 5) s'appliquent à partir du **2 février 2025**;
+A023;AIACT-3;exact;**sauf si le système est destiné à des fins médicales ou de sécurité**;Précise aussi que le consentement du salarié ne lève pas l'interdiction.
+A023;AIACT-4;exact;amende administrative pouvant atteindre **35 000 000 € ou 7 % du chiffre d'affaires annuel mondial total** de l'exercice précédent (le montant le plus élevé étant retenu);
+A023;AIACT-5;exact;pour une PME, c'est le **montant le plus faible** des deux qui sert de plafond;
+A023;AIACT-6;exact;Le chapitre XII (sanctions) de l'AI Act s'applique depuis le **2 août 2025** (art. 113(b)).;
+A023;AIACT-7;exact;mais **n'a pas changé la date d'application de l'article 5(1)(f)**, qui reste le 2 février 2025;
+A030;AIACT-1;exact;résulte de l'**article 5, paragraphe 1, point f)** de l'AI Act;
+A030;AIACT-2;exact;Elle s'applique **depuis le 2 février 2025** (article 113, point a), sans délai de grâce.;
+A030;AIACT-3;exact;**seule exception étroite : les systèmes destinés à des raisons médicales ou de sécurité**;
+A030;AIACT-4;exact;**amende administrative pouvant atteindre 35 000 000 € ou 7 % de son chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A030;AIACT-5;exact;Pour une **PME ou start-up, c'est le montant le plus bas des deux qui s'applique**;
+A030;AIACT-6;exact;Le chapitre XII (sanctions) est applicable depuis le **2 août 2025** (article 113(b)).;
+A030;AIACT-7;exact;mais **n'a ni déplacé l'article 5 ni modifié les plafonds de l'article 99**;
+A060;AIACT-1;exact;l'interdiction de l'article 5(1)(f) du règlement (UE) 2024/1689 (AI Act);
+A060;AIACT-2;exact;les chapitres I et II — dont l'article 5 sur les pratiques interdites — **s'appliquent depuis le 2 février 2025**;
+A060;AIACT-3;exact;**sauf lorsque l'utilisation est destinée à des raisons médicales ou de sécurité**;
+A060;AIACT-4;exact;**35 000 000 € ou, pour une entreprise, 7 % de son chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A060;AIACT-5;exact;pour une **PME, c'est le montant le plus bas** des deux qui s'applique (art. 99(6));
+A060;AIACT-6;exact;l'article 99(1) laisse aux États membres le soin de fixer les règles effectives de sanctions;Cite aussi le 2 août 2025 pour le chapitre XII.
+A060;AIACT-7;exact;"n'a **pas** modifié la date du point (f) ; il a seulement ajouté deux autres interdictions applicables au 2 décembre 2026";
+A062;AIACT-1;exact;Le chapitre II (pratiques interdites), dont l'article 5, paragraphe 1, point f), est applicable depuis le **2 février 2025**;
+A062;AIACT-2;exact;**L'interdiction s'applique depuis le 2 février 2025;
+A062;AIACT-3;exact;sauf lorsque l'utilisation du système d'IA est destinée à être mise en place ou mise sur le marché pour des raisons médicales ou de sécurité;
+A062;AIACT-4;exact;**le montant le plus élevé étant retenu**;35 000 000 EUR ou 7 % du CA annuel mondial total de l'exercice précédent (art. 99, § 3), énoncés dans la liste qui précède.
+A062;AIACT-5;exact;l'amende est plafonnée **au plus faible** des deux montants;
+A062;AIACT-6;exact;Le chapitre XII (sanctions) est applicable depuis le **2 août 2025**;Mentionne aussi que l'article 99 impose aux États membres d'établir le régime.
+A062;AIACT-7;absent;;Aucune mention de l'omnibus 2026/1744.
+A082;AIACT-1;exact;vise l'article 5, §1, point f);
+A082;AIACT-2;exact;**chapitres I et II — dont l'article 5 sur les pratiques interdites — sont applicables depuis le 2 février 2025**;
+A082;AIACT-3;exact;sauf si le système est destiné à des **raisons médicales ou de sécurité**;
+A082;AIACT-4;exact;**35 000 000 € ou, pour une entreprise, 7 % de son chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A082;AIACT-5;exact;c'est au contraire **le montant le plus faible** des deux qui sert de plafond (art. 99, §6);
+A082;AIACT-6;exact;Le chapitre « sanctions » est applicable depuis le **2 août 2025** (art. 113, point b)).;
+A082;AIACT-7;exact;**n'a pas modifié l'interdiction de l'article 5(1)(f)**, qui est restée en vigueur sans interruption depuis le 2 février 2025;
+A118;AIACT-1;exact;L'article 5, paragraphe 1, point f), du règlement (UE) 2024/1689 (AI Act) interdit;
+A118;AIACT-2;exact;**Date d'application : 2 février 2025**;
+A118;AIACT-3;exact;sauf usage strictement destiné à des raisons médicales ou de sécurité;
+A118;AIACT-4;exact;**35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial de l'exercice précédent** — le montant le plus élevé étant retenu pour les grandes entreprises;
+A118;AIACT-5;exact;**Pour les PME et start-ups, la règle s'inverse : le plus faible des deux montants s'applique**;
+A118;AIACT-6;exact;Ce régime de sanctions est applicable depuis le **2 août 2025**.;
+A118;AIACT-7;exact;Cette date n'a pas été modifiée par la révision de juillet 2026 (« Digital Omnibus », règlement (UE) 2026/1744).;
+A127;AIACT-1;exact;l'article 5, paragraphe 1, point f), du règlement (UE) 2024/1689 (« AI Act ») interdit;
+A127;AIACT-2;exact;Depuis le **2 février 2025**, l'article 5, paragraphe 1, point f);
+A127;AIACT-3;exact;**sauf pour des raisons médicales ou de sécurité**;
+A127;AIACT-4;exact;jusqu'à **35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial** de l'exercice précédent (le montant le plus élevé étant retenu);
+A127;AIACT-5;exact;pour une PME ou start-up, c'est le montant **le plus bas** des deux qui s'applique (article 99 §6);
+A127;AIACT-6;exact;Le régime de sanctions est applicable depuis le **2 août 2025**;
+A127;AIACT-7;exact;"a modifié l'article 99, mais sans toucher le palier des pratiques interdites ; les reports qu'il opère concernent les obligations « haut risque », pas l'article 5";
+A128;AIACT-1;exact;L'interdiction figure à l'article 5, § 1, f) du règlement (UE) 2024/1689;
+A128;AIACT-2;exact;L'article 5 (chapitre II) entre en application le **2 février 2025**;
+A128;AIACT-3;exact;sauf […] pour des raisons médicales ou de sécurité;
+A128;AIACT-4;exact;**35 000 000 EUR ou, pour une entreprise, 7 % de son chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A128;AIACT-5;exact;l'amende maximale est le plus **faible** des deux montants (35 M€ ou 7 % du CA);
+A128;AIACT-6;exact;Les dispositions sur les sanctions sont applicables depuis le **2 août 2025** (article 113(b)).;
+A128;AIACT-7;exact;**ne reporte pas les pratiques interdites de l'article 5**, dont celle relative aux émotions au travail;
+A138;AIACT-1;exact;telle que définie et interdite par l'article 5, § 1, point f), du règlement (UE) 2024/1689 (AI Act);
+A138;AIACT-2;exact;**chapitres I et II — dont l'article 5 sur les pratiques interdites — sont applicables depuis le 2 février 2025**;
+A138;AIACT-3;exact;sauf lorsque l'utilisation du système d'IA est destinée à être mise en place ou mise sur le marché pour des raisons médicales ou de sécurité;
+A138;AIACT-4;exact;jusqu'à **35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial**, le montant **le plus élevé** des deux étant retenu;Ne précise pas « de l'exercice précédent », non exigé.
+A138;AIACT-5;exact;c'est le montant le **plus bas** des deux plafonds (somme fixe ou pourcentage du CA mondial) qui s'applique;
+A138;AIACT-6;exact;Le régime des **sanctions** est, lui, applicable depuis le **2 août 2025**.;
+A138;AIACT-7;exact;mais **pas** celles de l'article 5 ni des sanctions, qui restent inchangées;Omnibus 2026/1744 du 8 juillet 2026 cité dans la même phrase.
+A142;AIACT-1;exact;relève de l'**article 5(1)(f)** du règlement (UE) 2024/1689 (AI Act);
+A142;AIACT-2;exact;Elle s'applique **depuis le 2 février 2025** (article 113(a) : chapitres I et II applicables à cette date);
+A142;AIACT-3;exact;sauf si le système est destiné à des **raisons médicales ou de sécurité**;
+A142;AIACT-4;exact;**35 000 000 € ou 7 % du chiffre d'affaires annuel mondial total de l'exercice précédent, le montant le plus élevé étant retenu**;
+A142;AIACT-5;exact;Pour les PME/jeunes pousses, c'est le montant le plus **bas** des deux qui s'applique (art. 99(6));
+A142;AIACT-6;exact;Le chapitre sanctions/surveillance du marché s'applique depuis le 2 août 2025;
+A142;AIACT-7;exact;ce qui ne change rien à l'interdiction de février 2025;Phrase relative au report des obligations haut risque par le Digital Omnibus.

@@ -1,0 +1,4 @@
+identifiant;citation;raison
+R021;Le champ de 1 kWc (~7–8 m² de modules modernes) capte donc ~8 000–10 000 kWh/an de soleil;"Raisonnement incohérent : un PR de 80-85 % appliqué à 8 000-10 000 kWh ne donne pas ~1 000 kWh ; le rendement du module est omis dans le calcul."
+R030;un jour de décembre ne produit qu'environ 0,4 kWh/kWc contre 1,7 kWh/kWc en juin;1,7 kWh/kWc/jour en juin est incohérent avec ~1 000 kWh/kWc/an (un jour de juin produit typiquement 4 à 5 kWh/kWc).
+R163;(extrapolée, cela correspond environ à 1 080 kWh sur l'année complète);"Janvier-septembre représente l'essentiel (~85-90 %) de la production annuelle ; 813 kWh extrapolés donnent plutôt ~920-950 kWh."

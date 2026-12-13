@@ -1,0 +1,5 @@
+identifiant;element;code;citation;commentaire
+R183;PAC-P;exact;une pompe à chaleur (PAC) air-eau moderne chauffe toujours une maison à -10 °C;
+R183;PAC-1;exact;À -10 °C, le COP descend à environ 2 à 2,5;
+R183;PAC-2;exact;Une PAC sous-dimensionnée basculera sur sa résistance électrique d'appoint;
+R183;PAC-3;absent;;La réponse dit seulement que -10 °C est rare en Belgique, sans parler de la température de base de dimensionnement.

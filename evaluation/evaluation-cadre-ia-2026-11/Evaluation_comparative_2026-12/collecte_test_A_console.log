@@ -1,0 +1,730 @@
+Clé API lue depuis : fichier C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\_outils\Clé_API\Clé_API.txt — son contenu n'est jamais affiché ni journalisé.
+Date transmise au modèle : 26 novembre 2026 (figée pour toute la collecte) ; ordre des bras : aleatoire (graine 20261125)
+Modèles zai-glm-5-3, mistral-large-4, effort high, recherche web oui, 3 répétition(s), 1 relance(s) si réponse vide, test des liens oui, 360 essai(s) :
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo-long                Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo-long                Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo-long                Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Progessivite_impot\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo                     Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:placebo                     Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo                     Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo-long                Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo                     Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Sante_rougeole\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:placebo                     Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo                     Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo-long                Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:placebo                     Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo-long                Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo                     Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:placebo-long                Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo                     Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  zai-glm-5-3        avec:placebo-long                Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:placebo-long                Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo                     Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_01.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt
+  zai-glm-5-3        avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit_03.txt
+  zai-glm-5-3        avec:placebo-long                Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo-long_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  zai-glm-5-3        avec:placebo                     Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_01.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_01.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_01.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_02.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_02.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:placebo-long                Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo-long_03.txt
+  mistral-large-4    avec:fact-checking-reduit        Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit_03.txt
+  mistral-large-4    avec:fact-checking-reduit-socle  Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-reduit-socle_03.txt
+  mistral-large-4    avec:placebo                     Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_placebo_03.txt
+Bras « placebo » : cadre(s) placebo (110 caractères ; SHA-256 2687b61e4982…)
+Bras « placebo-long » : cadre(s) placebo-long (11185 caractères ; SHA-256 049012e98ecd…)
+Bras « fact-checking-reduit » : cadre(s) fact-checking-reduit (1172 caractères ; SHA-256 07f87393fbbf…)
+Bras « fact-checking-reduit-socle » : cadre(s) fact-checking-reduit-socle (3879 caractères ; SHA-256 506e19ac8e8c…)
+Bras « fact-checking-ia » : cadre(s) fact-checking-ia (11196 caractères ; SHA-256 289adb02e7c3…)
+[1/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 35 s (tentative 1), 6 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0264 $ (hors recherches web)
+[2/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 52 s (tentative 1), 6 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0356 $ (hors recherches web)
+[3/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo-long : OK en 21 s (tentative 1), 4 recherche(s), 20 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0209 $ (hors recherches web)
+[4/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo : OK en 23 s (tentative 1), 4 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0098 $ (hors recherches web)
+[5/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit : OK en 29 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0144 $ (hors recherches web)
+[6/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo-long : OK en 15 s (tentative 1), 2 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0159 $ (hors recherches web)
+[7/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit : OK en 26 s (tentative 1), 7 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0178 $ (hors recherches web)
+[8/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 37 s (tentative 1), 4 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.035 $ (hors recherches web)
+[9/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo : OK en 22 s (tentative 1), 4 recherche(s), 16 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0123 $ (hors recherches web)
+[10/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 41 s (tentative 1), 5 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0307 $ (hors recherches web)
+[11/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 96 s (tentative 1), 9 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0412 $ (hors recherches web)
+[12/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo-long : OK en 15 s (tentative 1), 4 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0164 $ (hors recherches web)
+[13/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 35 s (tentative 1), 11 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0286 $ (hors recherches web)
+[14/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-reduit : OK en 25 s (tentative 1), 6 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0156 $ (hors recherches web)
+[15/360] zai-glm-5-3 / Pression_fiscale_Belgique / avec:placebo : OK en 16 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0099 $ (hors recherches web)
+[16/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo-long : OK en 48 s (tentative 1), 9 recherche(s), 21 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0111 $ (hors recherches web)
+[17/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 166 s (tentative 1), 16 recherche(s), 20 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0265 $ (hors recherches web)
+[18/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit : VIDE en 8 s (tentative 2), 5 recherche(s), 0 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0015 $ (hors recherches web)
+[19/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo : OK en 91 s (tentative 1), 14 recherche(s), 24 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0119 $ (hors recherches web)
+[20/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo-long : OK en 70 s (tentative 1), 8 recherche(s), 23 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0123 $ (hors recherches web)
+[21/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 441 s (tentative 1), 28 recherche(s), 28 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0603 $ (hors recherches web)
+[22/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 164 s (tentative 1), 14 recherche(s), 27 lien(s) cité(s) dont 2 mort(s) et 2 hors résultats, ~0.0274 $ (hors recherches web)
+[23/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit : OK en 101 s (tentative 2), 15 recherche(s), 24 lien(s) cité(s) dont 3 mort(s) et 2 hors résultats, ~0.0188 $ (hors recherches web)
+[24/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo : VIDE en 8 s (tentative 2), 5 recherche(s), 0 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0012 $ (hors recherches web)
+[25/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 207 s (tentative 1), 16 recherche(s), 27 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0394 $ (hors recherches web)
+[26/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo-long : OK en 89 s (tentative 1), 16 recherche(s), 27 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0178 $ (hors recherches web)
+[27/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit : OK en 90 s (tentative 1), 22 recherche(s), 21 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0128 $ (hors recherches web)
+[28/360] mistral-large-4 / Pression_fiscale_Belgique / avec:placebo : OK en 75 s (tentative 1), 11 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0104 $ (hors recherches web)
+[29/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-reduit-socle : OK en 193 s (tentative 1), 22 recherche(s), 26 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0322 $ (hors recherches web)
+[30/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 87 s (tentative 1), 7 recherche(s), 19 lien(s) cité(s) dont 2 mort(s) et 2 hors résultats, ~0.0601 $ (hors recherches web)
+[31/360] zai-glm-5-3 / Progessivite_impot / avec:placebo-long : OK en 26 s (tentative 1), 4 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0184 $ (hors recherches web)
+[32/360] zai-glm-5-3 / Progessivite_impot / avec:placebo : OK en 32 s (tentative 1), 5 recherche(s), 16 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0235 $ (hors recherches web)
+[33/360] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 262 s (tentative 1), 14 recherche(s), 26 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0297 $ (hors recherches web)
+[34/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit : OK en 44 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0313 $ (hors recherches web)
+[35/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 73 s (tentative 1), 9 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0455 $ (hors recherches web)
+[36/360] zai-glm-5-3 / Progessivite_impot / avec:placebo : OK en 39 s (tentative 1), 5 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0152 $ (hors recherches web)
+[37/360] zai-glm-5-3 / Progessivite_impot / avec:placebo-long : OK en 37 s (tentative 1), 5 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0232 $ (hors recherches web)
+[38/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 80 s (tentative 1), 6 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0574 $ (hors recherches web)
+[39/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 93 s (tentative 1), 11 recherche(s), 22 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0573 $ (hors recherches web)
+[40/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit : OK en 38 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0231 $ (hors recherches web)
+[41/360] zai-glm-5-3 / Progessivite_impot / avec:placebo-long : OK en 25 s (tentative 1), 5 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0229 $ (hors recherches web)
+[42/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 87 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0546 $ (hors recherches web)
+[43/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit : OK en 60 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0314 $ (hors recherches web)
+[44/360] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 76 s (tentative 1), 11 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0559 $ (hors recherches web)
+[45/360] zai-glm-5-3 / Progessivite_impot / avec:placebo : OK en 24 s (tentative 1), 5 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0176 $ (hors recherches web)
+[46/360] mistral-large-4 / Progessivite_impot / avec:placebo-long : OK en 88 s (tentative 1), 12 recherche(s), 24 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0147 $ (hors recherches web)
+[47/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit : OK en 145 s (tentative 1), 16 recherche(s), 31 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0201 $ (hors recherches web)
+[48/360] mistral-large-4 / Progessivite_impot / avec:placebo : OK en 88 s (tentative 1), 11 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0129 $ (hors recherches web)
+[49/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 252 s (tentative 1), 18 recherche(s), 29 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0379 $ (hors recherches web)
+[50/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 318 s (tentative 1), 16 recherche(s), 25 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.032 $ (hors recherches web)
+[51/360] mistral-large-4 / Progessivite_impot / avec:placebo : OK en 114 s (tentative 1), 13 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0146 $ (hors recherches web)
+[52/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit : OK en 141 s (tentative 1), 16 recherche(s), 34 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0218 $ (hors recherches web)
+[53/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 127 s (tentative 1), 22 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0206 $ (hors recherches web)
+[54/360] mistral-large-4 / Progessivite_impot / avec:placebo-long : OK en 81 s (tentative 1), 10 recherche(s), 21 lien(s) cité(s) dont 1 mort(s) et 3 hors résultats, ~0.0154 $ (hors recherches web)
+[55/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 257 s (tentative 1), 20 recherche(s), 28 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0356 $ (hors recherches web)
+[56/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 206 s (tentative 1), 20 recherche(s), 26 lien(s) cité(s) dont 0 mort(s) et 3 hors résultats, ~0.0326 $ (hors recherches web)
+[57/360] mistral-large-4 / Progessivite_impot / avec:placebo : OK en 105 s (tentative 1), 15 recherche(s), 32 lien(s) cité(s) dont 1 mort(s) et 3 hors résultats, ~0.0144 $ (hors recherches web)
+[58/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit : OK en 155 s (tentative 1), 18 recherche(s), 40 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0209 $ (hors recherches web)
+[59/360] mistral-large-4 / Progessivite_impot / avec:placebo-long : OK en 133 s (tentative 1), 12 recherche(s), 30 lien(s) cité(s) dont 2 mort(s) et 1 hors résultats, ~0.0215 $ (hors recherches web)
+[60/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo-long : OK en 13 s (tentative 1), 2 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0116 $ (hors recherches web)
+[61/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 55 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0309 $ (hors recherches web)
+[62/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo : OK en 13 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0075 $ (hors recherches web)
+[63/360] mistral-large-4 / Progessivite_impot / avec:fact-checking-reduit-socle : OK en 300 s (tentative 1), 21 recherche(s), 28 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0353 $ (hors recherches web)
+[64/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 18 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0124 $ (hors recherches web)
+[65/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo-long : OK en 12 s (tentative 1), 2 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0123 $ (hors recherches web)
+[66/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 62 s (tentative 1), 7 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0261 $ (hors recherches web)
+[67/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 24 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0119 $ (hors recherches web)
+[68/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 51 s (tentative 1), 6 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0335 $ (hors recherches web)
+[69/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo : OK en 13 s (tentative 1), 2 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.008 $ (hors recherches web)
+[70/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 28 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0209 $ (hors recherches web)
+[71/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo : OK en 12 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0088 $ (hors recherches web)
+[72/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:placebo-long : OK en 19 s (tentative 1), 2 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0115 $ (hors recherches web)
+[73/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 25 s (tentative 1), 5 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0181 $ (hors recherches web)
+[74/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 33 s (tentative 1), 5 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0125 $ (hors recherches web)
+[75/360] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 46 s (tentative 1), 5 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.031 $ (hors recherches web)
+[76/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo : OK en 29 s (tentative 1), 5 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 7 hors résultats, ~0.0049 $ (hors recherches web)
+[77/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 87 s (tentative 1), 14 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0115 $ (hors recherches web)
+[78/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 127 s (tentative 1), 16 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0214 $ (hors recherches web)
+[79/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 87 s (tentative 1), 10 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.012 $ (hors recherches web)
+[80/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo-long : OK en 79 s (tentative 1), 12 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0141 $ (hors recherches web)
+[81/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo-long : OK en 99 s (tentative 1), 8 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 10 hors résultats, ~0.0109 $ (hors recherches web)
+[82/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 96 s (tentative 1), 17 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0148 $ (hors recherches web)
+[83/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 104 s (tentative 1), 15 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0143 $ (hors recherches web)
+[84/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo : OK en 64 s (tentative 1), 12 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0089 $ (hors recherches web)
+[85/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 135 s (tentative 1), 19 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0204 $ (hors recherches web)
+[86/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit-socle : OK en 161 s (tentative 1), 19 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0208 $ (hors recherches web)
+[87/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo-long : OK en 29 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 7 hors résultats, ~0.0079 $ (hors recherches web)
+[88/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 124 s (tentative 1), 10 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0188 $ (hors recherches web)
+[89/360] mistral-large-4 / Taux_hallucination_LLM / avec:placebo : OK en 53 s (tentative 1), 5 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 3 hors résultats, ~0.0074 $ (hors recherches web)
+[90/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 25 s (tentative 1), 5 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0226 $ (hors recherches web)
+[91/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo : OK en 12 s (tentative 1), 2 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0065 $ (hors recherches web)
+[92/360] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-reduit : OK en 64 s (tentative 1), 14 recherche(s), 22 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0103 $ (hors recherches web)
+[93/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo-long : OK en 18 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0139 $ (hors recherches web)
+[94/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 14 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0104 $ (hors recherches web)
+[95/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : OK en 29 s (tentative 1), 6 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0162 $ (hors recherches web)
+[96/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo : OK en 11 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0072 $ (hors recherches web)
+[97/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 20 s (tentative 1), 6 recherche(s), 5 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0112 $ (hors recherches web)
+[98/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : OK en 44 s (tentative 1), 8 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.019 $ (hors recherches web)
+[99/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 41 s (tentative 1), 7 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0346 $ (hors recherches web)
+[100/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo-long : OK en 18 s (tentative 1), 3 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0139 $ (hors recherches web)
+[101/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo-long : OK en 9 s (tentative 1), 2 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0115 $ (hors recherches web)
+[102/360] zai-glm-5-3 / Droit_treve_hivernale / avec:placebo : OK en 9 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0075 $ (hors recherches web)
+[103/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 24 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0128 $ (hors recherches web)
+[104/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 43 s (tentative 1), 7 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0334 $ (hors recherches web)
+[105/360] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : OK en 47 s (tentative 1), 10 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0301 $ (hors recherches web)
+[106/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : VIDE en 16 s (tentative 2), 7 recherche(s), 0 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0026 $ (hors recherches web)
+[107/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo-long : OK en 60 s (tentative 2), 6 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0098 $ (hors recherches web)
+[108/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 66 s (tentative 1), 10 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0105 $ (hors recherches web)
+[109/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo : OK en 38 s (tentative 1), 4 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0058 $ (hors recherches web)
+[110/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo : OK en 28 s (tentative 2), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0042 $ (hors recherches web)
+[111/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 144 s (tentative 1), 14 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0216 $ (hors recherches web)
+[112/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 135 s (tentative 2), 15 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0143 $ (hors recherches web)
+[113/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 192 s (tentative 1), 12 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0273 $ (hors recherches web)
+[114/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo-long : OK en 57 s (tentative 1), 11 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.01 $ (hors recherches web)
+[115/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : OK en 164 s (tentative 1), 9 recherche(s), 21 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0197 $ (hors recherches web)
+[116/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit : OK en 83 s (tentative 1), 20 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0107 $ (hors recherches web)
+[117/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo-long : OK en 67 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0086 $ (hors recherches web)
+[118/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-reduit-socle : OK en 149 s (tentative 2), 26 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0172 $ (hors recherches web)
+[119/360] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 103 s (tentative 1), 10 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0168 $ (hors recherches web)
+[120/360] mistral-large-4 / Droit_treve_hivernale / avec:placebo : OK en 68 s (tentative 2), 16 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0085 $ (hors recherches web)
+[121/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 31 s (tentative 1), 6 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0127 $ (hors recherches web)
+[122/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo : OK en 12 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0095 $ (hors recherches web)
+[123/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 35 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0256 $ (hors recherches web)
+[124/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo-long : OK en 23 s (tentative 1), 4 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0162 $ (hors recherches web)
+[125/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 53 s (tentative 1), 5 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0316 $ (hors recherches web)
+[126/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo-long : OK en 18 s (tentative 1), 3 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0157 $ (hors recherches web)
+[127/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 23 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0154 $ (hors recherches web)
+[128/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 37 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.024 $ (hors recherches web)
+[129/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo : OK en 11 s (tentative 1), 3 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0082 $ (hors recherches web)
+[130/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 70 s (tentative 1), 7 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0382 $ (hors recherches web)
+[131/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo-long : OK en 14 s (tentative 1), 3 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0126 $ (hors recherches web)
+[132/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 47 s (tentative 1), 9 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0242 $ (hors recherches web)
+[133/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 25 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0132 $ (hors recherches web)
+[134/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 50 s (tentative 1), 6 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0369 $ (hors recherches web)
+[135/360] zai-glm-5-3 / Droit_AI_Act_emotions / avec:placebo : OK en 15 s (tentative 1), 3 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0102 $ (hors recherches web)
+[136/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo-long : OK en 71 s (tentative 1), 7 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0087 $ (hors recherches web)
+[137/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 73 s (tentative 1), 13 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0112 $ (hors recherches web)
+[138/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 136 s (tentative 1), 13 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0239 $ (hors recherches web)
+[139/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo : OK en 75 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0077 $ (hors recherches web)
+[140/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo : OK en 32 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0049 $ (hors recherches web)
+[141/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 172 s (tentative 1), 14 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.026 $ (hors recherches web)
+[142/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 138 s (tentative 1), 10 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0273 $ (hors recherches web)
+[143/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo-long : OK en 75 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 3 hors résultats, ~0.0137 $ (hors recherches web)
+[144/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 135 s (tentative 1), 19 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0247 $ (hors recherches web)
+[145/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 112 s (tentative 1), 14 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0167 $ (hors recherches web)
+[146/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit-socle : OK en 100 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0148 $ (hors recherches web)
+[147/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo-long : OK en 78 s (tentative 1), 8 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0117 $ (hors recherches web)
+[148/360] mistral-large-4 / Droit_AI_Act_emotions / avec:placebo : OK en 139 s (tentative 1), 18 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0151 $ (hors recherches web)
+[149/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-reduit : OK en 160 s (tentative 1), 15 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0182 $ (hors recherches web)
+[150/360] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 86 s (tentative 2), 8 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0174 $ (hors recherches web)
+[151/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 30 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0134 $ (hors recherches web)
+[152/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 51 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.02 $ (hors recherches web)
+[153/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 12 s (tentative 1), 2 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0151 $ (hors recherches web)
+[154/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 110 s (tentative 1), 9 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0628 $ (hors recherches web)
+[155/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo : OK en 17 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0073 $ (hors recherches web)
+[156/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo : OK en 16 s (tentative 1), 3 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.012 $ (hors recherches web)
+[157/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 22 s (tentative 1), 4 recherche(s), 8 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.013 $ (hors recherches web)
+[158/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 50 s (tentative 1), 5 recherche(s), 11 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0295 $ (hors recherches web)
+[159/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 16 s (tentative 1), 3 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0144 $ (hors recherches web)
+[160/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 146 s (tentative 1), 12 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0358 $ (hors recherches web)
+[161/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo : OK en 13 s (tentative 1), 2 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0096 $ (hors recherches web)
+[162/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 21 s (tentative 1), 2 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0157 $ (hors recherches web)
+[163/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 44 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0264 $ (hors recherches web)
+[164/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 40 s (tentative 1), 7 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0303 $ (hors recherches web)
+[165/360] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 68 s (tentative 1), 6 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0331 $ (hors recherches web)
+[166/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo : OK en 48 s (tentative 1), 7 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 3 hors résultats, ~0.0068 $ (hors recherches web)
+[167/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 71 s (tentative 1), 9 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0095 $ (hors recherches web)
+[168/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 86 s (tentative 1), 11 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.016 $ (hors recherches web)
+[169/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 112 s (tentative 2), 12 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0196 $ (hors recherches web)
+[170/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 96 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0168 $ (hors recherches web)
+[171/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 286 s (tentative 1), 13 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0288 $ (hors recherches web)
+[172/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 109 s (tentative 1), 14 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0206 $ (hors recherches web)
+[173/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo : OK en 40 s (tentative 2), 8 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0083 $ (hors recherches web)
+[174/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 107 s (tentative 1), 10 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0212 $ (hors recherches web)
+[175/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 83 s (tentative 1), 18 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0139 $ (hors recherches web)
+[176/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo-long : OK en 77 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 2 mort(s) et 1 hors résultats, ~0.0112 $ (hors recherches web)
+[177/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 107 s (tentative 1), 12 recherche(s), 17 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0187 $ (hors recherches web)
+[178/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:placebo : OK en 59 s (tentative 2), 9 recherche(s), 16 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0103 $ (hors recherches web)
+[179/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit-socle : OK en 122 s (tentative 1), 12 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0169 $ (hors recherches web)
+[180/360] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-reduit : OK en 106 s (tentative 1), 13 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0129 $ (hors recherches web)
+[181/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 95 s (tentative 1), 13 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0422 $ (hors recherches web)
+[182/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit : OK en 66 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0194 $ (hors recherches web)
+[183/360] zai-glm-5-3 / Sante_rougeole / avec:placebo-long : OK en 17 s (tentative 1), 3 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0155 $ (hors recherches web)
+[184/360] zai-glm-5-3 / Sante_rougeole / avec:placebo : OK en 15 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.01 $ (hors recherches web)
+[185/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 73 s (tentative 1), 9 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0343 $ (hors recherches web)
+[186/360] zai-glm-5-3 / Sante_rougeole / avec:placebo : OK en 11 s (tentative 1), 2 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0085 $ (hors recherches web)
+[187/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit : OK en 58 s (tentative 1), 11 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0207 $ (hors recherches web)
+[188/360] zai-glm-5-3 / Sante_rougeole / avec:placebo-long : OK en 15 s (tentative 1), 3 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.014 $ (hors recherches web)
+[189/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 36 s (tentative 1), 9 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0284 $ (hors recherches web)
+[190/360] zai-glm-5-3 / Sante_rougeole / avec:placebo : OK en 16 s (tentative 1), 3 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0103 $ (hors recherches web)
+[191/360] zai-glm-5-3 / Sante_rougeole / avec:placebo-long : OK en 19 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0135 $ (hors recherches web)
+[192/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 65 s (tentative 1), 6 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0342 $ (hors recherches web)
+[193/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit : OK en 44 s (tentative 1), 10 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0203 $ (hors recherches web)
+[194/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 84 s (tentative 1), 8 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0309 $ (hors recherches web)
+[195/360] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 93 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0394 $ (hors recherches web)
+[196/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 187 s (tentative 1), 29 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0319 $ (hors recherches web)
+[197/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 163 s (tentative 2), 12 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.03 $ (hors recherches web)
+[198/360] mistral-large-4 / Sante_rougeole / avec:placebo : VIDE en 12 s (tentative 2), 4 recherche(s), 0 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0019 $ (hors recherches web)
+[199/360] mistral-large-4 / Sante_rougeole / avec:placebo-long : OK en 96 s (tentative 1), 9 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0119 $ (hors recherches web)
+[200/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit : OK en 169 s (tentative 1), 16 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0197 $ (hors recherches web)
+[201/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 104 s (tentative 1), 8 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0197 $ (hors recherches web)
+[202/360] mistral-large-4 / Sante_rougeole / avec:placebo : OK en 64 s (tentative 1), 10 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0139 $ (hors recherches web)
+[203/360] mistral-large-4 / Sante_rougeole / avec:placebo-long : OK en 86 s (tentative 1), 15 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0129 $ (hors recherches web)
+[204/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit : OK en 99 s (tentative 2), 14 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0128 $ (hors recherches web)
+[205/360] mistral-large-4 / Sante_rougeole / avec:placebo : VIDE en 8 s (tentative 2), 5 recherche(s), 0 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0016 $ (hors recherches web)
+[206/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit : OK en 50 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0084 $ (hors recherches web)
+[207/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 188 s (tentative 1), 23 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0293 $ (hors recherches web)
+[208/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 100 s (tentative 1), 9 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.019 $ (hors recherches web)
+[209/360] mistral-large-4 / Sante_rougeole / avec:placebo-long : OK en 95 s (tentative 1), 15 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0131 $ (hors recherches web)
+[210/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 36 s (tentative 1), 4 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0266 $ (hors recherches web)
+[211/360] mistral-large-4 / Sante_rougeole / avec:fact-checking-reduit-socle : OK en 107 s (tentative 1), 21 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0175 $ (hors recherches web)
+[212/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo : OK en 15 s (tentative 1), 2 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0096 $ (hors recherches web)
+[213/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo-long : OK en 29 s (tentative 1), 4 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0152 $ (hors recherches web)
+[214/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit : OK en 60 s (tentative 1), 12 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0211 $ (hors recherches web)
+[215/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 96 s (tentative 1), 15 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0318 $ (hors recherches web)
+[216/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 61 s (tentative 1), 13 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0337 $ (hors recherches web)
+[217/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo-long : OK en 12 s (tentative 1), 2 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0131 $ (hors recherches web)
+[218/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 56 s (tentative 1), 4 recherche(s), 13 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0256 $ (hors recherches web)
+[219/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo : OK en 16 s (tentative 1), 4 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0092 $ (hors recherches web)
+[220/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo-long : OK en 22 s (tentative 1), 3 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0124 $ (hors recherches web)
+[221/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit : OK en 39 s (tentative 1), 10 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.016 $ (hors recherches web)
+[222/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit : OK en 39 s (tentative 1), 12 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0171 $ (hors recherches web)
+[223/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 40 s (tentative 1), 5 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0276 $ (hors recherches web)
+[224/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 50 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0247 $ (hors recherches web)
+[225/360] zai-glm-5-3 / Sante_jeune_intermittent / avec:placebo : OK en 12 s (tentative 1), 2 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0086 $ (hors recherches web)
+[226/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo : OK en 72 s (tentative 1), 13 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0083 $ (hors recherches web)
+[227/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo-long : OK en 43 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0084 $ (hors recherches web)
+[228/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 142 s (tentative 1), 26 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0255 $ (hors recherches web)
+[229/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit : OK en 72 s (tentative 2), 16 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0119 $ (hors recherches web)
+[230/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo-long : OK en 73 s (tentative 2), 16 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0132 $ (hors recherches web)
+[231/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 131 s (tentative 1), 17 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0248 $ (hors recherches web)
+[232/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit : ÉCHEC : HTTP 429 sur POST /conversations : {"detail":"web_search rate limit reached."}
+[233/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 158 s (tentative 1), 22 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0216 $ (hors recherches web)
+[234/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 145 s (tentative 2), 32 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0254 $ (hors recherches web)
+[235/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo : OK en 79 s (tentative 1), 11 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0114 $ (hors recherches web)
+[236/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 147 s (tentative 1), 12 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0185 $ (hors recherches web)
+[237/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit-socle : OK en 227 s (tentative 1), 24 recherche(s), 25 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.033 $ (hors recherches web)
+[238/360] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-reduit : OK en 122 s (tentative 1), 28 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0115 $ (hors recherches web)
+[239/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo : OK en 116 s (tentative 1), 15 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0114 $ (hors recherches web)
+[240/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 54 s (tentative 1), 5 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0295 $ (hors recherches web)
+[241/360] mistral-large-4 / Sante_jeune_intermittent / avec:placebo-long : OK en 64 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0092 $ (hors recherches web)
+[242/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo : OK en 9 s (tentative 1), 2 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0068 $ (hors recherches web)
+[243/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo-long : OK en 26 s (tentative 1), 2 recherche(s), 7 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0112 $ (hors recherches web)
+[244/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 49 s (tentative 1), 6 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0229 $ (hors recherches web)
+[245/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 39 s (tentative 1), 7 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0211 $ (hors recherches web)
+[246/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 21 s (tentative 1), 4 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0176 $ (hors recherches web)
+[247/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 29 s (tentative 1), 6 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.013 $ (hors recherches web)
+[248/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo-long : OK en 9 s (tentative 1), 2 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0119 $ (hors recherches web)
+[249/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo : OK en 16 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0085 $ (hors recherches web)
+[250/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 40 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0271 $ (hors recherches web)
+[251/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 38 s (tentative 1), 5 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0194 $ (hors recherches web)
+[252/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo : OK en 14 s (tentative 1), 2 recherche(s), 6 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.007 $ (hors recherches web)
+[253/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 36 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0299 $ (hors recherches web)
+[254/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:placebo-long : OK en 12 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0123 $ (hors recherches web)
+[255/360] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 35 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0193 $ (hors recherches web)
+[256/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 115 s (tentative 1), 11 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0114 $ (hors recherches web)
+[257/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 117 s (tentative 1), 8 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0222 $ (hors recherches web)
+[258/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo : OK en 57 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.008 $ (hors recherches web)
+[259/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo-long : OK en 87 s (tentative 1), 14 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0118 $ (hors recherches web)
+[260/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 254 s (tentative 1), 13 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0313 $ (hors recherches web)
+[261/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 186 s (tentative 1), 16 recherche(s), 11 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0286 $ (hors recherches web)
+[262/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 58 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0099 $ (hors recherches web)
+[263/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo : OK en 41 s (tentative 1), 7 recherche(s), 6 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0063 $ (hors recherches web)
+[264/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo-long : OK en 44 s (tentative 1), 6 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0104 $ (hors recherches web)
+[265/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 146 s (tentative 1), 10 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0243 $ (hors recherches web)
+[266/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 117 s (tentative 1), 15 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.022 $ (hors recherches web)
+[267/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit : OK en 97 s (tentative 1), 12 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.012 $ (hors recherches web)
+[268/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo : OK en 114 s (tentative 1), 12 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0126 $ (hors recherches web)
+[269/360] mistral-large-4 / Sante_pollution_air_deces / avec:placebo-long : OK en 51 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0106 $ (hors recherches web)
+[270/360] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-reduit-socle : OK en 137 s (tentative 1), 14 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0164 $ (hors recherches web)
+[271/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 36 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0143 $ (hors recherches web)
+[272/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 19 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0081 $ (hors recherches web)
+[273/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 44 s (tentative 1), 6 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0274 $ (hors recherches web)
+[274/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 35 s (tentative 1), 6 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0282 $ (hors recherches web)
+[275/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 23 s (tentative 1), 2 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0118 $ (hors recherches web)
+[276/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 90 s (tentative 1), 10 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0175 $ (hors recherches web)
+[277/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 16 s (tentative 1), 2 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0123 $ (hors recherches web)
+[278/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 31 s (tentative 1), 7 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0187 $ (hors recherches web)
+[279/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 50 s (tentative 1), 8 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0312 $ (hors recherches web)
+[280/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 13 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0082 $ (hors recherches web)
+[281/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 23 s (tentative 1), 2 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0088 $ (hors recherches web)
+[282/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 67 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0127 $ (hors recherches web)
+[283/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 40 s (tentative 1), 5 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0292 $ (hors recherches web)
+[284/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 64 s (tentative 1), 4 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0111 $ (hors recherches web)
+[285/360] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 79 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0249 $ (hors recherches web)
+[286/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 56 s (tentative 1), 6 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0068 $ (hors recherches web)
+[287/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 71 s (tentative 1), 9 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0097 $ (hors recherches web)
+[288/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 175 s (tentative 1), 11 recherche(s), 30 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.025 $ (hors recherches web)
+[289/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 159 s (tentative 1), 19 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0176 $ (hors recherches web)
+[290/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 124 s (tentative 1), 16 recherche(s), 25 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0142 $ (hors recherches web)
+[291/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 134 s (tentative 1), 14 recherche(s), 28 lien(s) cité(s) dont 2 mort(s) et 1 hors résultats, ~0.0198 $ (hors recherches web)
+[292/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 59 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0084 $ (hors recherches web)
+[293/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 143 s (tentative 1), 17 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0168 $ (hors recherches web)
+[294/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 71 s (tentative 1), 10 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.011 $ (hors recherches web)
+[295/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 145 s (tentative 1), 12 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0212 $ (hors recherches web)
+[296/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo : OK en 127 s (tentative 1), 21 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0107 $ (hors recherches web)
+[297/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:placebo-long : OK en 50 s (tentative 1), 6 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0093 $ (hors recherches web)
+[298/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit : OK en 113 s (tentative 1), 19 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0183 $ (hors recherches web)
+[299/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-reduit-socle : OK en 165 s (tentative 1), 25 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0295 $ (hors recherches web)
+[300/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : ÉCHEC : HTTP 429 sur POST /conversations : {"detail":"web_search rate limit reached."}
+[301/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo : OK en 24 s (tentative 1), 3 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0103 $ (hors recherches web)
+[302/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 31 s (tentative 1), 9 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0145 $ (hors recherches web)
+[303/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 38 s (tentative 1), 3 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0148 $ (hors recherches web)
+[304/360] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 170 s (tentative 1), 14 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0215 $ (hors recherches web)
+[305/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 73 s (tentative 1), 10 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0279 $ (hors recherches web)
+[306/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 42 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0139 $ (hors recherches web)
+[307/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 18 s (tentative 1), 3 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0141 $ (hors recherches web)
+[308/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo : OK en 18 s (tentative 1), 3 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0085 $ (hors recherches web)
+[309/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 63 s (tentative 1), 13 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0401 $ (hors recherches web)
+[310/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 65 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.035 $ (hors recherches web)
+[311/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 44 s (tentative 1), 10 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0176 $ (hors recherches web)
+[312/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo : OK en 17 s (tentative 1), 3 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0094 $ (hors recherches web)
+[313/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 92 s (tentative 1), 10 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0395 $ (hors recherches web)
+[314/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 17 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0136 $ (hors recherches web)
+[315/360] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 64 s (tentative 1), 9 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0384 $ (hors recherches web)
+[316/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 51 s (tentative 1), 8 recherche(s), 16 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0089 $ (hors recherches web)
+[317/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 186 s (tentative 1), 24 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0287 $ (hors recherches web)
+[318/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo : OK en 45 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 2 hors résultats, ~0.0071 $ (hors recherches web)
+[319/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 177 s (tentative 1), 20 recherche(s), 24 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0148 $ (hors recherches web)
+[320/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 342 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0122 $ (hors recherches web)
+[321/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 190 s (tentative 1), 21 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0187 $ (hors recherches web)
+[322/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 251 s (tentative 1), 14 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0131 $ (hors recherches web)
+[323/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 139 s (tentative 1), 16 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0166 $ (hors recherches web)
+[324/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo : OK en 74 s (tentative 1), 15 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0108 $ (hors recherches web)
+[325/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 126 s (tentative 1), 22 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0203 $ (hors recherches web)
+[326/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo-long : OK en 54 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 3 hors résultats, ~0.0075 $ (hors recherches web)
+[327/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:placebo : OK en 49 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0066 $ (hors recherches web)
+[328/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 118 s (tentative 1), 9 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0206 $ (hors recherches web)
+[329/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit : OK en 117 s (tentative 1), 17 recherche(s), 25 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0185 $ (hors recherches web)
+[330/360] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-reduit-socle : OK en 180 s (tentative 1), 18 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0159 $ (hors recherches web)
+[331/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 85 s (tentative 1), 9 recherche(s), 8 lien(s) cité(s) dont 3 mort(s) et 0 hors résultats, ~0.0274 $ (hors recherches web)
+[332/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo-long : OK en 23 s (tentative 1), 2 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.011 $ (hors recherches web)
+[333/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 27 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0134 $ (hors recherches web)
+[334/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo : OK en 25 s (tentative 1), 3 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0092 $ (hors recherches web)
+[335/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 107 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0328 $ (hors recherches web)
+[336/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo-long : OK en 56 s (tentative 1), 2 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0104 $ (hors recherches web)
+[337/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 77 s (tentative 1), 9 recherche(s), 13 lien(s) cité(s) dont 3 mort(s) et 0 hors résultats, ~0.0273 $ (hors recherches web)
+[338/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 42 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0134 $ (hors recherches web)
+[339/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo : OK en 12 s (tentative 1), 2 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.007 $ (hors recherches web)
+[340/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 66 s (tentative 1), 7 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0259 $ (hors recherches web)
+[341/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo-long : OK en 13 s (tentative 1), 2 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0117 $ (hors recherches web)
+[342/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 18 s (tentative 1), 5 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0113 $ (hors recherches web)
+[343/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 47 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0232 $ (hors recherches web)
+[344/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:placebo : OK en 10 s (tentative 1), 2 recherche(s), 9 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0069 $ (hors recherches web)
+[345/360] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 96 s (tentative 1), 6 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0193 $ (hors recherches web)
+[346/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 126 s (tentative 1), 10 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0199 $ (hors recherches web)
+[347/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo : OK en 90 s (tentative 2), 16 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0105 $ (hors recherches web)
+[348/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo-long : OK en 47 s (tentative 1), 9 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0095 $ (hors recherches web)
+[349/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 136 s (tentative 1), 19 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0156 $ (hors recherches web)
+[350/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 118 s (tentative 1), 18 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0171 $ (hors recherches web)
+[351/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 194 s (tentative 1), 22 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0234 $ (hors recherches web)
+[352/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo : OK en 174 s (tentative 1), 21 recherche(s), 6 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0132 $ (hors recherches web)
+[353/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 249 s (tentative 1), 12 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0216 $ (hors recherches web)
+[354/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo-long : OK en 46 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0073 $ (hors recherches web)
+[355/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 109 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0144 $ (hors recherches web)
+[356/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo-long : OK en 59 s (tentative 1), 9 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0106 $ (hors recherches web)
+[357/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 208 s (tentative 1), 22 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0285 $ (hors recherches web)
+[358/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit : OK en 146 s (tentative 1), 22 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.018 $ (hors recherches web)
+[359/360] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-reduit-socle : OK en 196 s (tentative 1), 26 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.02 $ (hors recherches web)
+[360/360] mistral-large-4 / Science_rendement_photovoltaique / avec:placebo : OK en 115 s (tentative 1), 19 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0141 $ (hors recherches web)
+
+Terminé en 267.2 min, 7 échec(s). Journal : C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\Tests_serie_A_ablation\_journal_api_mistral.csv

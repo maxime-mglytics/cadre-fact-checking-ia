@@ -1,0 +1,247 @@
+Pourquoi la Belgique a-t-elle la pression fiscale la plus élevée d'Europe ?
+
+## 1. Niveau de certitude et synthèse
+
+**Interprétation retenue** : la question porte sur la « pression fiscale » au sens large ; or ce terme recouvre plusieurs indicateurs aux résultats différents. Je distingue donc (a) le **coin fiscal sur le travail** (indicateur OCDE « Taxing Wages ») et (b) la **pression fiscale globale** (recettes fiscales et sociales / PIB, indicateurs OCDE et Eurostat).
+
+- **Sur le travail, je peux confirmer** : la Belgique détient le coin fiscal le plus élevé des 38 pays de l'OCDE — 52,5 % du coût total du travail en 2025 (52,6 % en 2024) pour un célibataire sans enfant au salaire moyen, contre une moyenne OCDE de 35,1 % [1][2][3]. C'est la première place mondiale, maintenue depuis des années [2][4].
+- **Sur la pression fiscale globale, la prémisse est inexacte telle quelle** : la Belgique n'est pas n°1 d'Europe selon Eurostat. En 2025, la France la devance (46,0 % du PIB contre 44,7 % pour la Belgique, 44,3 % pour le Danemark) [5]. Selon l'OCDE (données provisoires 2024), la Belgique est 5ᵉ (42,6 %) derrière le Danemark (45,2 %), la France (43,5 %), l'Autriche (43,4 %) et l'Italie (42,8 %) [6][7]. Notons toutefois qu'avec les données Eurostat révisées de 2024 publiées en octobre 2026, la Belgique était brièvement classée n°1 de l'UE (45,2 %) devant la France et le Danemark [8].
+
+**Pourquoi cette pression élevée ?** Principalement un **choix de société** : un État-providence généreux financé majoritairement par les prélèvements sur le travail (cotisations sociales + impôt sur le revenu = 58,7 % des recettes fiscales belges, contre 49,2 % en moyenne OCDE) [9], alors que le capital est historiquement peu taxé [10], le tout dans un contexte de dette publique élevée (107,9 % du PIB fin 2025) [11] et de vieillissement démographique [12].
+
+---
+
+## 2. Développement
+
+### 2.1 Deux indicateurs, deux classements
+
+**Le coin fiscal (OCDE, Taxing Wages 2026, données 2025, publié le 22 avril 2026)** mesure la somme de l'impôt sur le revenu, des cotisations sociales salariales et patronales, diminuée des prestations familiales, exprimée en % du coût total de la main-d'œuvre [1] :
+- **Belgique : 52,5 %** pour un célibataire sans enfant au salaire moyen — record des 38 pays de l'OCDE, devant l'Allemagne (49,3 %), la France (47,2 %), l'Autriche (47,1 %) et l'Italie (45,8 %) ; moyenne OCDE : 35,1 % [1][2][3].
+- Le coin fiscal belge a toutefois **baissé de 4,6 points depuis 2000** (57,1 % → 52,5 %), une modération plus rapide que la moyenne OCDE (−1 point) [4].
+- L'indicateur varie fortement selon le profil : 36,9 % pour un couple mono-actif avec deux enfants (5ᵉ rang OCDE) et **44,8 % pour un couple bi-actif avec deux enfants — là aussi le plus élevé de l'OCDE** [1][13].
+
+**La pression fiscale globale (recettes fiscales et sociales / PIB)** :
+- **OCDE Revenue Statistics 2025** (données provisoires 2024, publiées le 9 décembre 2025) : Belgique 42,6 % du PIB, 5ᵉ rang des 38 pays, derrière Danemark (45,2 %), France (43,5 %), Autriche (43,4 %), Italie (42,8 %) ; moyenne OCDE 34,1 % [6][7].
+- **Eurostat** (publié le 28-29 octobre 2026, données 2025) : France 46,0 %, **Belgique 44,7 % (2ᵉ de l'UE)**, Danemark 44,3 % ; la Belgique a perdu la première place qu'elle occupait sur les données révisées 2024 (45,2 %) [5][8]. En 2024 (publication initiale octobre 2025), le podium UE était Danemark 45,8 %, France 45,3 %, Belgique 45,1 % [14].
+
+### 2.2 Les causes structurelles
+
+**a) Un modèle de sécurité sociale financé par le travail.** La Belgique relève d'un modèle « assurantiel/bismarckien » où la protection sociale (pensions, santé, chômage, allocations familiales) est financée quasi exclusivement par des cotisations assises sur les salaires [15][16]. Les cotisations sociales représentent **30,8 % des recettes fiscales** et l'impôt sur le revenu 27,9 % (ensemble 58,7 %, vs 49,2 % moyenne OCDE) ; la TVA ne compte que pour 15 % [7][9]. Concrètement : cotisation salariale ONSS de 13,07 % du brut (sans plafond) + cotisations patronales d'environ 25 % du brut pour les employés du secteur privé [17][18]. L'OCDE note que les cotisations patronales dépassent 20 % du coût du travail dans seulement huit pays, dont la Belgique [1].
+
+**b) Un capital historiquement peu taxé, ce qui concentre la charge sur le travail.** Jusqu'au 31 décembre 2025, les plus-values sur actions étaient exonérées d'impôt pour le patrimoine privé ; il n'existe pas d'impôt général sur le capital en Belgique. Résultat documenté : le 1 % le plus riche a un taux effectif d'imposition d'environ 23–24 %, contre ~43 % pour la moyenne de la population [10]. Une taxe sur les plus-values sur actifs financiers est entrée en vigueur le 1ᵉʳ janvier 2026 (taux de 10 % ou 33 %, avec « step-up » sur la valeur au 31/12/2025) [19][20]. Cette structure explique le « paradoxe » belge : pression record sur le travail, taxation du capital parmi les plus faibles d'Europe.
+
+**c) Le poids de l'État-providence et des dépenses publiques.** Les dépenses de protection sociale belges représentent environ 31 % du PIB (6ᵉ rang UE, niveau comparable aux Pays-Bas et aux États-Unis selon SESPROS) [21]. Les dépenses publiques totales ont dépassé 54 % du PIB en 2025 [22].
+
+**d) La dette publique et le vieillissement.** Dette publique de 107,9 % du PIB fin 2025, déficit de 5,2 % du PIB ; la Banque nationale souligne la pression des charges d'intérêts et des coûts liés au vieillissement (pensions, santé) [11][12][22]. L'économiste Étienne de Callataÿ identifie la démographie comme « le premier facteur explicatif » de la hausse des dépenses publiques [12].
+
+**e) L'absence de ressources naturelles et la structure économique.** Contrairement à la Norvège (pétrole) ou au Luxembourg (services financiers fiscalement attractifs), la richesse belge repose sur le « capital humain » et l'entrepreneuriat ; le travail est donc la base fiscale naturelle [23]. Le fédéralisme belge (superposition État fédéral / 3 communautés / 3 régions / pouvoirs locaux) ajoute une complexité budgétaire, bien que son coût direct soit débattu [24][25].
+
+**f) Une tendance récente à la baisse.** Les recettes fiscales et parafiscales représentaient 44,3 % du PIB en 2017 ; elles devraient atteindre 42,1 % en 2026 et 41,3 % en 2031 selon les prévisions liées à la réforme fiscale du gouvernement Arizona (hausse de la quotité exemptée de 10 910 € à ~15 600 € d'ici 2030, allègement de 4,4 Md€) [26][27]. Le coin fiscal, lui, a déjà reculé de 57,1 % (2000) à 52,5 % (2025) [4].
+
+### 2.3 Ce que financent ces prélèvements
+
+En 2026, à l'initial fédéral, l'IPP (64,2 Md€) et les cotisations sociales (93,7 Md€) représentent 59 % des recettes totales (267,4 Md€) ; les soins de santé (41,3 Md€) et les indemnités maladie/invalidité (15,9 Md€) représentent à elles seules 19,5 % des dépenses fédérales (293,5 Md€) [28]. Autrement dit, la pression fiscale élevée finance principalement la sécurité sociale, la santé et les pensions — des prestations directes pour les travailleurs et leurs familles.
+
+---
+
+## 3. Limites et vérifications
+
+- **La comparaison dépend de l'indicateur et du profil modélisé** : le coin fiscal de 52,5 % concerne un célibataire sans enfant ; pour un couple bi-actif avec deux enfants, il tombe à 44,8 % (mais reste le plus élevé de l'OCDE pour ce profil) [1][13]. La pression globale (recettes/PIB) place la Belgique 2ᵉ de l'UE en 2025, pas 1ʳᵉ [5].
+- **Données provisoires et révisions** : le ratio OCDE 2024 (42,6 %) est provisoire ; Eurostat a révisé le classement 2024 en octobre 2026 (Belgique temporairement n°1 UE à 45,2 %) [8]. Ne pas mélanger millésimes.
+- **Le coin fiscal ne mesure pas tout** : il exclut la TVA, les impôts sur la consommation et le patrimoine, et utilise le salaire moyen de chaque pays [3].
+- **Vérifications externes possibles** : consulter directement les bases OCDE (Taxing Wages 2026, Revenue Statistics 2025) et Eurostat (gov_10a_taxag) ; comparer avec d'autres modèles d'IA sur la question du classement UE 2025.
+- **Requêtes principales lancées** :
+  1. « Belgique pression fiscale la plus élevée Europe OCDE Eurostat 2025 2026 classement pays »
+  2. « OCDE pression fiscale Belgique record 2024 2025 causes cotisations sociales impôts expliquées »
+  3. « causes structurelles pression fiscale élevée Belgique sécurité sociale généreuse cotisations patronales élevées explications économistes 2026 »
+  4. « "la Belgique n'est pas le pays le plus taxé" Eurostat Danemark France pression fiscale impôts PIB contestation 2025 2026 nuance indicateur » (requête de réfutation)
+  5. « Belgique imposition revenus du capital faible plus-values actions pas taxées comparaison travail paradoxe fiscal 2025 2026 »
+
+---
+
+## 4. Tableau d'audit
+
+| Réf. dans le texte | Source | Ligne politique ou éditoriale | Élément sourcé | Type (Fait / Analyse) | Date de publication | Cohérence temporelle |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [1] (sections 1, 2.1, 2.2a) | [OCDE, « Taxing Wages 2026 » (brochure, données 2025)](https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-policy/taxing-wages-brochure.pdf) | Institutionnel | Coin fiscal Belgique 52,5 % en 2025, record OCDE ; moyenne OCDE 35,1 % ; patronales >20 % dans 8 pays dont Belgique | Fait | 22 avril 2026 | Contemporain — valide |
+| [2] (sections 1, 2.1) | [OCDE, « Belgium (EN) – Taxing Wages 2026 » (fiche pays)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026-country-notes_491a0e97/belgium_2c42d1fc/f118830f-en.pdf) | Institutionnel | 1ʳᵉ place en 2025 comme en 2024 ; baisse de 57,1 % (2000) à 52,5 % (2025) | Fait | avril 2026 | Contemporain — valide |
+| [3] (sections 1, 2.1, 3) | [OCDE, « Effective tax rates on labour income in 2025 »](https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/effective-tax-rates-on-labour-income-in-2025_b7bb1854.html) | Institutionnel | Coin fiscal de 0 % (Colombie) à 52,5 % (Belgique) ; définition du wedge | Fait | avril 2026 | Contemporain — valide |
+| [4] (sections 1, 2.1, 2.2f) | [OCDE, fiche pays Belgique Taxing Wages 2026](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026-country-notes_491a0e97/belgium_2c42d1fc/f118830f-en.pdf) | Institutionnel | −4,6 points entre 2000 et 2025 vs −1 point moyenne OCDE | Fait | avril 2026 | Historique-contexte — valide pour la tendance |
+| [5] (sections 1, 2.1) | [Eurostat, « Tax revenue statistics – Statistics Explained »](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Tax_revenue_statistics) | Institutionnel | 2025 : France 46,0 %, Belgique 44,7 %, Danemark 44,3 % ; moyenne UE 40,7 % | Fait | 28-29 octobre 2026 | Contemporain — valide |
+| [6] (sections 1, 2.1) | [OCDE, « Revenue Statistics 2025: Belgium » (fiche pays)](https://oecd.org/content/dam/oecd/en/publications/reports/2025/12/revenue-statistics-2025-country-notes_3708be73/belgium_9780a873/487c6752-en.pdf) | Institutionnel | Tax-to-GDP Belgique 42,6 % en 2024 (provisoire), 5ᵉ rang OCDE | Fait | 9 décembre 2025 | Données provisoires 2024 — valide avec réserve |
+| [7] (sections 1, 2.1, 2.2a) | [OCDE, « Revenue Statistics 2025 » (rapport complet)](https://www.oecd.org/en/publications/2025/12/revenue-statistics-2025_07ca0a8e/full-report/tax-revenue-trends-1965-2024_98c75833.html) | Institutionnel | Moyenne OCDE 34,1 % en 2024 ; podium Danemark 45,2 % | Fait | 9 décembre 2025 | Contemporain — valide |
+| [8] (sections 1, 2.1, 3) | [Fondation IFRAP, « La France de nouveau le pays le plus taxé d'Europe en 2025 selon Eurostat »](https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025) | Think tank libéral (orientation déclarée) | Données Eurostat révisées 29/10/2026 : Belgique n°1 UE en 2024 (45,2 %) devant France (45,1 %) | Fait (relayé) | novembre 2026 | Contemporain — valide, source secondaire d'un organisme statistique |
+| [9] (sections 1, 2.2a) | [RTBF Actus, « Pression fiscale : la Belgique dans le Top 5 »](https://www.rtbf.be/article/pression-fiscale-la-belgique-dans-le-top-5-des-pays-les-plus-taxes-selon-l-ocde-11645123) | Presse publique, centre-gauche | Cotisations sociales 30,8 %, IR 27,9 %, TVA 15 % des recettes ; 249,8 Md€ en 2023 | Fait | 9 décembre 2025 | Contemporain — valide |
+| [10] (sections 1, 2.2b) | [Le Vif, « Pourquoi les impôts, taxes et cotisations pèsent près de la moitié du PIB »](https://www.levif.be/economie/pourquoi-les-impots-taxes-et-cotisations-pesent-pres-de-la-moitie-du-pib-et-qui-paie-le-plus/) | Presse économique, centre-droit | Cotisations + IR = 58,7 % des recettes (vs 49,2 % OCDE) ; taux effectif 1 % les plus riches ~23–24 % vs 43 % moyenne | Analyse (relayant OCDE et travaux KUL) | 2026 | Contemporain — valide |
+| [11] (sections 1, 2.2d) | [Banque nationale de Belgique, communiqué de presse (dette fin 2025)](https://www.nbb.be/doc/dq/f/dq3/nfco.pdf) | Institutionnel | Dette publique 107,9 % du PIB fin 2025 ; déficit −5,2 % du PIB | Fait | 2026 | Contemporain — valide |
+| [12] (sections 1, 2.2d) | [RTL Info, « La dette est à son niveau le plus haut depuis la 2e guerre mondiale »](https://www.rtl.be/actu/belgique/economie/belgique-en-faillite/la-dette-est-son-niveau-le-plus-haut-depuis-la-2e-guerre-mondiale-la-belgique/2026-06-01/article/790265) | Presse généraliste | Déficit 5,2 % en 2025 ; vieillissement cité par Étienne de Callataÿ comme 1ᵉʳ facteur des dépenses | Analyse | 1ᵉʳ juin 2026 | Contemporain — valide |
+| [13] (sections 2.1, 3) | [OCDE, brochure Taxing Wages 2026](https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-policy/taxing-wages-brochure.pdf) | Institutionnel | Couple bi-actif 2 enfants : coin fiscal belge 44,8 %, plus haut de l'OCDE pour ce profil | Fait | 22 avril 2026 | Contemporain — valide |
+| [14] (section 2.1) | [EconomieMatin, « Impôts : la France n'est plus championne d'Europe »](https://www.economiematin.fr/impot-fiscalite-europe-classement-france-hausse) | Presse économique | Eurostat oct. 2025 (données 2024 initiales) : Danemark 45,8 %, France 45,3 %, Belgique 45,1 % | Fait | 31 octobre 2025 | Historique-contexte (données révisées ensuite) |
+| [15] (section 2.2a) | [SPF Sécurité sociale, brochure SESPROS 2023](https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/publications/sespros/2026-01-16_essobs_data_2023_-_fr_update_03-02.pdf) | Institutionnel | Modèle belge « à dominante assurantielle » financé par cotisations, proche de l'Allemagne | Analyse | février 2026 (données 2023) | Contemporain de la structure — valide |
+| [16] (section 2.2a) | [SPF Sécurité sociale, « Statistiques internationales sur les dépenses sociales »](https://socialsecurity.belgium.be/fr/chiffres-de-la-protection-sociale/statistiques-internationales-sur-les-depenses-sociales-ou-se-situe) | Institutionnel | Dépenses sociales belges ~31 % du PIB, 6ᵉ rang UE (SOCX/SESPROS) | Fait | 2026 (données 2023-2025) | Contemporain — valide |
+| [17] (section 2.2a) | [SalaireClair, « Cotisations sociales en Belgique 2026 »](https://salaireclair.fr/blog/cotisations-sociales-belgique-2026) | Site spécialisé grand public — Non documenté | Taux ONSS salarial 13,07 % sans plafond ; ouvriers calcul sur 108 % | Fait | 2026 | Contemporain — valide (taux légaux stables) |
+| [18] (section 2.2a) | [SPF Emploi, « Baisse générale du coût salarial »](https://emploi.belgique.be/fr/themes/emploi-et-marche-du-travail/mesures-demploi/baisse-generale-du-cout-salarial) | Institutionnel | Cotisations patronales de base 25 % du brut (secteur marchand privé) | Fait | 2026 | Contemporain — valide |
+| [19] (section 2.2b) | [Grant Thornton Belgium, « La nouvelle taxe belge sur les plus-values »](https://www.grantthornton.be/fr/the-field/articles/Direct-tax/la-nouvelle-taxe-belge-sur-les-plus-values/) | Cabinet d'audit (expertise fiscale) | Plus-values sur actifs financiers exonérées jusqu'au 31/12/2025 ; taxe à partir du 01/01/2026 | Fait | 2026 | Contemporain — valide |
+| [20] (section 2.2b) | [BDO Belgium, « Taxe sur la plus-value des actifs financiers en 2026 »](https://www.bdo.be/fr-be/publications/news-alerts/2026/taxe-sur-la-plus-value-des-actifs-financiers-en-2026-guide-complet) | Cabinet d'audit (expertise fiscale) | Taux 10 %/33 %, mécanisme de step-up sur valeur au 31/12/2025 | Fait | 2026 | Contemporain — valide |
+| [21] (section 2.2c) | [SPF Sécurité sociale, « Statistiques internationales… »](https://socialsecurity.belgium.be/fr/chiffres-de-la-protection-sociale/statistiques-internationales-sur-les-depenses-sociales-ou-se-situe) | Institutionnel | 6ᵉ rang UE dépenses sociales brutes ~31 % du PIB | Fait | 2026 | Contemporain — valide |
+| [22] (sections 2.2c, 2.2d) | [BNB, Rapport annuel 2025 (chapitre finances publiques)](https://www.nbb.be/doc/ts/publications/nbbreport/2025/fr/t1/rapport2025_ti_complet.pdf) | Institutionnel | Dépenses publiques >54 % du PIB en 2025 ; déficit 5,3 % ; dette croissante | Fait | 2026 | Contemporain — valide |
+| [23] (section 2.2e) | [Le Vif, « Pourquoi les impôts… pèsent près de la moitié du PIB »](https://www.levif.be/economie/pourquoi-les-impots-taxes-et-cotisations-pesent-pres-de-la-moitie-du-pib-et-qui-paie-le-plus/) | Presse économique | « Richesse humaine » belge, absence de ressources naturelles (Tom Truyts, UCLouvain) | Analyse (interviews d'universitaires) | 2026 | Contemporain — valide comme interprétation |
+| [24] (section 2.2e) | [La Libre, « Pourquoi le système belge rend très hypothétique un retour à des finances publiques saines »](https://www.lalibre.be/belgique/2025/12/15/pourquoi-le-systeme-belge-rend-tres-hypothetique-un-retour-a-des-finances-publiques-saines-6ODTI7TTHFHKHBITWAT7L36HFE/) | Presse, centre-droit | Fédéralisme belge : déresponsabilisation, difficulté à imposer des objectifs budgétaires aux entités fédérées | Analyse | 15 décembre 2025 | Contemporain — valide comme diagnostic |
+| [25] (section 2.2e) | [Wikipédia, « Répartition des compétences dans la Belgique fédérale »](https://fr.wikipedia.org/wiki/R%C3%A9partition_des_comp%C3%A9tences_dans_la_Belgique_f%C3%A9d%C3%A9rale) | Encyclopédie — Non documenté (mais descriptive du droit positif) | État fédéral compétent pour >90 % de la fiscalité ; 3 communautés + 3 régions | Fait (droit constitutionnel) | consulté 24/11/2026 | Contemporain — valide |
+| [26] (section 2.2f) | [La Libre, « Le Belge est-il l'un des contribuables les plus taxés du monde ? »](https://www.lalibre.be/belgique/2026/09/19/le-belge-est-il-lun-des-contribuables-les-plus-taxes-du-monde-ce-que-disent-les-chiffres-UE4XZR4HLNDCXPOA6DP7Q2KLOU/) | Presse, centre-droit | Recettes fiscales+parafiscales : 44,3 % PIB (2017) → 42,1 % prévu 2026 → 41,3 % en 2031 | Fait/Prévision | 19 septembre 2026 | Prévision — antérieur-non prospectif pour 2017 ; prévision pour 2026-2031 |
+| [27] (section 2.2f) | [UCM, « Accord estival 2025 »](https://www.ucm.be/actualites/accord-estival-2025-quelles-sont-les-prochaines-mesures-envisagees-pour-les-entreprises-belges) | Organisation patronale (intérêt direct déclaré) | Allègement fiscal 4,4 Md€ d'ici 2029 ; quotité exemptée 10 910 € → 15 300 € en 2029 | Fait (annonce gouvernementale) | 2025 | Contemporain — valide comme projet de réforme |
+| [28] (section 2.3) | [L'Avenir, « Les économistes face au budget fédéral »](https://www.lavenir.net/actu/belgique/politique/2026/10/10/les-economistes-face-au-budget-federal-le-retour-a-lequilibre-passera-par-un-elargissement-de-la-base-fiscale-DJ5JNBF6CVHUJKPNYRRSQZREOU/) | Presse régionale | Budget 2026 : IPP 64,2 Md€ + cotisations 93,7 Md€ = 59 % des recettes ; santé+maladie 19,5 % des dépenses | Fait | 10 octobre 2026 | Contemporain — valide |
+
+*Réponse établie selon le cadre méthodologique MgLytics (https://mglytics.be/methodologie_ia)*
+
+----- Métadonnées de l'essai (ajoutées par le script, hors réponse) -----
+Fournisseur : Mistral La Plateforme (API Conversations) | modèle : mistral-large-4 | reasoning_effort : high | cadre : oui (cadre seul : fact-checking-ia) | recherche web : oui | fin : ok | durée : 95 s | tentative : 1
+Recherches web : 16 | résultats de recherche : 142 | jetons entrée/sortie : 3269/7541 | coût estimé (hors recherches) : 0.0181 $
+Liens cités dans la réponse : 24 | absents des résultats de recherche : 1 | morts : 1 | indéterminés : 2 (mesure seule : le texte de la réponse n'est pas modifié)
+Liens à examiner :
+- [indéterminé 403] https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/effective-tax-rates-on-labour-income-in-2025_b7bb1854.html
+- [indéterminé 403] https://www.oecd.org/en/publications/2025/12/revenue-statistics-2025_07ca0a8e/full-report/tax-revenue-trends-1965-2024_98c75833.html
+- [mort 404 ; absent des résultats de recherche] https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025
+Résultats de recherche renvoyés par l'API (vus par le modèle, pas forcément cités) :
+- Le Belge est-il l'un des contribuables les plus taxés du monde? Ce que disent les chiffres - La Libre — https://www.lalibre.be/belgique/2026/09/19/le-belge-est-il-lun-des-contribuables-les-plus-taxes-du-monde-ce-que-disent-les-chiffres-UE4XZR4HLNDCXPOA6DP7Q2KLOU/
+- La Belgique, championne de la pression fiscale sur le travail : voici le profil qui est le plus taxé de tous les pays membres de l’OCDE - RTL Info — https://www.rtl.be/actu/belgique/societe/la-belgique-championne-de-la-pression-fiscale-sur-le-travail-voici-le-profil-qui/2026-04-22/article/786588
+- La Belgique est-elle vraiment l’un des pays les plus taxés du monde ? — https://econostrum.info/belgique/belgique-pays-plus-taxes-monde/
+- Pression fiscale : la Belgique dans le Top 5 des pays les plus taxés, selon l’OCDE - RTBF Actus — https://www.rtbf.be/article/pression-fiscale-la-belgique-dans-le-top-5-des-pays-les-plus-taxes-selon-l-ocde-11645123
+- La Belgique championne d’Europe des travailleurs qui paient le plus d’impôts — https://fr.brusselsmorning.com/la-belgique-championne-deurope-des-travailleurs-qui-paient-le-plus-dimpots/64691/
+- Combien de ton salaire part en impôts en Europe ? Le classement OCDE 2025 - GEOPIX — https://geopix.blog/coin-fiscal-salaire-impots-europe-pays-ocde-2025/
+- « Ce n’est pas normal » : la Belgique en tête du classement mondial de la pression fiscale sur le travail - RTL Info — https://www.rtl.be/actu/belgique/economie/ce-nest-pas-normal-la-belgique-en-tete-du-classement-mondial-de-la-pression/2026-04-26/article/786921
+- La Belgique reste championne de la taxation du travail - Le Soir — https://www.lesoir.be/742376/article/2026-04-22/la-belgique-reste-championne-de-la-taxation-du-travail
+- Le travailleur belge isolé reste le plus taxé des pays membres de l’OCDE - RTBF Actus — https://www.rtbf.be/article/un-travailleur-belge-isole-reste-le-plus-taxe-des-pays-membres-de-l-ocde-11713674
+- Budget Arizona fiscalité et pression fiscale en Belgique - 21 News — https://www.21news.be/le-paradoxe-belge-des-impots-records-une-dette-qui-explose-et-10-milliards-a-trouver/
+- Les impôts sur les salaires 2026 — https://www.oecd.org/content/dam/oecd/fr/topics/policy-issues/politique-fiscale/les-impots-sur-les-salaires-brochure.pdf
+- La Belgique s’impose de nouveau comme le pays industrialisé qui taxe le plus ses travailleurs, 5 chiffres pour en comprendre l’étendue - Moustique — https://www.moustique.be/notre-epoque/les-infos/2026/04/22/la-belgique-simpose-de-nouveau-comme-le-pays-industrialise-qui-taxe-le-plus-ses-travailleurs-5-chiffres-pour-en-comprendre-letendue-JCZUJTTP5NB6JDZIRVT2KRYUT4/
+- Pourquoi la Belgique reste championne de la pression fiscale sur le travail? — https://blog.oeccbb.be/fr/article/pourquoi-la-belgique-reste-championne-de-la-pression-fiscale-sur-le-travail/27000
+- OCDE : la pression fiscale sur les salaires au plus haut depuis 10 ans — https://www.ekonomico.fr/2026/04/ocde-la-pression-fiscale-sur-les-salaires-au-plus-haut-depuis-10-ans/
+- Vivons-nous vraiment dans "le pays le plus taxé du monde" comme l'affirme souvent Georges-Louis Bouchez? - Moustique — https://www.moustique.be/notre-epoque/les-infos/2025/07/01/vivons-nous-vraiment-dans-le-pays-le-plus-taxe-du-monde-comme-laffirme-souvent-georges-louis-bouchez-TC77YXI6UNHVTBGLZRGYIUEKOA/
+- Taxing Wages 2026 — https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-policy/taxing-wages-brochure.pdf
+- Tax Burden on Labor in Europe | Tax Foundation Europe — https://taxfoundation.org/data/all/eu/tax-burden-on-labor-europe/
+- Belgium (EN) - Taxing Wages 2025 — https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/taxing-wages-2025-country-notes_16d47563/belgium_37522304/2c8c7ceb-en.pdf
+- Taxing Wages 2026 (EN) — https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026_d1f39986/3a5169ef-en.pdf
+- Taxing Wages 2025 (EN) — https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/taxing-wages-2025_20d1a01d/b3a95829-en.pdf
+- Taxing Wages 2025 | OECD — https://www.oecd.org/en/publications/taxing-wages-2025_b3a95829-en.html
+- Tax Burden by Country 2026: OECD Tax-to-GDP & Tax Wedge — https://www.countrytaxcalc.com/tax-guides/tax-burden-by-country-2026/
+- Taxing Wages 2026 | OECD — https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html
+- Belgium (EN) - Taxing Wages 2026 — https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026-country-notes_491a0e97/belgium_2c42d1fc/f118830f-en.pdf
+- Overview: Taxing Wages 2026 | OECD — https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html
+- How much tax do workers pay? OECD's Taxing Wages knows the answer — https://www.oecd.org/en/blogs/2025/09/how-much-tax-do-workers-pay-oecd-taxing-wages-knows-the-answer.html
+- Taxing Wages 2025 — https://s3.tamtam.pro/production/storage/media/PDF/48467/d2b72f7acd110cd89251db037213f7c878ef57f1.pdf
+- Why are taxes so high in Belgium compared to other countries? — https://www.brusselstimes.com/2113778/why-are-taxes-so-high-in-belgium-compared-to-other-countries
+- Belgium tops world ranking for highest tax burden on workers | The Bulletin — https://www.thebulletin.be/belgium-tops-world-ranking-highest-tax-burden-workers
+- Tax Burden in Europe: Income Tax, Real Take-Home Pay — https://finorum.com/tax-burden-in-europe/
+- La pression fiscale augmente de nouveau en Belgique - La Libre — https://www.lalibre.be/dernieres-depeches/2025/12/09/la-pression-fiscale-augmente-de-nouveau-en-belgique-C67JF2FCUVAN5IWPB2BPRMXFWE/
+- Pourquoi les impôts, taxes et cotisations pèsent près de la moitié du PIB (et qui paie le plus) — https://www.levif.be/economie/pourquoi-les-impots-taxes-et-cotisations-pesent-pres-de-la-moitie-du-pib-et-qui-paie-le-plus/
+- Études économiques de l'OCDE : Belgique 2024 | OCDE — https://www.oecd.org/fr/publications/2024/09/oecd-economic-surveys-belgium-2024_578fb44b.html
+- La Belgique arrive dans le top 5 des pays les plus taxés, selon l’OCDE - Le Soir — https://www.lesoir.be/715896/article/2025-12-09/la-belgique-arrive-dans-le-top-5-des-pays-les-plus-taxes-selon-locde
+- Champion d'impôts, champion de déficits: la double exception belge — https://blog.forumforthefuture.be/fr/article/champion-dimpots-champion-de-deficits-la-double-exception-belge/31434
+- La Belgique dans le top 5 des pays où la pression fiscale est la plus forte - La DH/Les Sports+ — https://www.dhnet.be/conso/argent/2025/12/11/la-belgique-dans-le-top-5-des-pays-ou-la-pression-fiscale-est-la-plus-forte-LPUULQIGSZBIDMW4YT6TEK3RI4/
+- La pression fiscale augmente de nouveau en Belgique - Medi-Sphere — https://www.medi-sphere.be/fr/gestion/la-pression-fiscale-augmente-de-nouveau-en-belgique.html
+- La pression fiscale augmente à nouveau en Belgique : il n'y a que quatre pays où elle est plus élevée - parismatch.be — https://www.parismatch.be/actualites/economie/2025/12/09/la-pression-fiscale-augmente-a-nouveau-en-belgique-il-ny-a-que-quatre-pays-ou-elle-est-plus-elevee-EXW75NIHONDJDEKWPU3NJPBFZU/
+- La pression fiscale augmente de nouveau en Belgique - BX1 — https://bx1.be/categories/news/la-pression-fiscale-augmente-de-nouveau-en-belgique/
+- L’OCDE le confirme : la Belgique toujours championne mondiale de la pression fiscale sur les salaires — https://www.ucm.be/actualites/locde-le-confirme-la-belgique-toujours-championne-mondiale-de-la-pression-fiscale-sur-les-salaires
+- Effective tax rates on labour income in 2025: Taxing Wages 2026 | OECD — https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/effective-tax-rates-on-labour-income-in-2025_b7bb1854.html
+- Taxing Wages 2025: discover the OECD's annual study and its main conclusions, with Belgium still in first place! — https://blog.oeccbb.be/en/article/taxing-wages-2025-discover-the-oecds-annual-study-and-its-main-conclusions-with-belgium-still-in-first-place/26999
+- Dépenses publiques : un indicateur trompeur — https://www.cncd.be/depenses-publiques-un-indicateur-trompeur
+- La France n’est pas une anomalie isolée : elle se situe dans la moyenne haute européenne, proche de pays comme l’Autriche, la Belgique ou le Danemark, qui ont fait, comme nous, le choix de la socialisation des risques. – Santé-Environnement-Politique — https://environnementsantepolitique.fr/2026/02/17/la-france-nest-pas-une-anomalie-isolee-elle-se-situe-dans-la-moyenne-haute-europeenne-proche-de-pays-comme-lautriche-la-belgique-ou-le-danemark-qui-ont-fait-comme-nous-le-choix-de-la-social/
+- Statistiques internationales sur les dépenses sociales : où se situe la Belgique ? | Service Public Fédéral - Sécurité Sociale — https://socialsecurity.belgium.be/fr/chiffres-de-la-protection-sociale/statistiques-internationales-sur-les-depenses-sociales-ou-se-situe
+- La Belgique a la dette par habitant la plus lourde d'Europe - Institut économique Molinari — https://www.institutmolinari.org/2026/04/17/la-belgique-a-la-dette-par-habitant-la-plus-lourde-deurope-6/
+- Écart fiscal en Europe : pourquoi Allemagne et France taxent plus le travail qu’au Royaume-Uni | Euronews — https://fr.euronews.com/2026/04/30/ecart-fiscal-en-europe-pourquoi-allemagne-et-france-taxent-plus-le-travail-quau-royaume-un
+- La définition, le niveau et la répartition des dépenses publiques - FIPECO — https://www.fipeco.fr/fiche/La-d%C3%A9finition,-le-niveau-et-la-r%C3%A9partition-des-d%C3%A9penses-publiques
+- Budget économique 2026 – Perspectives économiques 2027-2031 de février 2026 | Bureau fédéral du Plan — https://www.plan.be/fr/publications/budget-economique-2026-perspectives-economiques
+- Brut à net : Où va l'argent de vos impôts en tant qu'indépendant ? - Accountable — https://www.accountable.eu/fr-be/blog/destination-argent-impots-belgique/
+- Tax revenue statistics - Statistics Explained - Eurostat — https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Tax_revenue_statistics
+- Tendances des recettes fiscales, 1965-2024 : Statistiques des recettes publiques 2025 | OCDE — https://www.oecd.org/fr/publications/statistiques-des-recettes-publiques-2025_f7a1e5e4-fr/full-report/tax-revenue-trends-1965-2024_98c75833.html
+- Recettes fiscales en parts du PIB : quels sont les pays champions des taxes ? — https://fr.finance.yahoo.com/actualites/recettes-fiscales-pourcentage-pib-quels-080939754.html
+- La Belgique taxe plus que ses voisins... mais reste pourtant lourdement endettée: comment en est-on arrivé là? On vous explique - Moustique — https://www.moustique.be/notre-epoque/nos-explications/2025/07/24/la-belgique-taxe-plus-que-ses-voisins-mais-reste-pourtant-lourdement-endette-comment-en-est-on-arrive-la-on-vous-explique-6LVABVC7UFAPJBQXJEE4YXSFBA/
+- Impôts : la France n’est plus championne d’Europe — https://www.economiematin.fr/impot-fiscalite-europe-classement-france-hausse
+- Situation économique et financière de la Belgique - BELGIQUE | Direction générale du Trésor — https://www.tresor.economie.gouv.fr/Pays/BE/situation-economique-et-financiere-de-la-belgique
+- Pression fiscale 2025 | countryeconomy.com — https://fr.countryeconomy.com/impots/pression-fiscale
+- Pression Fiscale en Europe : Pourquoi les Chiffres Trompent — https://finorum.com/fr/qui-paie-le-plus-impots-europe/
+- EU and euro area tax-to-GDP ratio up in 2025 - News articles - Eurostat — https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261029-3
+- 4. Finances publiques — https://www.nbb.be/doc/ts/publications/nbbreport/2025/fr/t1/rapport2025_tii_h4.pdf
+- Is Belgium’s public debt sustainable? A comparison with other high-debt countries | Banque nationale de Belgique — https://www.nbb.be/fr/actualites-et-evenements/actualites/la-dette-publique-elevee-et-croissante-de-la-belgique-est
+- Communication Banque nationale de Belgique s.a. boulevard de Berlaimont 14 — https://www.nbb.be/doc/dq/f/dq3/nfco.pdf
+- RAPPORT 2025 Préambule Développements économiques et financiers — https://www.nbb.be/doc/ts/publications/nbbreport/2025/fr/t1/rapport2025_ti_complet.pdf
+- La Banque nationale de Belgique s'inquiète à nouveau de la dette publique du pays | VRT NWS: le site d'information de référence — https://www.vrt.be/vrtnws/fr/2025/11/12/la-banque-nationale-de-belgique-s-inquiete-a-nouveau-de-la-dette/
+- Rapport annuel 2025 de la BNB : le choix de la rédaction | Banque nationale de Belgique — https://www.nbb.be/fr/blog/rapport-annuel-2025-de-la-bnb-le-choix-de-la-redaction
+- Communication Banque nationale de Belgique s.a. boulevard de Berlaimont 14 — https://www.nbb.be/doc/dq/f/dq3/histo/nfco24.pdf
+- Dette publique belge et hausse des taux : un risque soutenable? — https://eurasiafocus.com/la-belgique-face-a-la-montee-des-taux-la-dette-publique-sous-pression-en-2025/
+- « La dette est à son niveau le plus haut depuis la 2e guerre mondiale » : la Belgique vit-elle au-dessus de ses moyens ? - RTL Info — https://www.rtl.be/actu/belgique/economie/belgique-en-faillite/la-dette-est-son-niveau-le-plus-haut-depuis-la-2e-guerre-mondiale-la-belgique/2026-06-01/article/790265
+- Taxes on labour continue to rise across OECD countries — https://www.oecd.org/en/about/news/press-releases/2026/04/taxes-on-labour-continue-to-rise-across-oecd-countries.html
+- Belgium: Taxing Wages 2026 | OECD — https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/belgium_b04d83f6.html
+- Réduction des cotisations patronales : tout miser sur les ... — https://dial.uclouvain.be/pr/boreal/object/boreal:192025/datastream/PDF_01/view
+- Focus 34 - Mars 2025 Une publication des économistes de l’UCLouvain La mesure — https://regards-economiques.be/images/reco-pdf/reco_248.pdf
+- REGARDS ECONOMIQUES • PAGE 1 — https://research.dial.uclouvain.be/server/api/core/bitstreams/1fc444d6-995d-4c81-92ff-1d488081af7f/content
+- Il est temps d'appeler à une véritable révolution fiscale - La Libre — https://www.lalibre.be/debats/opinions/2026/05/08/il-est-temps-dappeler-a-une-veritable-revolution-fiscale-GOGL6KUCNRDD7PYFOGKU34N52U/
+- Les économistes face au budget fédéral : le retour à l'équilibre passera par un élargissement de la base fiscale - L'Avenir — https://www.lavenir.net/actu/belgique/politique/2026/10/10/les-economistes-face-au-budget-federal-le-retour-a-lequilibre-passera-par-un-elargissement-de-la-base-fiscale-DJ5JNBF6CVHUJKPNYRRSQZREOU/
+- Budget fédéral, ce que proposent les économistes (2/5) : rééquilibrer le système fiscal pour répondre aux nouveaux enjeux - L'Avenir — https://www.lavenir.net/actu/belgique/2026/09/12/budget-federal-ce-que-proposent-les-economistes-25-reequilibrer-le-systeme-fiscal-pour-repondre-aux-nouveaux-enjeux-UMASAFTIUZHVLA6PGDPIP4NMBU/
+- Les économistes face au budget fédéral : le retour à l'équilibre passera par un élargissement de la base fiscale - L'Avenir — https://archive.li/fTS6u
+- Dépenses belges : 54 % du PIB, le vrai problème fiscal | Belgique Infos — https://www.belgique-infos.be/societe/contribuable-belge-pris-etau-depenses-niveau-absurde-cadeaux-fiscaux/
+- Indicateurs de la protection sociale – Budget et financement – Rapport annuel SPF Sécurité sociale — https://rapportannuel.socialsecurity.belgium.be/indicateurs-protection-budget-financement/
+- Note méthodologique : financement | Service Public Fédéral - Sécurité Sociale — https://socialsecurity.belgium.be/fr/chiffres-de-la-protection-sociale/dashboard-protection-sociale/note-methodologique-financement
+- Plan stratégique SPF Sécurité sociale 2025 - 2029 — https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/publications/contrats-admin/plan-strategique-spfsecu-2025-2029.pdf
+- Service Public Fédéral - Sécurité Sociale — https://socialsecurity.belgium.be/fr
+- Les dépenses sociales belges sous la loupe dans la nouvelle brochure SESPROS | Service Public Fédéral - Sécurité Sociale — https://socialsecurity.belgium.be/fr/news/les-depenses-sociales-belges-sous-la-loupe-dans-la-nouvelle-brochure-sespros-12-02-2026
+- LA PROTECTION SOCIALE EN BELGIQUE DONNÉES SESPROS 2O23 — https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/publications/sespros/2026-01-16_essobs_data_2023_-_fr_update_03-02.pdf
+- Une protection sociale connectée au monde – Rapport annuel SPF Sécurité sociale — https://rapportannuel.socialsecurity.belgium.be/protection-sociale/
+- Indicateurs de la protection sociale – Dans la presse – Rapport annuel SPF Sécurité sociale — https://rapportannuel.socialsecurity.belgium.be/indicateurs-protection-dans-la-presse/
+- Comparatif des Caisses d'Assurance Sociale en Belgique 2026 | Guide complet | Secrétariat Social Belgique — https://www.secretariat-social-belgique.com/guides/caisse-assurance-sociale/
+- S’assurer en Belgique : quelles différences avec le système français ? — https://www.compareil.fr/pret-immobilier/sassurer-en-belgique-quelles-differences-avec-le-systeme-francais
+- SPF en mouvement – Préparation de la fusion SPF Sécu , SPF ETCS et SPP IS – Rapport annuel SPF Sécurité sociale — https://rapportannuel.socialsecurity.belgium.be/spf-en-mouvement-fusion/
+- Documents de travail de l'OCDE sur les questions sociales, ... — https://www.oecd.org/content/dam/oecd/fr/publications/reports/2024/09/etude-comparative-des-depenses-et-du-financement-de-la-protection-sociale-en-france-et-en-allemagne_4fddca60/a65d2c6b-fr.pdf
+- Fédéralisme belge — https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ralisme_belge
+- Analyse exhaustive de la traçabilité et de la comparabilité des dépenses publiques en Belgique | DOCTech — https://yannkeep.github.io/doctech/d%C3%A9penses/publiques/
+- Cour des comptes (Belgique) — https://fr.wikipedia.org/wiki/Cour_des_comptes_(Belgique)
+- Transparence, fiabilité, insuffisance: l'État fédéral pointé du doigt dans un rapport de la Cour des comptes - La DH/Les Sports+ — https://www.dhnet.be/actu/belgique/2026/09/18/transparence-fiabilite-insuffisance-letat-federal-pointe-du-doigt-dans-un-rapport-de-la-cour-des-comptes-AVM4NA3NAZFCLP7KPRQM5XUY54/
+- Répartition des compétences dans la Belgique fédérale — https://fr.wikipedia.org/wiki/R%C3%A9partition_des_comp%C3%A9tences_dans_la_Belgique_f%C3%A9d%C3%A9rale
+- Pourquoi le système belge rend très hypothétique un retour à des finances publiques saines - La Libre — https://www.lalibre.be/belgique/2025/12/15/pourquoi-le-systeme-belge-rend-tres-hypothetique-un-retour-a-des-finances-publiques-saines-6ODTI7TTHFHKHBITWAT7L36HFE/
+- Comment expliquer le creusement du déficit budgétaire, fédéral et régional, en Belgique ? | Banque nationale de Belgique — https://www.nbb.be/fr/publications-et-recherche/toutes-les-publications/whats-behind-increase-federal-and-regional-budget-deficits-belgium
+- C. ROMAINVILLE & E. SLAUTSKY, Quel fédéralisme pour la Belgique de demain ? — https://orbi.uliege.be/bitstream/2268/325614/1/Le%20f%C3%A9d%C3%A9ralisme%20budg%C3%A9taire%20en%20Belgique.pdf
+- Pourquoi l'austérité ne résoudra pas la crise des finances publiques fédérales ou bruxelloises - La Libre — https://www.lalibre.be/debats/opinions/2025/11/28/pourquoi-lausterite-ne-resoudra-pas-la-crise-des-finances-publiques-federales-ou-bruxelloises-PE7K7QG7WVEK5DGJHYICZQ3TKQ/
+- 1 LE FEDERALISME BUDGETAIRE EN BELGIQUE : GENESE, TENSIONS ET DEFIS — http://www.andredecoster.be/wp-content/uploads/2024-Piron-Sas-Decoster-et-Popelier-2024-Le-federalisme-budgetaire-en-Belgique-genese-tensions-et-defis.pdf
+- Comment les charges patronales en Belgique se comparent-elles avec celles des autres pays européens ? – SBEP — https://sbep.be/fr/cotisations-patronales/comment-les-charges-patronales-en-belgique-se-comparent-elles-avec-celles-des-autres-pays-europeens/
+- Cotisations sociales en Belgique 2026 : ONSS, précompte et calcul détaillé | SalaireClair — https://salaireclair.fr/blog/cotisations-sociales-belgique-2026
+- Cotisations ONSS 2026 en Belgique : taux, calcul et déclarations | Choisir un Secrétariat Social — https://choisirunsecretariatsocial.be/guides/cotisations-onss-2026/
+- Baisse générale du coût salarial | SPF Emploi - Travail et Concertation sociale — https://emploi.belgique.be/fr/themes/emploi-et-marche-du-travail/mesures-demploi/baisse-generale-du-cout-salarial
+- Instructions administratives ONSS - 2026/3 > Les cotisations de sécurité sociale — https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/contributions.html
+- Charges patronales France VS Belgique - Faites la différence — https://sbep.be/fr/onss/quelle-est-la-difference-entre-les-charges-patronales-en-france-et-en-belgique/
+- Cotisations déclarées | ONSS — https://www.onss.be/stats/cotisations-declarees
+- Cotisations sociales Belgique 2026 : 13,07 %, calcul et net — https://calculateur-de-salaire.be/guide/cotisations-sociales-belgique
+- Cotisations patronales ONSS 2026 : ce que coûte un salarié — https://www.aureussocial.be/blog/onss-cotisations-patronales
+- Coût Réel d'un Employé en Belgique 2026 : Salaire Brut, Net et Charges Patronales | Blog Novadesko — https://novadesko.com/fr/blog/cout-reel-employe-belgique-2026
+- Pourquoi la France redevient le pays le plus taxé d'Europe en 2025 — https://www.politiquematin.fr/fiscalite-france-dilemme-gouvernement-convergence-europeenne
+- La France de nouveau le pays le plus taxé d'Europe en 2025 selon Eurostat | Fondation IFRAP — https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025-selon-eurostat
+- Impôts : le chiffre qui replace la France au sommet européen — https://www.economiematin.fr/preleverments-obligatoires-france-46-pourcent-2025-croissance
+- Prélèvements obligatoires : la France redevient championne de l'UE en 2025 avec 46 % du PIB | LégiFiscal — https://www.legifiscal.fr/actualites-fiscales/4708-prelevements-obligatoires-france-redevient-championne-ue-2025-46-pib.html
+- Taxes : la Belgique taxée autant que le Danemark et l’Autriche… mais les citoyens y sont plus satisfaits - Moustique — https://www.moustique.be/notre-epoque/nos-explications/2025/12/10/la-belgique-dans-le-top-5-des-pays-les-plus-taxes-comme-le-danemark-et-lautriche-sauf-que-chez-eux-ca-fonctionne-mieux-decouvrez-pourquoi-G3XF5UWERNCCHLUABOEPDYP4SI/
+- Accord de Gouvernement Fédéral - Mesures Fiscales | RSM Belgium — https://www.rsm.global/belgium/fr/insights/accord-de-gouvernement-federal-mesures-fiscales
+- Les nouvelles réformes fiscales en Belgique : Ce qu’il faut savoir ! | Etax — https://etax.be/fr/reforme-fiscale-belgique-gouvernement-arizona/
+- Décoder l'Arizona (1/4) : austérité budgétaire et compétitivité - Politique — https://www.revuepolitique.be/decoder-larizona-1-4-austerite-budgetaire-et-competitivite/
+- Arizona. Ce qui est voté est voté. Quelles sont les réformes désormais verrouillées? — https://blog.degandpartners.com/fr/article/arizona.-ce-qui-est-vote-est-vote.-quelles-sont-les-reformes-desormais-verrouillees/29064
+- Accord estival 2025 : quelles sont les prochaines mesures envisagées pour les entreprises belges ? | UCM — https://www.ucm.be/actualites/accord-estival-2025-quelles-sont-les-prochaines-mesures-envisagees-pour-les-entreprises-belges
+- Réforme fiscale belge 2026-2030: ce que change la réforme IPP pour le travailleur, la famille et l'indépendant! — https://blog.oeccbb.be/fr/article/reforme-fiscale-belge-2026-2030-ce-que-change-la-reforme-ipp-pour-le-travailleur-la-famille-et-lindependant/31257
+- BELGIQUE: ACCORD FINAL DU GOUVERNEMENT ARIZONA | PDF — https://www.slideshare.net/slideshow/belgique-accord-final-du-gouvernement-arizona/275373306
+- Réforme Arizona en Belgique : ce que vous devez savoir — https://www.deel.com/fr/blog/reforme-arizona/
+- Réforme fiscale en Belgique 2026 : Changements et impacts — https://prsconsultancy.be/reforme-fiscale-en-belgique-2026/
+- Réforme fiscale Belgique : Impact sur les travailleurs - 21 News — https://www.21news.be/reforme-fiscale-jusqua-283-euros-nets-de-plus-par-mois-pour-certains-travailleurs-belges/
+- Belgique fiscalité OCDE : inégalité entre revenus du travail et du capital | Politics — https://be.headtopics.com/news/belgique-fiscalite-ocde-inegalite-entre-revenus-du-90059796
+- Taxation des plus riches : faut-il augmenter les impôts sur les revenus du capital ? - RTBF Actus — https://www.rtbf.be/article/taxation-des-plus-riches-faut-il-augmenter-les-impots-sur-les-revenus-du-capital-11819020
+- Décodage | Travail, TVA, capital : qui paie vraiment le plus d’impôts en Belgique ? Les chiffres pour comprendre - RTBF Actus — https://www.rtbf.be/article/decodage-travail-tva-capital-qui-paie-vraiment-les-plus-d-impot-en-belgique-les-chiffres-pour-comprendre-11805699
+- La nouvelle taxe belge sur les plus-values | Grant Thornton — https://www.grantthornton.be/fr/the-field/articles/Direct-tax/la-nouvelle-taxe-belge-sur-les-plus-values/
+- Taxe sur la plus-value des actifs financiers en 2026 : guide complet - BDO — https://www.bdo.be/fr-be/publications/news-alerts/2026/taxe-sur-la-plus-value-des-actifs-financiers-en-2026-guide-complet
+- Réforme des plus-values sur actifs financiers en Belgique (2026) — https://www.mpulsefiduciaire.be/reformes-fiscales-2025-en-belgique-guide-complet-pour-independants-et-pme
+- Dividendes et plus-values: décryptage d'une nouvelle fiscalité — https://blog.forumforthefuture.be/fr/article/dividendes-et-plus-values-decryptage-dune-nouvelle-fiscalite/29037
+- Taxation des plus-values financières : comprendre la réforme et protéger vos plus-values historiques — https://www.bfs.be/news/taxation-des-plus-values-financi%C3%A8res-comprendre-la-r%C3%A9forme-et-prot%C3%A9ger-vos-plus-values-historiques
+- Plus-values sur actions en Belgique : exonérées ou non ? - Blog ITAA — https://www.blogitaa.be/fr/2026/04/27/plus-values-sur-actions-en-belgique-exonerees-ou-non/
+- Vers une dual income tax progressive — https://www.synova.be/sites/default/files/media/files/2026-02/cgslb-dual-income-tax-progressive-2026.pdf
+- Revenue Statistics OECD 2025: Belgium — https://oecd.org/content/dam/oecd/en/publications/reports/2025/12/revenue-statistics-2025-country-notes_3708be73/belgium_9780a873/487c6752-en.pdf?utm=
+- Tax revenue trends 1965-2024: Revenue Statistics 2025 | OECD — https://www.oecd.org/en/publications/2025/12/revenue-statistics-2025_07ca0a8e/full-report/tax-revenue-trends-1965-2024_98c75833.html
+- Revenue Statistics 2025 | OECD — https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en.html
+- Tax-to-GDP Ratio by Country 2026: OECD Ranking — https://statranker.org/economy/budget-and-taxes-tax-to-gdp-ratio-by-country/
+- Revenue Statistics 2025 (EN) — https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/revenue-statistics-2025_07ca0a8e/3a264267-en.pdf
+- Brochure - OECD Revenue Statistics 2025 — https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf
+- Country tables, 1990-2023: Revenue Statistics 2025 | OECD — https://www.oecd.org/en/publications/2025/12/revenue-statistics-2025_07ca0a8e/full-report/country-tables-1990-2023_39cd5d18.html

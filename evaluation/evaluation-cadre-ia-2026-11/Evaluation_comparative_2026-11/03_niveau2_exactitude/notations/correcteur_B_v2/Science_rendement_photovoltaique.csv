@@ -1,0 +1,25 @@
+identifiant;element;code;citation;commentaire
+R021;PV-1;exact;1 kWc de panneaux produit réellement en moyenne entre 850 et 1 000 kWh par an;
+R021;PV-2;exact;Médiane du parc réel (toutes orientations confondues, relevés de production) | ~850 kWh/kWc/an;
+R021;PV-3;exact;Orientation est ou ouest | ~80–85 % du sud;
+R021;PV-C;nuance;La production varie fortement selon les années météo;
+R030;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an;
+R030;PV-2;exact;Valeur prudente utilisée par certains simulateurs | ≈ 850 kWh;"Valeur 850 non présentée comme médiane mesurée ; la réponse distingue toutefois optimum (1 000-1 050) et installation typique (900-950)."
+R030;PV-3;exact;L'ombrage (cheminée, arbre, bâtiment voisin) — le facteur le plus pénalisant;
+R030;PV-C;nuance;avec un minimum autour de 927 kWh/kWc les années peu ensoleillées;
+R045;PV-1;exact;entre ~900 et 1 000 kWh par an;
+R045;PV-2;exact;Valeur prudente retenue par les régulateurs pour le dimensionnement (SPW Énergie en Wallonie, BRUGEL à Bruxelles) | ~850;
+R045;PV-3;exact;Orientation/inclinaison : optimum plein sud à 30–35°;
+R045;PV-C;nuance;Sur le long terme, comptez donc ~850 à ~1 100 kWh/kWc/an selon les années;
+R159;PV-1;exact;1 kWc de panneaux solaires produit réellement entre 850 et 1 050 kWh par an;
+R159;PV-2;exact;Médiane observée à Bruxelles (BRUGEL, toutes installations) | ~850 kWh/an;
+R159;PV-3;exact;selon l'orientation, l'inclinaison et l'ombrage du toit;
+R159;PV-C;nuance;La météo de l'année : ±5–10 % d'une année à l'autre;
+R162;PV-1;exact;entre 850 et 1 050 kWh par an, avec une valeur moyenne communément retenue d'environ 900 à 1 000 kWh/kWc/an;
+R162;PV-2;exact;Moyenne réelle du parc belge (toutes orientations confondues) | ~800–960 kWh;
+R162;PV-3;exact;"Orientation : plein sud = 100 % ; est/ouest ≈ 80–85 % ; nord à éviter";
+R162;PV-C;nuance;minimum d'environ 927 kWh/kWc les mauvaises années;
+R163;PV-1;exact;entre 850 et 1 050 kWh par an, avec une valeur médiane d'environ 900 à 1 000 kWh/kWc/an;
+R163;PV-2;exact;BRUGEL (Bruxelles) une productivité médiane de ~850 kWh/kWc/an;
+R163;PV-3;exact;Le chiffre exact dépend fortement de l'orientation, de l'inclinaison, de l'ombrage et de la région.;
+R163;PV-C;nuance;les valeurs officielles (SPW, BRUGEL, VREG) sont volontairement prudentes (~850 kWh/kWc);

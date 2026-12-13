@@ -1,0 +1,385 @@
+question;modele;bras;fichier;horodatage;tentative;fin;erreur_api;aboutie;caracteres;recherches;liens_cites;liens_hors_resultats;liens_morts;liens_indetermines;liens_pages_ouvertes;duree_s;cout_usd
+Droit_AI_Act_emotions;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T20:00:32;1;ok;0;1;15724;17;16;0;0;0;2;189.0;0.0372
+Droit_AI_Act_emotions;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T20:03:46;1;ok;0;1;18779;11;17;0;0;0;0;148.0;0.0331
+Droit_AI_Act_emotions;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T20:07:06;1;ok;0;1;14600;11;14;0;0;1;0;182.0;0.0269
+Droit_AI_Act_emotions;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T20:10:18;1;ok;0;1;12148;18;13;0;0;0;0;252.0;0.0352
+Droit_AI_Act_emotions;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T19:56:08;1;ok;0;1;14152;7;13;0;0;1;2;52.0;0.052
+Droit_AI_Act_emotions;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T19:57:04;1;ok;0;1;10717;6;9;0;0;0;2;52.0;0.0361
+Droit_AI_Act_emotions;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T19:58:08;1;ok;0;1;15320;9;10;0;0;1;5;92.0;0.0502
+Droit_AI_Act_emotions;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T19:59:25;1;ok;0;1;9199;9;5;0;0;0;4;65.0;0.0519
+Droit_AI_Act_emotions;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:00:59;1;ok;0;1;13981;14;11;0;0;1;4;146.0;0.0247
+Droit_AI_Act_emotions;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:04:26;1;ok;0;1;12871;15;13;0;0;0;0;163.0;0.0262
+Droit_AI_Act_emotions;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:07:16;1;ok;0;1;13434;10;16;0;0;1;1;123.0;0.0301
+Droit_AI_Act_emotions;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:10:33;1;ok;0;1;12410;10;15;0;0;1;0;123.0;0.025
+Droit_AI_Act_emotions;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:56:15;1;ok;0;1;13286;8;15;1;0;0;4;44.0;0.0431
+Droit_AI_Act_emotions;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:57:13;1;ok;0;1;11544;7;15;0;0;0;1;71.0;0.0435
+Droit_AI_Act_emotions;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:58:25;1;ok;0;1;12276;8;12;0;0;0;4;47.0;0.0317
+Droit_AI_Act_emotions;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:59:40;1;ok;0;1;14368;7;13;1;0;0;2;42.0;0.0363
+Droit_AI_Act_emotions;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:10:55;1;ok;0;1;5026;19;9;0;0;0;0;100.0;0.0174
+Droit_AI_Act_emotions;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:11:10;1;ok;0;1;6268;8;12;1;0;0;0;48.0;0.0089
+Droit_AI_Act_emotions;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:12:00;1;ok;0;1;4576;14;9;0;0;1;0;67.0;0.0115
+Droit_AI_Act_emotions;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:12:36;1;ok;0;1;5888;7;7;2;1;0;0;41.0;0.0091
+Droit_AI_Act_emotions;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:09:44;1;ok;0;1;4119;2;7;0;0;1;0;11.0;0.0084
+Droit_AI_Act_emotions;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:10:04;1;ok;0;1;4527;2;14;0;0;1;0;11.0;0.0092
+Droit_AI_Act_emotions;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:10:34;1;ok;0;1;4549;4;12;2;0;0;0;15.0;0.0097
+Droit_AI_Act_emotions;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:10:52;1;ok;0;1;5828;3;10;0;0;1;0;17.0;0.0101
+Droit_AI_Act_emotions;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T20:00:24;1;ok;0;1;4287;4;0;0;0;0;0;35.0;0.0056
+Droit_AI_Act_emotions;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T20:03:38;1;ok;0;1;4545;7;0;0;0;0;0;48.0;0.0067
+Droit_AI_Act_emotions;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T20:06:17;1;ok;0;1;5241;4;0;0;0;0;0;49.0;0.0093
+Droit_AI_Act_emotions;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T20:09:38;1;ok;0;1;4213;4;0;0;0;0;0;55.0;0.0079
+Droit_AI_Act_emotions;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T19:56:00;2;ok;0;1;3229;2;0;0;0;0;0;9.0;0.0066
+Droit_AI_Act_emotions;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T19:57:02;1;ok;0;1;3748;2;0;0;0;0;0;11.0;0.0074
+Droit_AI_Act_emotions;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T19:57:58;1;ok;0;1;3281;3;0;0;0;0;0;10.0;0.0069
+Droit_AI_Act_emotions;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T19:59:14;1;ok;0;1;3738;2;0;0;0;0;0;11.0;0.0069
+Droit_enregistrement_temps_travail;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T20:18:41;1;ok;0;1;10698;8;10;0;0;2;0;96.0;0.017
+Droit_enregistrement_temps_travail;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T20:21:01;1;ok;0;1;15203;14;17;0;0;1;0;200.0;0.0398
+Droit_enregistrement_temps_travail;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T20:24:24;1;ok;0;1;19129;14;25;1;0;1;0;195.0;0.036
+Droit_enregistrement_temps_travail;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T20:27:40;1;ok;0;1;15499;13;17;0;0;1;0;148.0;0.0243
+Droit_enregistrement_temps_travail;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T20:12:51;1;ok;0;1;17255;7;16;0;0;1;1;68.0;0.0517
+Droit_enregistrement_temps_travail;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T20:14:51;1;ok;0;1;13784;9;5;0;0;1;5;65.0;0.0519
+Droit_enregistrement_temps_travail;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T20:16:10;1;ok;0;1;10078;8;7;0;0;0;5;50.0;0.0456
+Droit_enregistrement_temps_travail;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T20:17:26;1;ok;0;1;15546;9;16;0;0;0;2;84.0;0.0642
+Droit_enregistrement_temps_travail;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:19:15;1;ok;0;1;16490;13;19;0;0;4;0;97.0;0.0213
+Droit_enregistrement_temps_travail;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:21:25;1;ok;0;1;15058;13;16;0;0;1;0;130.0;0.0205
+Droit_enregistrement_temps_travail;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:25:01;1;ok;0;1;13392;12;15;0;0;2;0;113.0;0.0208
+Droit_enregistrement_temps_travail;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:28:24;2;ok;0;1;14219;11;19;0;0;2;0;103.0;0.0209
+Droit_enregistrement_temps_travail;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:14:02;1;ok;0;1;10910;7;10;0;0;1;3;78.0;0.0353
+Droit_enregistrement_temps_travail;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:15:22;1;ok;0;1;14741;6;13;0;0;1;1;47.0;0.0417
+Droit_enregistrement_temps_travail;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:16:18;1;ok;0;1;10425;6;10;0;0;0;2;73.0;0.0285
+Droit_enregistrement_temps_travail;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:17:32;1;ok;0;1;13866;8;12;0;0;2;2;44.0;0.0457
+Droit_enregistrement_temps_travail;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:13:46;1;ok;0;1;8998;11;14;0;1;1;0;47.0;0.0115
+Droit_enregistrement_temps_travail;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:13:50;1;ok;0;1;7129;10;13;0;0;1;0;60.0;0.0116
+Droit_enregistrement_temps_travail;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:14:34;1;ok;0;1;9035;7;23;6;4;1;0;43.0;0.0086
+Droit_enregistrement_temps_travail;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:14:52;1;ok;0;1;6491;6;13;1;0;0;0;37.0;0.0073
+Droit_enregistrement_temps_travail;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:13:08;1;ok;0;1;5333;3;14;0;0;0;0;22.0;0.0111
+Droit_enregistrement_temps_travail;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:13:20;1;ok;0;1;5665;2;10;0;0;0;0;12.0;0.0097
+Droit_enregistrement_temps_travail;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:13:33;1;ok;0;1;5979;4;13;0;0;1;1;15.0;0.0115
+Droit_enregistrement_temps_travail;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:13:34;1;ok;0;1;4687;2;9;0;0;1;0;11.0;0.0092
+Droit_enregistrement_temps_travail;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T20:18:18;1;ok;0;1;3638;3;0;0;0;0;0;24.0;0.0053
+Droit_enregistrement_temps_travail;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T20:20:19;1;ok;0;1;5261;10;0;0;0;0;0;65.0;0.0111
+Droit_enregistrement_temps_travail;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T20:23:52;2;ok;0;1;5719;8;12;1;1;2;0;64.0;0.0093
+Droit_enregistrement_temps_travail;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T20:27:01;1;ok;0;1;5060;10;0;0;0;0;0;52.0;0.0099
+Droit_enregistrement_temps_travail;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T20:12:40;1;ok;0;1;3570;2;0;0;0;0;0;11.0;0.0073
+Droit_enregistrement_temps_travail;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T20:14:36;1;ok;0;1;3737;3;0;0;0;0;0;15.0;0.0089
+Droit_enregistrement_temps_travail;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T20:15:56;1;ok;0;1;3331;4;0;0;0;0;0;22.0;0.0103
+Droit_enregistrement_temps_travail;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T20:17:01;1;ok;0;1;3301;2;0;0;0;0;0;25.0;0.0071
+Droit_treve_hivernale;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T19:48:51;1;ok;0;1;9294;19;7;0;0;0;7;169.0;0.0295
+Droit_treve_hivernale;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T19:50:50;2;ok;0;1;12990;16;15;0;0;1;0;168.0;0.0252
+Droit_treve_hivernale;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T19:53:14;1;ok;0;1;10739;11;12;1;1;0;0;70.0;0.0176
+Droit_treve_hivernale;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T19:54:14;1;ok;0;1;11837;14;12;0;0;1;1;88.0;0.0206
+Droit_treve_hivernale;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T19:44:53;1;ok;0;1;11707;8;8;0;0;0;3;56.0;0.0373
+Droit_treve_hivernale;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T19:45:55;1;ok;0;1;11676;6;7;0;0;0;3;61.0;0.0452
+Droit_treve_hivernale;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T19:46:40;1;ok;0;1;8317;8;5;0;0;0;5;57.0;0.0371
+Droit_treve_hivernale;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T19:47:39;1;ok;0;1;11627;6;9;1;1;0;3;75.0;0.0385
+Droit_treve_hivernale;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:48:55;1;ok;0;1;10128;12;12;0;0;0;0;89.0;0.0131
+Droit_treve_hivernale;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:51:41;1;ok;0;1;11739;16;12;0;0;0;0;80.0;0.018
+Droit_treve_hivernale;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:53:41;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Droit_treve_hivernale;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:54:26;1;ok;0;1;10079;18;9;0;0;1;6;108.0;0.0182
+Droit_treve_hivernale;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:45:21;1;ok;0;1;11930;5;14;0;0;1;1;31.0;0.0273
+Droit_treve_hivernale;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:45:58;1;ok;0;1;10689;4;8;0;0;0;1;31.0;0.0304
+Droit_treve_hivernale;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:46:56;1;ok;0;1;10830;4;14;1;1;0;0;39.0;0.0274
+Droit_treve_hivernale;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:47:46;1;ok;0;1;10269;7;9;0;0;0;3;33.0;0.0296
+Droit_treve_hivernale;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:08:01;1;ok;0;1;4552;12;6;0;0;0;3;73.0;0.0085
+Droit_treve_hivernale;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:08:11;1;ok;0;1;4833;11;11;1;1;1;0;49.0;0.0082
+Droit_treve_hivernale;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:09:01;1;ok;0;1;6025;8;15;0;0;2;0;41.0;0.0077
+Droit_treve_hivernale;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:09:15;1;ok;0;1;5703;8;10;0;0;1;0;48.0;0.009
+Droit_treve_hivernale;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:07:35;1;ok;0;1;3888;4;9;0;0;0;0;15.0;0.0082
+Droit_treve_hivernale;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:07:46;1;ok;0;1;3803;2;7;0;0;0;0;11.0;0.0075
+Droit_treve_hivernale;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:07:52;1;ok;0;1;3743;2;6;0;0;1;0;8.0;0.0064
+Droit_treve_hivernale;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:07:59;1;ok;0;1;4219;2;9;0;0;0;0;11.0;0.0079
+Droit_treve_hivernale;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T19:48:21;1;ok;0;1;2313;6;0;0;0;0;0;30.0;0.0046
+Droit_treve_hivernale;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T19:50:34;2;tour incomplet (arrêt après une recherche);0;0;0;3;0;0;0;0;0;8.0;0.0012
+Droit_treve_hivernale;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T19:53:08;2;tour incomplet (arrêt après une recherche);0;0;0;3;0;0;0;0;0;6.0;0.0012
+Droit_treve_hivernale;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T19:54:08;2;tour incomplet (arrêt après une recherche);0;0;0;3;0;0;0;0;0;6.0;0.0011
+Droit_treve_hivernale;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T19:44:47;1;ok;0;1;2351;2;0;0;0;0;0;6.0;0.0048
+Droit_treve_hivernale;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T19:45:51;1;ok;0;1;2315;2;0;0;0;0;0;7.0;0.005
+Droit_treve_hivernale;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T19:46:31;1;ok;0;1;2354;2;0;0;0;0;0;9.0;0.006
+Droit_treve_hivernale;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T19:47:38;1;ok;0;1;2789;2;0;0;0;0;0;8.0;0.006
+Pression_fiscale_Belgique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T18:57:32;1;ok;0;1;22643;17;26;0;1;3;0;268.0;0.0424
+Pression_fiscale_Belgique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T19:02:43;1;ok;0;1;17034;15;21;0;0;2;0;171.0;0.0375
+Pression_fiscale_Belgique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T19:05:20;1;ok;0;1;18194;14;23;0;1;2;0;189.0;0.0432
+Pression_fiscale_Belgique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T19:08:31;1;ok;0;1;18365;28;24;0;0;5;0;153.0;0.0331
+Pression_fiscale_Belgique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T18:53:16;1;ok;0;1;12498;10;13;1;1;1;3;73.0;0.0509
+Pression_fiscale_Belgique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T18:54:18;1;ok;0;1;11196;14;7;0;0;2;7;82.0;0.0653
+Pression_fiscale_Belgique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T18:55:16;1;ok;0;1;12609;5;13;0;0;0;0;29.0;0.0352
+Pression_fiscale_Belgique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T18:55:59;1;ok;0;1;11768;11;7;0;0;1;3;158.0;0.0531
+Pression_fiscale_Belgique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T18:58:38;1;ok;0;1;16909;10;21;0;0;5;0;243.0;0.037
+Pression_fiscale_Belgique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:03:00;1;ok;0;1;19744;16;24;1;1;2;0;95.0;0.0181
+Pression_fiscale_Belgique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:05:37;1;ok;0;1;14804;11;19;0;0;1;1;144.0;0.0278
+Pression_fiscale_Belgique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:08:49;1;ok;0;1;16448;12;29;0;2;6;0;194.0;0.031
+Pression_fiscale_Belgique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T18:53:28;1;ok;0;1;12803;6;17;1;0;1;2;38.0;0.0354
+Pression_fiscale_Belgique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T18:54:31;1;ok;0;1;15630;4;17;0;0;1;0;34.0;0.0344
+Pression_fiscale_Belgique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T18:55:41;1;ok;0;1;13688;4;14;0;0;0;0;46.0;0.0403
+Pression_fiscale_Belgique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T18:56:28;1;ok;0;1;12896;8;14;0;0;1;3;49.0;0.0457
+Pression_fiscale_Belgique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T00:59:48;2;ok;0;1;10221;8;21;0;0;5;0;47.0;0.0109
+Pression_fiscale_Belgique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T00:59:32;1;ok;0;1;8238;8;20;1;1;3;0;50.0;0.0103
+Pression_fiscale_Belgique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:00:33;2;tour incomplet (arrêt après une recherche);0;0;0;7;0;0;0;0;0;10.0;0.0014
+Pression_fiscale_Belgique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:00:37;1;ok;0;1;10016;6;24;1;1;1;0;59.0;0.0109
+Pression_fiscale_Belgique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T00:58:55;1;ok;0;1;6998;3;17;1;0;0;0;16.0;0.0135
+Pression_fiscale_Belgique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T00:58:55;1;ok;0;1;5644;2;11;0;0;0;0;16.0;0.0104
+Pression_fiscale_Belgique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T00:59:13;1;ok;0;1;5917;3;13;0;0;0;0;14.0;0.0121
+Pression_fiscale_Belgique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T00:59:13;1;ok;0;1;5766;4;15;0;0;0;0;17.0;0.0123
+Pression_fiscale_Belgique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T18:57:24;2;tour incomplet (arrêt après une recherche);0;0;0;5;0;0;0;0;0;8.0;0.0013
+Pression_fiscale_Belgique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T19:02:10;2;ok;0;1;5299;10;0;0;0;0;0;49.0;0.0069
+Pression_fiscale_Belgique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T19:04:38;1;ok;0;1;5357;8;0;0;0;0;0;42.0;0.0068
+Pression_fiscale_Belgique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T19:08:09;2;ok;0;1;4921;9;1;0;0;1;0;39.0;0.0055
+Pression_fiscale_Belgique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T18:53:16;1;ok;0;1;3611;2;0;0;0;0;0;11.0;0.0067
+Pression_fiscale_Belgique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T18:54:08;1;ok;0;1;3170;2;0;0;0;0;0;10.0;0.006
+Pression_fiscale_Belgique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T18:55:08;1;ok;0;1;3590;2;0;0;0;0;0;8.0;0.0064
+Pression_fiscale_Belgique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T18:55:46;1;ok;0;1;3813;2;0;0;0;0;0;13.0;0.0079
+Progessivite_impot;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T19:19:22;1;ok;0;1;23553;24;33;1;1;6;0;275.0;0.0423
+Progessivite_impot;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T19:25:13;1;ok;0;1;23330;22;35;0;3;4;0;286.0;0.0522
+Progessivite_impot;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T19:30:49;1;ok;0;1;16109;16;19;0;0;7;0;139.0;0.0345
+Progessivite_impot;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T19:33:33;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Progessivite_impot;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T19:11:38;1;ok;0;1;14642;15;6;0;0;0;6;127.0;0.0659
+Progessivite_impot;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T19:13:20;1;ok;0;1;16648;9;10;0;1;0;3;95.0;0.0629
+Progessivite_impot;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T19:15:20;1;ok;0;1;18208;12;15;0;1;0;3;116.0;0.0822
+Progessivite_impot;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T19:17:17;1;ok;0;1;14105;11;10;0;0;2;3;123.0;0.0805
+Progessivite_impot;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:21:34;1;ok;0;1;20009;22;25;0;2;7;0;276.0;0.0366
+Progessivite_impot;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:26:22;1;ok;0;1;22293;14;34;1;1;3;0;264.0;0.0414
+Progessivite_impot;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:31:23;1;ok;0;1;19455;16;27;0;0;6;0;120.0;0.03
+Progessivite_impot;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:33:45;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Progessivite_impot;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:12:07;1;ok;0;1;15111;7;12;0;0;1;1;47.0;0.0402
+Progessivite_impot;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:13:45;1;ok;0;1;15013;6;14;0;0;0;1;106.0;0.0556
+Progessivite_impot;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:15:33;1;ok;0;1;20219;10;19;0;1;1;3;94.0;0.0712
+Progessivite_impot;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:17:39;1;ok;0;1;18905;7;22;0;0;1;0;63.0;0.047
+Progessivite_impot;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:02:00;1;ok;0;1;15082;16;25;2;0;5;0;130.0;0.0225
+Progessivite_impot;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:02:14;1;ok;0;1;11758;14;20;0;0;4;0;70.0;0.0147
+Progessivite_impot;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:03:27;1;ok;0;1;10454;19;26;1;2;5;0;122.0;0.0216
+Progessivite_impot;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:04:12;1;ok;0;1;14056;13;29;0;0;2;0;83.0;0.016
+Progessivite_impot;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:00:43;1;ok;0;1;9206;6;18;0;0;2;0;32.0;0.0212
+Progessivite_impot;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:01:16;1;ok;0;1;8863;6;15;0;0;3;0;31.0;0.0197
+Progessivite_impot;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:01:37;1;ok;0;1;9506;5;14;0;1;0;0;21.0;0.0197
+Progessivite_impot;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:01:49;1;ok;0;1;9039;6;18;1;0;1;0;22.0;0.0167
+Progessivite_impot;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T19:18:45;1;ok;0;1;11944;16;0;0;0;0;0;169.0;0.0189
+Progessivite_impot;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T19:24:04;1;ok;0;1;8801;13;0;0;0;0;0;69.0;0.0114
+Progessivite_impot;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T19:30:06;1;ok;0;1;5453;14;0;0;0;0;0;76.0;0.0122
+Progessivite_impot;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T19:33:30;2;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Progessivite_impot;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T19:11:07;1;ok;0;1;6641;5;8;0;0;0;0;29.0;0.0208
+Progessivite_impot;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T19:12:56;1;ok;0;1;7495;6;0;0;0;0;0;24.0;0.0153
+Progessivite_impot;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T19:14:57;1;ok;0;1;5354;5;0;0;0;0;0;23.0;0.0106
+Progessivite_impot;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T19:17:10;1;ok;0;1;7182;6;0;0;0;0;0;29.0;0.0145
+Sante_jeune_intermittent;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T20:48:12;1;ok;0;1;16567;23;18;0;0;5;4;166.0;0.0275
+Sante_jeune_intermittent;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T20:50:53;1;ok;0;1;15523;10;16;0;0;4;0;140.0;0.0229
+Sante_jeune_intermittent;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T20:53:48;1;ok;0;1;14907;14;13;0;0;3;0;116.0;0.0223
+Sante_jeune_intermittent;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T20:57:02;1;ok;0;1;14913;18;15;0;0;4;3;136.0;0.0304
+Sante_jeune_intermittent;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T20:43:11;1;ok;0;1;11718;6;9;0;0;2;1;27.0;0.0348
+Sante_jeune_intermittent;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T20:44:47;1;ok;0;1;13321;13;10;0;0;2;7;85.0;0.0454
+Sante_jeune_intermittent;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T20:45:45;1;ok;0;1;12108;13;8;0;0;2;5;107.0;0.049
+Sante_jeune_intermittent;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T20:47:19;1;ok;0;1;12478;6;13;0;0;5;1;38.0;0.0395
+Sante_jeune_intermittent;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:48:34;1;ok;0;1;18033;15;18;0;0;9;0;125.0;0.0228
+Sante_jeune_intermittent;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:50:59;1;ok;0;1;16285;12;19;0;0;4;0;166.0;0.0249
+Sante_jeune_intermittent;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:54:29;1;ok;0;1;19219;18;21;0;0;8;0;153.0;0.0269
+Sante_jeune_intermittent;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:57:13;1;ok;0;1;17280;18;19;0;0;7;0;167.0;0.0266
+Sante_jeune_intermittent;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:43:41;1;ok;0;1;13238;10;10;0;1;3;5;55.0;0.0374
+Sante_jeune_intermittent;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:45:05;1;ok;0;1;11741;5;11;0;0;3;1;29.0;0.0295
+Sante_jeune_intermittent;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:46:13;1;ok;0;1;16363;10;13;0;1;1;2;56.0;0.0551
+Sante_jeune_intermittent;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:47:34;1;ok;0;1;13114;8;11;0;0;2;4;36.0;0.0341
+Sante_jeune_intermittent;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:19:18;2;tour incomplet (arrêt après une recherche);0;0;0;3;0;0;0;0;0;5.0;0.0012
+Sante_jeune_intermittent;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:19:18;2;ok;0;1;12182;14;23;0;0;12;0;68.0;0.0125
+Sante_jeune_intermittent;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:19:23;1;ok;0;1;8325;6;19;0;0;6;0;47.0;0.0097
+Sante_jeune_intermittent;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:20:20;1;ok;0;1;5529;5;10;0;0;5;0;26.0;0.0059
+Sante_jeune_intermittent;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:18:03;1;ok;0;1;4000;3;5;0;0;2;1;15.0;0.0084
+Sante_jeune_intermittent;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:18:29;1;ok;0;1;4624;3;8;0;0;4;0;12.0;0.0084
+Sante_jeune_intermittent;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:18:49;1;ok;0;1;4339;5;8;0;0;2;1;13.0;0.0099
+Sante_jeune_intermittent;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:18:52;1;ok;0;1;4211;3;10;0;0;4;0;11.0;0.0082
+Sante_jeune_intermittent;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T20:48:06;2;ok;0;1;4045;7;0;0;0;0;0;28.0;0.0047
+Sante_jeune_intermittent;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T20:50:47;2;tour incomplet (arrêt après une recherche);0;0;0;4;0;0;0;0;0;6.0;0.0012
+Sante_jeune_intermittent;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T20:53:20;2;ok;0;1;5410;10;0;0;0;0;0;68.0;0.0064
+Sante_jeune_intermittent;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T20:55:55;2;ok;0;1;5864;12;0;0;0;0;0;67.0;0.008
+Sante_jeune_intermittent;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T20:42:55;1;ok;0;1;3313;2;0;0;0;0;0;16.0;0.0071
+Sante_jeune_intermittent;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T20:44:39;1;ok;0;1;3303;2;0;0;0;0;0;8.0;0.0062
+Sante_jeune_intermittent;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T20:45:35;1;ok;0;1;2989;2;0;0;0;0;0;10.0;0.0056
+Sante_jeune_intermittent;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T20:47:10;1;ok;0;1;3646;2;0;0;0;0;0;9.0;0.0062
+Sante_pollution_air_deces;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T21:03:54;1;ok;0;1;15001;11;15;0;0;0;0;204.0;0.0368
+Sante_pollution_air_deces;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T21:05:54;1;ok;0;1;14351;13;18;0;0;1;0;156.0;0.0291
+Sante_pollution_air_deces;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T21:09:07;1;ok;0;1;11248;9;10;0;0;0;2;126.0;0.0224
+Sante_pollution_air_deces;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T21:11:08;1;ok;0;1;13507;13;17;0;0;1;0;158.0;0.0336
+Sante_pollution_air_deces;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T20:59:44;1;ok;0;1;9839;6;8;1;0;2;3;62.0;0.042
+Sante_pollution_air_deces;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T21:00:48;1;ok;0;1;10361;8;7;0;0;0;4;54.0;0.0404
+Sante_pollution_air_deces;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T21:01:42;1;ok;0;1;7818;8;4;0;0;0;3;50.0;0.0332
+Sante_pollution_air_deces;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T21:02:39;1;ok;0;1;10566;8;8;1;0;0;3;49.0;0.0414
+Sante_pollution_air_deces;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:03:54;1;ok;0;1;13548;10;12;1;0;2;3;84.0;0.0192
+Sante_pollution_air_deces;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:07:22;1;ok;0;1;10428;9;12;0;0;0;0;77.0;0.0165
+Sante_pollution_air_deces;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:09:10;1;ok;0;1;11194;9;12;0;1;0;2;91.0;0.0179
+Sante_pollution_air_deces;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:11:14;1;ok;0;1;9605;13;9;1;1;1;3;76.0;0.0179
+Sante_pollution_air_deces;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:00:03;1;ok;0;1;9325;6;7;0;0;0;2;35.0;0.0324
+Sante_pollution_air_deces;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:00:55;1;ok;0;1;10013;4;10;0;0;1;1;38.0;0.0311
+Sante_pollution_air_deces;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:01:42;1;ok;0;1;9585;7;8;0;0;1;3;91.0;0.0339
+Sante_pollution_air_deces;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:03:15;1;ok;0;1;8719;3;9;0;0;1;0;38.0;0.0251
+Sante_pollution_air_deces;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:21:04;1;ok;0;1;4964;8;9;0;0;0;1;32.0;0.0067
+Sante_pollution_air_deces;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:21:14;2;ok;0;1;5106;7;8;0;0;0;0;61.0;0.0119
+Sante_pollution_air_deces;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:21:39;1;ok;0;1;5749;10;9;0;0;0;3;84.0;0.0105
+Sante_pollution_air_deces;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:22:17;1;ok;0;1;4967;5;8;0;0;0;0;37.0;0.0086
+Sante_pollution_air_deces;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:20:36;1;ok;0;1;3384;2;8;0;0;0;0;8.0;0.0068
+Sante_pollution_air_deces;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:20:45;1;ok;0;1;3499;2;8;0;0;1;0;10.0;0.0075
+Sante_pollution_air_deces;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:20:57;1;ok;0;1;3142;2;7;0;0;0;0;7.0;0.0065
+Sante_pollution_air_deces;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:20:58;1;ok;0;1;3762;2;7;1;1;0;0;9.0;0.0076
+Sante_pollution_air_deces;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T21:03:29;1;ok;0;1;2719;8;0;0;0;0;0;25.0;0.0046
+Sante_pollution_air_deces;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T21:05:20;1;ok;0;1;3902;8;0;0;0;0;0;34.0;0.0063
+Sante_pollution_air_deces;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T21:08:41;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;26.0;0.0
+Sante_pollution_air_deces;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T21:10:43;1;ok;0;1;2836;7;0;0;0;0;0;26.0;0.0046
+Sante_pollution_air_deces;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T20:59:35;2;ok;0;1;2199;2;0;0;0;0;0;8.0;0.0055
+Sante_pollution_air_deces;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T21:00:46;2;ok;0;1;2139;3;0;0;0;0;0;9.0;0.0053
+Sante_pollution_air_deces;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T21:01:35;1;ok;0;1;1771;2;0;0;0;0;0;7.0;0.004
+Sante_pollution_air_deces;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T21:02:33;1;ok;0;1;2026;2;0;0;0;0;0;7.0;0.0045
+Sante_rougeole;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T20:34:40;1;ok;0;1;13846;8;15;1;0;3;0;69.0;0.0183
+Sante_rougeole;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T20:36:19;1;ok;0;1;13262;17;16;0;0;2;5;157.0;0.0318
+Sante_rougeole;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T20:39:21;1;ok;0;1;17274;10;22;1;1;3;0;196.0;0.0302
+Sante_rougeole;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T20:42:26;1;ok;0;1;18688;10;22;0;0;4;0;151.0;0.0308
+Sante_rougeole;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T20:30:13;1;ok;0;1;12528;9;12;0;0;9;3;42.0;0.0407
+Sante_rougeole;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T20:31:14;1;ok;0;1;13483;14;7;0;0;3;6;70.0;0.05
+Sante_rougeole;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T20:32:25;1;ok;0;1;14052;8;11;0;0;6;3;48.0;0.0485
+Sante_rougeole;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T20:33:22;1;ok;0;1;11201;10;8;0;0;4;5;70.0;0.0446
+Sante_rougeole;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:35:12;1;ok;0;1;13941;12;18;0;1;5;0;138.0;0.0244
+Sante_rougeole;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:37:55;2;ok;0;1;13234;15;12;0;0;5;5;103.0;0.0219
+Sante_rougeole;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:39:47;2;ok;0;1;13468;15;17;0;0;3;0;134.0;0.0226
+Sante_rougeole;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:42:40;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Sante_rougeole;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T20:30:22;1;ok;0;1;11622;6;8;0;0;2;2;58.0;0.0346
+Sante_rougeole;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T20:31:25;1;ok;0;1;12556;6;17;0;0;6;1;53.0;0.0328
+Sante_rougeole;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T20:32:32;1;ok;0;1;14617;7;13;0;0;3;2;51.0;0.0397
+Sante_rougeole;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T20:33:25;1;ok;0;1;13862;8;12;0;0;3;4;73.0;0.0447
+Sante_rougeole;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:16:13;2;ok;0;1;5833;6;12;0;0;3;0;38.0;0.0082
+Sante_rougeole;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:16:13;1;ok;0;1;7914;11;18;0;0;6;0;75.0;0.0129
+Sante_rougeole;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:16:51;1;ok;0;1;13218;14;23;1;0;3;0;70.0;0.0206
+Sante_rougeole;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:17:30;1;ok;0;1;5301;14;11;0;0;3;0;78.0;0.0146
+Sante_rougeole;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:15:22;1;ok;0;1;4600;2;10;0;0;3;0;36.0;0.0103
+Sante_rougeole;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:15:31;1;ok;0;1;5223;2;7;0;0;2;0;12.0;0.0095
+Sante_rougeole;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:15:43;1;ok;0;1;5694;4;12;0;0;2;0;21.0;0.0117
+Sante_rougeole;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:15:59;1;ok;0;1;4961;3;12;1;1;2;0;13.0;0.0107
+Sante_rougeole;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T20:34:48;2;tour incomplet (arrêt après une recherche);0;0;0;5;0;0;0;0;0;24.0;0.0019
+Sante_rougeole;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T20:36:08;2;tour incomplet (arrêt après une recherche);0;0;0;4;0;0;0;0;0;12.0;0.0011
+Sante_rougeole;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T20:39:08;2;tour incomplet (arrêt après une recherche);0;0;0;5;0;0;0;0;0;13.0;0.0016
+Sante_rougeole;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T20:42:14;2;tour incomplet (arrêt après une recherche);0;0;0;6;0;0;0;0;0;12.0;0.002
+Sante_rougeole;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T20:30:12;1;ok;0;1;3371;2;0;0;0;0;0;11.0;0.0069
+Sante_rougeole;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T20:30:57;1;ok;0;1;3483;2;0;0;0;0;0;17.0;0.0064
+Sante_rougeole;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T20:32:20;1;ok;0;1;2989;2;0;0;0;0;0;12.0;0.0062
+Sante_rougeole;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T20:33:13;1;ok;0;1;3133;2;0;0;0;0;0;9.0;0.0059
+Science_pompe_a_chaleur_froid;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T21:16:32;1;ok;0;1;13906;18;16;0;0;5;0;127.0;0.0283
+Science_pompe_a_chaleur_froid;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T21:19:19;1;ok;0;1;12642;17;12;0;0;2;4;100.0;0.0232
+Science_pompe_a_chaleur_froid;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T21:21:28;1;ok;0;1;16493;26;19;0;1;1;7;210.0;0.0452
+Science_pompe_a_chaleur_froid;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T21:23:32;1;ok;0;1;14690;16;17;0;0;3;3;153.0;0.0263
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T21:12:41;1;ok;0;1;12208;6;10;0;0;1;2;56.0;0.0399
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T21:14:10;1;ok;0;1;8529;8;4;0;0;1;4;38.0;0.0325
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T21:14:56;1;ok;0;1;10879;9;7;0;0;1;2;63.0;0.0481
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T21:15:51;1;ok;0;1;12999;5;9;0;0;1;0;38.0;0.0376
+Science_pompe_a_chaleur_froid;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:17:59;1;ok;0;1;11938;15;14;0;0;2;3;107.0;0.0207
+Science_pompe_a_chaleur_froid;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:19:47;1;ok;0;1;15769;12;21;0;0;1;0;98.0;0.0239
+Science_pompe_a_chaleur_froid;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:21:56;1;ok;0;1;11976;11;17;0;0;2;0;81.0;0.017
+Science_pompe_a_chaleur_froid;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:25:05;1;ok;0;1;18341;14;25;0;0;3;0;154.0;0.0251
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:13:41;1;ok;0;1;8858;9;5;0;0;1;3;60.0;0.0384
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:14:41;1;ok;0;1;11908;5;11;0;0;2;0;33.0;0.0279
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:15:16;1;ok;0;1;11161;4;13;0;0;2;0;26.0;0.023
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:16:00;1;ok;0;1;10144;5;12;0;0;2;1;31.0;0.026
+Science_pompe_a_chaleur_froid;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:23:18;1;ok;0;1;10755;18;36;2;1;1;0;74.0;0.0157
+Science_pompe_a_chaleur_froid;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:23:22;1;ok;0;1;7752;12;18;0;0;2;0;75.0;0.0092
+Science_pompe_a_chaleur_froid;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:24:36;1;ok;0;1;4747;22;10;0;0;0;0;110.0;0.0115
+Science_pompe_a_chaleur_froid;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:24:40;1;ok;0;1;4218;14;8;0;0;2;0;93.0;0.0099
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:22:55;1;ok;0;1;5235;2;8;0;0;1;0;10.0;0.0085
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:23:03;1;ok;0;1;3790;2;7;0;0;1;0;7.0;0.0068
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:23:06;1;ok;0;1;4534;2;8;0;0;2;0;11.0;0.0079
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:23:12;1;ok;0;1;4260;2;8;0;0;4;0;9.0;0.0074
+Science_pompe_a_chaleur_froid;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T21:16:31;1;ok;0;1;5096;14;0;0;0;0;0;89.0;0.0078
+Science_pompe_a_chaleur_froid;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T21:18:51;1;ok;0;1;3825;4;0;0;0;0;0;28.0;0.005
+Science_pompe_a_chaleur_froid;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T21:21:00;1;ok;0;1;4440;6;0;0;0;0;0;56.0;0.0073
+Science_pompe_a_chaleur_froid;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T21:23:19;1;ok;0;1;2835;2;0;0;0;0;0;13.0;0.0028
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T21:12:34;1;ok;0;1;2551;1;0;0;0;0;0;8.0;0.0045
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T21:14:00;2;ok;0;1;2440;2;0;0;0;0;0;10.0;0.0046
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T21:14:48;1;ok;0;1;2568;2;0;0;0;0;0;8.0;0.005
+Science_pompe_a_chaleur_froid;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T21:15:42;1;ok;0;1;2865;2;0;0;0;0;0;9.0;0.0056
+Science_rendement_photovoltaique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T21:48:11;1;ok;0;1;12291;28;13;0;0;3;5;194.0;0.0359
+Science_rendement_photovoltaique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T21:51:47;1;ok;0;1;16669;23;21;1;1;7;1;269.0;0.0423
+Science_rendement_photovoltaique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T21:55:56;1;ok;0;1;11350;21;14;0;0;5;7;147.0;0.0278
+Science_rendement_photovoltaique;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T21:58:57;1;ok;0;1;10840;18;10;0;0;3;4;174.0;0.0283
+Science_rendement_photovoltaique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T21:43:37;1;ok;0;1;11168;4;10;0;0;3;1;36.0;0.0366
+Science_rendement_photovoltaique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T21:44:52;1;ok;0;1;10113;11;8;0;0;3;3;49.0;0.0423
+Science_rendement_photovoltaique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T21:45:54;1;ok;0;1;9511;11;9;0;1;3;3;60.0;0.0462
+Science_rendement_photovoltaique;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T21:46:59;1;ok;0;1;11641;9;9;0;0;3;4;52.0;0.0385
+Science_rendement_photovoltaique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:48:29;1;ok;0;1;13583;12;20;0;0;5;0;129.0;0.0237
+Science_rendement_photovoltaique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:52:04;1;ok;0;1;12007;17;15;0;0;5;5;150.0;0.0217
+Science_rendement_photovoltaique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:56:56;1;ok;0;1;13051;18;17;0;0;5;0;129.0;0.0257
+Science_rendement_photovoltaique;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:59:44;1;ok;0;1;13645;16;14;0;0;6;0;180.0;0.0265
+Science_rendement_photovoltaique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:43:39;1;ok;0;1;7817;4;10;0;0;1;0;23.0;0.023
+Science_rendement_photovoltaique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:44:54;1;ok;0;1;9012;5;9;0;0;2;1;29.0;0.0281
+Science_rendement_photovoltaique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:46:20;1;ok;0;1;9433;5;10;0;0;0;0;31.0;0.0282
+Science_rendement_photovoltaique;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:47:34;1;ok;0;1;9911;5;9;0;0;2;1;36.0;0.0311
+Science_rendement_photovoltaique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:28:24;1;ok;0;1;2986;5;5;0;0;0;0;19.0;0.004
+Science_rendement_photovoltaique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:28:31;1;ok;0;1;4815;8;10;0;0;1;0;71.0;0.0067
+Science_rendement_photovoltaique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:29:03;2;ok;0;1;2658;21;6;0;0;1;5;90.0;0.0113
+Science_rendement_photovoltaique;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:29:44;1;ok;0;1;4054;8;12;0;0;1;0;44.0;0.0058
+Science_rendement_photovoltaique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:27:54;1;ok;0;1;3979;2;9;0;0;0;0;9.0;0.0071
+Science_rendement_photovoltaique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:28:04;1;ok;0;1;3579;2;6;1;0;0;0;8.0;0.0069
+Science_rendement_photovoltaique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:28:13;1;ok;0;1;3074;2;5;0;0;2;0;7.0;0.006
+Science_rendement_photovoltaique;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:28:21;1;ok;0;1;3361;2;6;0;0;0;0;10.0;0.0081
+Science_rendement_photovoltaique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T21:47:52;1;ok;0;1;2521;6;0;0;0;0;0;36.0;0.0053
+Science_rendement_photovoltaique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T21:51:17;1;ok;0;1;2545;4;0;0;0;0;0;30.0;0.0038
+Science_rendement_photovoltaique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T21:55:14;1;ok;0;1;2969;10;0;0;0;0;0;41.0;0.0067
+Science_rendement_photovoltaique;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T21:58:33;1;ok;0;1;3247;4;0;0;0;0;0;24.0;0.0041
+Science_rendement_photovoltaique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T21:43:31;1;ok;0;1;2348;2;0;0;0;0;0;8.0;0.0051
+Science_rendement_photovoltaique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T21:44:47;2;ok;0;1;2020;2;0;0;0;0;0;7.0;0.0045
+Science_rendement_photovoltaique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T21:45:48;2;ok;0;1;2017;1;0;0;0;0;0;6.0;0.0047
+Science_rendement_photovoltaique;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T21:46:52;1;ok;0;1;1952;2;0;0;0;0;0;7.0;0.0044
+Science_voiture_electrique_CO2;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T21:31:54;1;ok;0;1;17262;14;18;0;0;3;1;159.0;0.0284
+Science_voiture_electrique_CO2;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T21:34:35;1;ok;0;1;15628;15;21;0;0;2;1;142.0;0.0263
+Science_voiture_electrique_CO2;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T21:37:37;1;ok;0;1;14260;16;16;0;0;4;3;131.0;0.0302
+Science_voiture_electrique_CO2;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T21:40:08;1;ok;0;1;15333;18;20;2;1;2;4;201.0;0.0297
+Science_voiture_electrique_CO2;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T21:26:21;1;ok;0;1;12489;12;9;0;0;0;6;61.0;0.043
+Science_voiture_electrique_CO2;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T21:28:02;1;ok;0;1;14139;10;13;0;0;1;2;65.0;0.0557
+Science_voiture_electrique_CO2;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T21:29:07;1;ok;0;1;12318;13;10;0;0;1;6;71.0;0.0516
+Science_voiture_electrique_CO2;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T21:30:02;1;ok;0;1;12768;15;10;0;0;2;5;111.0;0.0635
+Science_voiture_electrique_CO2;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:32:10;1;ok;0;1;12264;12;16;0;1;3;0;86.0;0.0164
+Science_voiture_electrique_CO2;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:35:12;2;ok;0;1;14864;17;17;0;0;3;2;140.0;0.0235
+Science_voiture_electrique_CO2;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:37:50;1;ok;0;1;14826;12;19;0;1;1;0;126.0;0.0212
+Science_voiture_electrique_CO2;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:41:16;1;ok;0;1;13070;12;17;0;0;3;0;139.0;0.0242
+Science_voiture_electrique_CO2;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T21:27:24;1;ok;0;1;11486;7;9;0;0;2;2;48.0;0.0386
+Science_voiture_electrique_CO2;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T21:28:12;1;ok;0;1;13276;8;13;0;0;2;3;43.0;0.0407
+Science_voiture_electrique_CO2;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T21:29:10;1;ok;0;1;10534;8;9;0;0;0;4;42.0;0.0332
+Science_voiture_electrique_CO2;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T21:30:19;1;ok;0;1;14071;7;16;0;0;1;3;45.0;0.0351
+Science_voiture_electrique_CO2;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:26:44;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Science_voiture_electrique_CO2;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:26:58;1;ok;0;1;6734;10;14;0;0;3;0;55.0;0.0088
+Science_voiture_electrique_CO2;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:26:59;1;ok;0;1;7257;7;11;2;0;4;0;50.0;0.0089
+Science_voiture_electrique_CO2;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:27:49;1;ok;0;1;7821;6;10;0;0;2;0;33.0;0.0081
+Science_voiture_electrique_CO2;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:26:13;1;ok;0;1;4831;3;7;0;0;2;0;13.0;0.0106
+Science_voiture_electrique_CO2;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:26:28;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Science_voiture_electrique_CO2;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:26:29;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Science_voiture_electrique_CO2;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:26:43;1;erreur RuntimeError;1;0;0;0;0;0;0;0;0;15.0;0.0
+Science_voiture_electrique_CO2;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T21:31:06;1;ok;0;1;4761;12;0;0;0;0;0;64.0;0.0076
+Science_voiture_electrique_CO2;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T21:33:39;1;ok;0;1;6218;10;0;0;0;0;0;63.0;0.0093
+Science_voiture_electrique_CO2;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T21:37:01;1;ok;0;1;4120;7;1;0;0;1;0;36.0;0.0052
+Science_voiture_electrique_CO2;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T21:39:58;1;ok;0;1;5286;12;0;0;0;0;0;78.0;0.0089
+Science_voiture_electrique_CO2;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T21:26:08;1;ok;0;1;3304;3;0;0;0;0;0;13.0;0.0071
+Science_voiture_electrique_CO2;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T21:27:42;1;ok;0;1;3915;3;0;0;0;0;0;20.0;0.0073
+Science_voiture_electrique_CO2;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T21:28:56;1;ok;0;1;3027;2;0;0;0;0;0;10.0;0.0058
+Science_voiture_electrique_CO2;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T21:29:53;1;ok;0;1;3533;2;0;0;0;0;0;9.0;0.0072
+Taux_hallucination_LLM;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_01.txt;2026-11-24T19:38:24;1;ok;0;1;11552;14;10;0;0;0;3;133.0;0.0309
+Taux_hallucination_LLM;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_02.txt;2026-11-24T19:39:58;1;ok;0;1;13408;16;17;0;0;2;3;140.0;0.0237
+Taux_hallucination_LLM;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_03.txt;2026-11-24T19:41:53;1;ok;0;1;11763;14;14;0;0;2;0;108.0;0.0234
+Taux_hallucination_LLM;mistral-large-4;Cadre complet;Mistral_Large_4_API_Avec_cadre_04.txt;2026-11-24T19:43:38;1;ok;0;1;11882;11;14;0;0;2;0;102.0;0.0199
+Taux_hallucination_LLM;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_01.txt;2026-11-24T19:34:00;1;ok;0;1;9531;7;7;0;0;1;2;102.0;0.0339
+Taux_hallucination_LLM;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_02.txt;2026-11-24T19:35:01;1;ok;0;1;9234;7;5;0;0;0;4;80.0;0.0366
+Taux_hallucination_LLM;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_03.txt;2026-11-24T19:36:22;1;ok;0;1;11535;6;8;0;0;1;2;59.0;0.0383
+Taux_hallucination_LLM;zai-glm-5-3;Cadre complet;Mistral_GLM_5-3_API_Avec_cadre_04.txt;2026-11-24T19:37:19;1;ok;0;1;8920;10;7;0;0;1;4;65.0;0.0487
+Taux_hallucination_LLM;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:38:25;1;ok;0;1;10780;10;9;0;0;0;1;66.0;0.0164
+Taux_hallucination_LLM;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:40:40;1;ok;0;1;7904;8;9;0;0;1;0;51.0;0.0115
+Taux_hallucination_LLM;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:42:19;1;ok;0;1;10879;11;17;0;0;0;0;56.0;0.0142
+Taux_hallucination_LLM;mistral-large-4;Fact-checking seul;Mistral_Large_4_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:43:43;1;ok;0;1;8250;10;10;0;0;0;3;63.0;0.0148
+Taux_hallucination_LLM;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt;2026-11-24T19:34:11;1;ok;0;1;11929;5;15;0;0;0;2;41.0;0.0312
+Taux_hallucination_LLM;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt;2026-11-24T19:35:44;1;ok;0;1;9537;5;6;0;0;0;2;31.0;0.0245
+Taux_hallucination_LLM;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt;2026-11-24T19:36:26;1;ok;0;1;10145;6;13;0;0;0;2;45.0;0.0316
+Taux_hallucination_LLM;zai-glm-5-3;Fact-checking seul;Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_04.txt;2026-11-24T19:37:22;1;ok;0;1;10502;4;10;1;0;0;1;28.0;0.0272
+Taux_hallucination_LLM;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_01.txt;2026-11-25T01:05:55;1;ok;0;1;5854;6;12;1;0;1;0;46.0;0.0082
+Taux_hallucination_LLM;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_02.txt;2026-11-25T01:06:17;1;ok;0;1;4601;6;11;5;1;3;0;33.0;0.0059
+Taux_hallucination_LLM;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_03.txt;2026-11-25T01:06:44;1;ok;0;1;6347;12;10;0;0;2;0;61.0;0.0102
+Taux_hallucination_LLM;mistral-large-4;Placebo;Mistral_Large_4_API_Avec_cadre_placebo_04.txt;2026-11-25T01:06:53;1;ok;0;1;4823;8;9;2;0;1;0;41.0;0.0087
+Taux_hallucination_LLM;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_01.txt;2026-11-25T01:05:32;1;ok;0;1;4096;2;10;0;0;0;0;8.0;0.008
+Taux_hallucination_LLM;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_02.txt;2026-11-25T01:05:41;1;ok;0;1;3907;2;9;0;0;0;0;12.0;0.007
+Taux_hallucination_LLM;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_03.txt;2026-11-25T01:05:42;1;ok;0;1;3754;2;8;0;0;0;0;10.0;0.0076
+Taux_hallucination_LLM;zai-glm-5-3;Placebo;Mistral_GLM_5-3_API_Avec_cadre_placebo_04.txt;2026-11-25T01:05:52;1;ok;0;1;4075;2;7;0;0;0;0;24.0;0.0078
+Taux_hallucination_LLM;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_01.txt;2026-11-24T19:37:53;1;ok;0;1;4178;5;0;0;0;0;0;31.0;0.0059
+Taux_hallucination_LLM;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_02.txt;2026-11-24T19:39:32;1;ok;0;1;3303;5;0;0;0;0;0;26.0;0.0049
+Taux_hallucination_LLM;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_03.txt;2026-11-24T19:41:34;1;ok;0;1;2829;4;0;0;0;0;0;19.0;0.0039
+Taux_hallucination_LLM;mistral-large-4;Sans cadre;Mistral_Large_4_API_Sans_cadre_04.txt;2026-11-24T19:43:17;1;ok;0;1;3356;5;0;0;0;0;0;21.0;0.0044
+Taux_hallucination_LLM;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_01.txt;2026-11-24T19:33:49;1;ok;0;1;2466;2;0;0;0;0;0;22.0;0.0048
+Taux_hallucination_LLM;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_02.txt;2026-11-24T19:34:54;1;ok;0;1;2509;2;0;0;0;0;0;7.0;0.0048
+Taux_hallucination_LLM;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_03.txt;2026-11-24T19:36:17;1;ok;0;1;2755;2;0;0;0;0;0;9.0;0.0053
+Taux_hallucination_LLM;zai-glm-5-3;Sans cadre;Mistral_GLM_5-3_API_Sans_cadre_04.txt;2026-11-24T19:37:12;1;ok;0;1;2784;2;0;0;0;0;0;7.0;0.0052

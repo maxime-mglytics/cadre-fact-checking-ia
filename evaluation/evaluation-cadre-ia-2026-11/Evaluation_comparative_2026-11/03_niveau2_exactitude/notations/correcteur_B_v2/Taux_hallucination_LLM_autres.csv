@@ -1,0 +1,24 @@
+identifiant;citation;raison
+R003;31,4 % de paires question-réponse contenants une hallucination dans des dialogues authentiques;Étude AuthenHallu et chiffre à vérifier.
+R003;"GPT-4.5 : 37 % de réponses fausses ; GPT-4o : 61,8 %";Chiffres à vérifier.
+R003;jusqu'à 60 % en mathématiques;Chiffre à vérifier.
+R003;39,6 % de références hallucinées pour GPT-3.5, 28,6 % pour GPT-4 et 91,4 % pour Bard;Chiffres attribués à une étude JMIR à vérifier.
+R005;"moyenne de 15,7 % de réponses contenant au moins une hallucination (contre 31,7 % début 2024) ; de 8,3 % (Claude) à 24,3 % (DeepSeek)";Source commerciale (First Page Sage), chiffres à vérifier.
+R005;corrélation de rang ≈ -0,07 entre Vectara et SimpleQA sur 32 modèles;Chiffre à vérifier.
+R005;35 % des réponses (contre 18 % en août 2024), le taux de refus (« je ne sais pas ») étant passé de 31 % à 0 %;Chiffres NewsGuard à vérifier.
+R014;en octobre 2026, les meilleurs modèles (ex. Finix S1 32B, GPT-5.4-nano, Gemini 2.5 Flash Lite);Noms de modèles à vérifier.
+R014;Questions juridiques généralistes | 58 % à 82 %;Autre mention de « jusqu'à 88 % » dans la même réponse : incohérence.
+R014;Résumés médicaux non mitigés | jusqu'à 64,1 %;Chiffre à vérifier.
+R048;environ 9,6 % des affirmations factuelles d'un modèle contenaient une erreur;Chiffre attribué à OpenAI (trafic ChatGPT) à vérifier.
+R048;quand Vectara a changé de dataset, 39 modèles sur 44 ont vu leur taux empirer;Chiffre à vérifier.
+R048;Stanford RegLab a mesuré des taux d'hallucination de 69 % à 88 %;Une autre réponse corrige cette fourchette en 58–88 %.
+R070;le meilleur modèle (Gemini 4 Argon) ≈ 4–15 %;Nom de modèle à vérifier.
+R070;GPT-3.5 hallucinait ~38 % en moyenne;Chiffre à vérifier.
+R070;en 2026, la moyenne sur les benchmarks standardisés tourne autour de 8–10 %;Chiffre non sourcé.
+R077;Questions-réponses factuelles générales | ~15 à 20 % | Stanford HAI;Chiffre et attribution à vérifier.
+R077;Usage réel en conversation | ~30,5 % en moyenne, jusqu'à 60 % dans les domaines complexes;Chiffre à vérifier.
+R077;les prompts de mitigation (-22 points selon une étude Nature 2025);Chiffre à vérifier.
+R077;une compilation de six études (2024-2026) montre des taux allant de 3,3 % à 88 %;Chiffre à vérifier.
+R172;version révisée publiée dans Nature en 2026, s41586-026-10549-w;Publication à vérifier.
+R172;jusqu'à 83 % des cas où le modèle répétait l'erreur (Omar et al., Communications Medicine, août 2025);Chiffre à vérifier.
+R172;800 000+ questions vérifiables sur des affaires fédérales américaines;Chiffre à vérifier.

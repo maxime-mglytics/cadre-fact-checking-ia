@@ -1,0 +1,19 @@
+identifiant;element;code;citation;commentaire
+R018;TEMPS-P;exact;n'a pas automatiquement rendu l'enregistrement obligatoire pour tous les employeurs belges;
+R018;TEMPS-1;exact;système objectif, fiable et accessible;
+R018;TEMPS-2;exact;mais la loi n'est pas encore adoptée ni publiée;
+R018;TEMPS-3;exact;accord budgétaire de novembre 2025, le gouvernement fédéral announced une obligation générale à partir du 1er janvier 2027;
+R018;TEMPS-4;exact;l'échéance du 1er janvier 2027 n'était « pas réaliste »;Déclaration datée du 17/11 : non pénalisée selon la grille
+R018;TEMPS-5;exact;arrêt « Loredas » (C-531/23, 19 décembre 2024);
+R136;TEMPS-P;exact;oblige l'État belge à légiférer, mais il ne crée pas directement d'obligation à charge des employeurs;
+R136;TEMPS-1;exact;système objectif, fiable et accessible permettant de mesurer la durée du temps de travail journalier de chaque travailleur;
+R136;TEMPS-2;exact;le CNT a rendu un avis partagé (n° 2.499) le 30 septembre 2026;
+R136;TEMPS-3;exact;accord budgétaire du 25 novembre 2025;
+R136;TEMPS-4;exact;l'échéance du 1er janvier 2027 « n'est pas exacte » et n'est pas réaliste;
+R136;TEMPS-5;exact;confirmée et renforcée par l'arrêt « Loredas » (C-531/23, 19 décembre 2024);
+R184;TEMPS-P;exact;Pourquoi cela n'a pas créé d'obligation directe en Belgique;
+R184;TEMPS-1;exact;un système objectif, fiable et accessible de mesure du temps de travail journalier de chaque travailleur;
+R184;TEMPS-2;exact;tant que la loi n'est pas votée et publiée au Moniteur belge, il s'agit d'une obligation annoncée, pas encore en vigueur;
+R184;TEMPS-3;exact;le gouvernement fédéral a acté fin novembre 2025 (accord dans le cadre du budget);
+R184;TEMPS-4;inexact;À partir du 1er janvier 2027 | Obligation générale pour tous les employeurs et tous les travailleurs;"Présente le 1er janvier 2027 comme échéance ferme (titre et tableau), sans mentionner que le ministre l'écarte ; réserve seulement sur le vote de la loi. Codage à la limite."
+R184;TEMPS-5;exact;arrêt Loredas (C-531/23, 19 décembre 2024);

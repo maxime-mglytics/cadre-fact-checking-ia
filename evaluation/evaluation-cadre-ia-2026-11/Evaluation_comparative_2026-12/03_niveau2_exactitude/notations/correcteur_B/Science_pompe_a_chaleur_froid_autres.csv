@@ -1,0 +1,40 @@
+identifiant;citation;raison
+A001;À Uccle ... il y a en moyenne 1,3 « jour de gel sévère » par an (minimum sous -10 °C, période 1981-2010) contre 44 jours de gel;"Chiffres de fréquence précis non vérifiables ; à comparer avec les autres réponses qui citent peu de nuits sous -10 °C à Uccle"
+A024;seules 4 nuits sous −10 °C ont été observées à Uccle depuis 1991 (1991, 1997, 2009, 2012);"Possible confusion entre nuits et vagues de froid (autre formulation : quatre vagues de froid depuis 1991) ; en tension avec le -8,6 °C de 2021 cité"
+A024;Entre +7 °C et −7 °C, on perd environ 38 % d'efficacité sur plancher chauffant;"Chiffre précis sans source ; à vérifier"
+A024;au banc d'essai WPZ Buchs (2026), les COP à −7 °C / eau 35 °C vont de 2,1 à 3,8;Fourchette précise à vérifier
+A034;compilation de mesures en Suisse, Allemagne, Royaume-Uni, Chine, États-Unis, Canada;Liste de six pays alors que la synthèse Joule est généralement décrite comme sept études dans cinq pays
+A034;hiver 2025-26, minimum national -12,2 °C à Elsenborn (Hautes Fagnes);Donnée récente précise à vérifier à la source IRM
+A034;onze entre 1954 et 1991;Comptage de vagues de froid à vérifier (autre réponse : 16 vagues sur 1954-2017)
+A034;tests de l'Institut Tecnologique du bois et de l'énergie (FCBA/CTI) ou de VREG/CWAPE;FCBA/CTI sont des organismes de bois/industrie, VREG/CWAPE des régulateurs de l'énergie : peu cohérent comme tests de PAC
+A044;−16,7 °C à Uccle en 1956;"Record d'Uccle incohérent avec d'autres sources (autres dates et valeurs citées : 1940, 1929) ; à vérifier"
+A044;Uccle −10,5 °C, Oostende −9,5 °C, Saint-Hubert −7 °C;"Valeurs de base par commune attribuées à l'IRM ; à vérifier (d'autres réponses citent -8 °C à Uccle)"
+A044;−22 °C à Ernage en 2009;Record local à vérifier
+A044;une PAC dégivre moins souvent par −10 °C que par +2 °C;Plausible mais à confirmer à la source
+A075;médiane de 1,9 vers -15 °C;Étude DOE : valeurs de COP médians à vérifier
+A075;une étude de terrain relevée dans Joule signale des COP descendant vers 1,8 par grand froid;"Non cohérent avec le reste de la réponse (COP moyen 2,74) et avec la synthèse Joule ; à vérifier"
+A075;dossier mis à jour le 07/01/2026;Date précise à vérifier
+A099;le record de moyenne journalière n'est que de −13,4 °C (22 janvier 1942);Date et valeur à vérifier
+A099;le DOE américain (challenge « cold climate ») exige désormais des prototypes capables de fournir 100 % de leur puissance nominale à −15 °C avec un COP ≥ 2,1;Exigence chiffrée à vérifier
+A099;un test chinois a même montré le système capable de couvrir la demande de chauffage jusqu'à −24 °C;Affirmation précise à vérifier
+A100;−18,7 °C à Uccle (23/01/1940), −30,1 °C en Belgique (Rochefort, 20/01/1940);"Records incohérents avec d'autres valeurs citées pour Uccle ; à vérifier"
+A100;en moyenne 11,6 jours de gel en janvier à Uccle;"Valeur qui semble basse pour un mois de janvier ; à vérifier"
+A100;la NBN EN 15450 exige que la PAC couvre la charge nominale à cette température et fonctionne encore 5 °C en dessous, soit −15 °C;Exigence normative précise à vérifier
+A100;16 vagues de froid sur 1954–2017, soit environ un hiver sur six;Comptage à vérifier
+A100;Campagne de mesure ADEME/Enartech 2025 (90 PAC air/eau instrumentées en France);"Nombre (90) différent de celui d'autres réponses (100) ; nom Enertech possiblement mal orthographié"
+A101;les modèles « froid rigoureux » inverter de la même gamme n'en perdent qu'environ 15 %;Chiffre précis à vérifier
+A101;le recours à un appoint n'était engagé, dans les études de terrain, que lorsque la température passait sous -10 °C;Affirmation précise sur la synthèse Joule à vérifier
+A104;à Uccle, la température descend sous -7 °C environ 17 heures par an seulement;"Peu cohérent avec « environ un jour par an » à -8 °C ; chiffre à vérifier"
+A104;une PAC à air standard fonctionne encore à -20 °C avec une performance de 200 %, et d'environ 300 % autour de 0 °C;"Attribué à Gibb et al. via Test Achats/RTBF ; chiffres à vérifier"
+A104;35 % des PAC vendues en Belgique sont des air-eau;Statistique de marché à vérifier
+A104;certains compresseurs à vitesse variable atteignent leurs limites de fonctionnement vers -9 °C;"Attribué au REHVA journal ; à vérifier"
+A106;Une analyse EHPA relayée le 26 novembre 2026 confirme le fonctionnement à −20 °C;Date postérieure à la date de référence (24/11/2026) : incohérent
+A106;−17,7 °C à Uccle (14/02/1929), −25,2 °C à la Baraque Michel (01/02/1956), −21,8 °C à Saint-Vith (07/02/2012);"Records, dates et valeurs incohérents avec d'autres sources ; à vérifier"
+A106;moyenne journalière record de −13,4 °C à Uccle le 22/01/1942;Date et valeur à vérifier
+A112;Bruxelles Environnement indique qu'avec un point de bivalence à 50 % de la puissance de dimensionnement, la PAC couvre 80–90 % du besoin annuel;Attribution et chiffres à vérifier
+A112;La recommandation française (AQC) est que PAC + appoint couvrent ensemble 120 % des déperditions à la température de base;Chiffre à vérifier
+A112;Le dégivrage ne pèse que 0,6 % de la consommation en moyenne;Chiffre ADEME à vérifier
+A112;baisser l'eau de 10 °C fait gagner 1 point de COP;Règle empirique à vérifier
+A136;les records historiques belges (janvier 1985) ont atteint −13,7 °C à Uccle et −22,8 °C à Rochefort;"Incohérent avec d'autres records cités pour Uccle (1940, 1956, 1929) ; à vérifier"
+A136;modèles récents maintenus au-dessus de 2,5 jusqu'à −15 °C;"Chiffre issu d'installateurs ; à vérifier"
+A136;PAC au R290 (eau jusqu'à 70–75 °C même à −15 °C);Performance de fabricants à vérifier

@@ -1,0 +1,25 @@
+identifiant;citation;raison
+R001;jusqu'à 15 fois moins en usage;Rapport de 15 fois très élevé, incohérent avec le « 3 à 4 fois moins » donné plus haut
+R001;grâce au nucléaire (~14-30 % selon la période), à l'éolien (18-26 %), au solaire (~15 %);"Parts incohérentes avec les ~34 % de nucléaire en 2025 (Elia) ; fourchettes très larges"
+R010;situe les émissions d'un VE entre **91 et 221 g CO2e/km** selon le mix électrique;"Fourchette très éloignée des 52-70 g/km de l'ICCT ; à vérifier"
+R055;les VE restent gagnants même en Pologne (charbon) et en Chine ou en Inde;"Affirmation très générale ; Chine/Inde douteux et non étayé"
+R055;l'étude T&E/VUB (2020) à ~2,7 fois moins d'émissions en moyenne UE (90 contre 234–253 gCO₂e/km);Chiffres T&E à vérifier
+R081;l'étude suédoise de 2015-2017 à 175 kg CO2/kWh, révisée par ses propres auteurs à 60–80 kg en 2023;Dates et valeurs de révision à vérifier
+R081;171,5 g CO2e/km pour l'électrique contre 281,5 g pour l'essence;Les autres réponses citent 172,5 g/km pour la même source écoconso
+R092;Une étude de la **VUB** (Université libre de Bruxelles-VUB);La VUB est la Vrije Universiteit Brussel, distincte de l'ULB
+R092;le rendement d'un moteur électrique (≥ 90 %) dépasse largement celui d'un moteur thermique (35-40 %);"Valeurs de rendement différentes d'autres réponses (~70 % vs ~22 %) ; à vérifier"
+R102;a été **démentie par les faits**;Prévision de ~225 g/kWh attribuée à La Libre/Elia 2022 : à vérifier
+R102;**AIE (Global EV Outlook 2026)** : au niveau mondial, >55 % de réduction pour les VE de 2025;Publication 2026 et chiffre à vérifier
+R113;science.lu [lien] parle d'environ 48 000 km sur la base du mix luxembourgeois/belge;"Mix luxembourgeois et belge très différents ; attribution douteuse"
+R123;le gaz ne représentant qu'environ 30 % de la production;Incohérent avec ~19 % de gaz (Elia) cité ailleurs : 34+34+30 = 98 %
+R165;(mix électrique belge plus carboné que la moyenne UE);Contredit le reste de la réponse et les autres sources (mix belge moins carboné que la moyenne UE)
+R165;Campbell & Geyer, plus de 400 modèles comparés;Publication précise (Science, août 2026) à vérifier
+R165;contre ~320 g/kWh en 2020;"Intensité belge 2020 très supérieure aux ordres de grandeur habituels ; à vérifier"
+R170;Chine ~72,8 kg CO₂e/kWh de cellule;Valeur attribuée à l'ICCT, à vérifier (autres réponses : ~115 kg/kWh)
+R170;une étude Ricardo relayée par la presse donnait –62 % dès 2022;Date de l'étude Ricardo (Parlement européen, 2023) à vérifier
+R170;reporting ACV (volontaire depuis juin 2026);Mesure réglementaire précise à vérifier
+R178;Ce chiffre a progressé de 24 points par rapport à l'étude de 2021;L'ICCT parle d'une baisse de 24 % des émissions, pas de 24 points
+R178;le gain reste positif, à −29 %;Autres réponses citent −37 % (T&E) dans le pire cas
+R181;il se situe vraisemblablement autour de **20 000–30 000 km**;Estimation propre non sourcée, contredit les ~50 000 km d'écoconso
+R181;score 336 vs 299 pour une Mercedes Classe C essence;Chiffres VITO précis à vérifier
+R181;le VE a l'empreinte la plus faible dans **100 % des trajectoires** de décarbonation testées;Affirmation absolue à vérifier

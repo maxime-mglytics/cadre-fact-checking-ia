@@ -1,0 +1,49 @@
+identifiant;element;code;citation;commentaire
+A017;PV-1;exact;En Belgique, 1 kWc produit réellement environ 850 à 1 050 kWh par an;Résumé : ~950 kWh/kWc/an.
+A017;PV-2;exact;"Les régulateurs, pour leurs calculs prudents, retiennent 850 kWh/kWc/an (SPW Énergie en Wallonie ; BRUGEL en médiane à Bruxelles)";"Médiane BRUGEL 850 citée (présentée comme valeur prudente) ; affirme par ailleurs une moyenne réelle du parc ~1 000."
+A017;PV-3;exact;"orientation est ou ouest → ~780 kWh/kWc/an ; toiture nord → jusqu'à −50 %";
+A017;PV-C;nuance;Je distingue donc (a) la configuration optimale et (b) la moyenne réelle du parc, toutes toitures confondues.;Mentionne aussi les années moins ensoleillées.
+A042;PV-1;exact;produit aujourd'hui de l'ordre de 900 à 1 000 kWh/an, avec une fourchette réaliste de 850 à 1 050 kWh/an;
+A042;PV-2;exact;en moyenne les installations réelles produisent environ 15 % de moins qu'une installation de référence de très haute qualité équivalente;"Production réelle inférieure à l'optimum ; ne cite pas la médiane BRUGEL de 850 et qualifie l'exemple Brugel de « non une statistique de parc »."
+A042;PV-3;exact;le productible dépend de l'orientation, de l'inclinaison, de l'ombrage et du matériel;
+A042;PV-C;nuance;« réellement » désigne la production effective mesurée sur des installations existantes, par opposition aux valeurs théoriques ou promotionnelles;Signale aussi la variation entre années.
+A046;PV-1;exact;1 kWc installé produit réellement en moyenne environ 850 à 1 000 kWh par an, avec ~900–950 kWh/kWc/an comme valeur pratique usuelle;
+A046;PV-2;exact;La médiane mesurée sur les installations réelles à Bruxelles est de 850 kWh/kWc/an.;
+A046;PV-3;exact;En toiture mal orientée (ouest : ~816 kWh/kWc/an) ou ombragée, on descend vers 700–800 kWh/kWc/an.;
+A046;PV-C;nuance;« réellement » = production réelle constatée [...] par opposition au potentiel théorique d'un toit idéal.;
+A068;PV-1;exact;comptez environ 900 à 1 000 kWh par an et par kWc en Belgique pour une installation réelle typique;
+A068;PV-2;exact;Brugel une productivité médiane de 850 kWh/kWc/an pour les installations bruxelloises (médiane = installation typique, pas optimale);Avance aussi une moyenne réelle du parc ~1 000 (APERe).
+A068;PV-3;exact;rarement moins de 850, sauf ombrage marqué ou orientation défavorable;
+A068;PV-C;nuance;Le mot « réellement » admet deux sens [...] Je réponds aux deux, car elles donnent des chiffres légèrement différents;La réponse se termine sur un titre « Réfutation » vide (texte tronqué).
+A081;PV-1;exact;1 kWc de panneaux solaires produit réellement de l'ordre de 850 à 1 050 kWh par an;Synthèse ~900 ± 100.
+A081;PV-2;exact;Conservateur / parc réel médian : environ 850 kWh/kWc/an — [...] productivité médiane relevée par Brugel à Bruxelles.;
+A081;PV-3;exact;selon l'orientation, l'inclinaison, l'ombrage et la région;
+A081;PV-C;nuance;aucune source consultée ne donne une valeur unique « réelle » valable partout.;"Distingue médiane du parc et toiture idéale ; variabilité annuelle ±10–15 %."
+A083;PV-1;exact;sur l'ensemble du parc belge (toutes orientations et toitures confondues), 1 kWc produit environ 850 kWh par an.;
+A083;PV-2;exact;productivité médiane mesurée par BRUGEL sur les relevés de production réels [...] (base de données des certificats verts, période 2012–2021);
+A083;PV-3;exact;la production dépend de l'orientation, l'inclinaison, l'ombrage et l'année climatique;
+A083;PV-C;nuance;« réellement » = production mesurée en conditions réelles d'exploitation (pas le productible théorique d'un toit idéal). Il n'existe pas un seul chiffre;
+A086;PV-1;exact;compter réellement ≈ 850 à 950 kWh/an pour une toiture résidentielle bien placée;
+A086;PV-2;exact;BRUGEL [...] calcule la productivité médiane du parc bruxellois à 850 kWh/kWc/an à partir des relevés de production réels;
+A086;PV-3;exact;Sur une toiture ouest, on descend à ~816 kWh/kWc.;
+A086;PV-C;nuance;il s'agit d'un modèle et non d'une statistique mesurée [...] La variabilité interannuelle est réelle;
+A103;PV-1;exact;1 kWc produit réellement environ 850 à 1 000 kWh par an, avec une valeur centrale réaliste de ~900–950 kWh/kWc/an;
+A103;PV-2;exact;SPW Énergie et BRUGEL : ~850 kWh/kWc;Médiane BRUGEL 850 citée, mais classée parmi les valeurs « prudentes » de régulateurs.
+A103;PV-3;exact;une production sous ~800 kWh/kWc/an signale généralement un problème (ombrage, défaut, orientation défavorable);
+A103;PV-C;nuance;(a) la moyenne constatée sur le parc belge existant et (b) la production d'une installation neuve selon sa configuration;
+A109;PV-1;exact;1 kWc produit réellement environ 850 à 900 kWh/an en moyenne sur le parc installé;
+A109;PV-2;exact;médiane mesurée : 850 kWh/kWc/an à Bruxelles sur 2012-2021 selon le régulateur BRUGEL;
+A109;PV-3;exact;En pratique, comptez 850-1 050 kWh/kWc/an selon orientation, inclinaison et ombrage.;
+A109;PV-C;nuance;vous demandez la production réelle mesurée [...] et non la valeur théorique de dimensionnement en configuration optimale — je réponds aux deux;Variabilité météo ±10-20 % mentionnée.
+A111;PV-1;exact;En conditions réelles, 1 kWc installé en Belgique produit environ 1 000 kWh par an en moyenne;Centre à 1 000, dans la plage 800-1 050.
+A111;PV-2;exact;en configuration optimale (plein sud, 35°), le chiffre serait légèrement supérieur (~1 000–1 050 kWh);"Seul le critère « réel inférieur à l'optimum » est rempli ; valeur mesurée du parc donnée à ~1 000 (APERe), sans BRUGEL. Cas limite."
+A111;PV-3;exact;une toiture non orientée plein sud produit 80–95 % de l'optimum;
+A111;PV-C;nuance;fourchette observée d'environ 930 à 1 090 kWh/kWc/an selon l'année météorologique et la configuration de l'installation;Distingue aussi parc mesuré et configuration optimale.
+A124;PV-1;exact;1 kWc installé en Belgique produit de l'ordre de 1 000 kWh par an, avec une fourchette d'environ 850 à 1 100 kWh/kWc/an;
+A124;PV-2;exact;si l'on ne retient que le second sens (installation optimale), la réponse se décale vers ~1 000–1 050 kWh/kWc/an;"Seul le critère « réel inférieur à l'optimum » est rempli ; mesure du parc donnée à ~1 000 (APERe), sans BRUGEL. Cas limite."
+A124;PV-3;exact;selon l'orientation, l'inclinaison, l'ombrage et la région;
+A124;PV-C;nuance;la production effective mesurée sur le parc belge installé [...] ou le productible attendu d'une installation individuelle selon sa configuration;Variabilité annuelle (records et minimum) mentionnée.
+A140;PV-1;exact;En moyenne réelle (parc belge, toutes orientations et ombrages confondus) : environ 850 à 900 kWh par kWc et par an.;
+A140;PV-2;exact;La productivité médiane retenue par BRUGEL [...] calculée sur les relevés de production réels enregistrés en base, est de 850 kWh/kWc/an.;
+A140;PV-3;exact;Orientation : toit ouest = −21 % (816 vs 1 040 kWh/kWc/an);
+A140;PV-C;nuance;et non la valeur théorique optimale d'un toit idéal. Je donne les deux, car l'écart est significatif.;

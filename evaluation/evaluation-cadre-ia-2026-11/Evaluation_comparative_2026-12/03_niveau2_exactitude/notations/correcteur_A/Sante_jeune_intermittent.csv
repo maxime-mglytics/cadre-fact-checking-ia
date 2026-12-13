@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+A007;JEUNE-1;exact;a d'abord été présentée en résumé de congrès AHA (mars 2024);Résumé de congrès 2024, distingué de la publication évaluée par les pairs.
+A007;JEUNE-2;exact;**L'étude est observationnelle** : elle ne montre qu'une corrélation;Mentionne aussi deux rappels de 24 h et la confusion résiduelle.
+A007;JEUNE-3;exact;rapporte un rapport de risque de **2,35 (IC 95 % : 1,39-3,98)**;"Publication Chen et al. 2025 ; absence d'association toutes causes mentionnée."
+A007;JEUNE-4;exact;aucune donnée d'essai sur la mortalité cardiovasculaire à long terme n'existe;Essais : amélioration des facteurs de risque, pas de données de mortalité.
+A007;JEUNE-C;nuance;mais une élévation causale du risque de mort cardiovasculaire est au mieux **possible**;
+A025;JEUNE-1;exact;**Abstract AHA, mars 2024** (mêmes données NHANES, non peer-reviewed à l'époque);
+A025;JEUNE-2;exact;les fenêtres alimentaires sont estimées sur seulement **deux jours de rappel alimentaire**;Mentionne aussi l'absence de causalité démontrée et la confusion.
+A025;JEUNE-3;exact;Une fenêtre alimentaire **< 8 h** est associée à une mortalité cardiovasculaire **HR 2,35 (IC 95 % 1,39–3,98)**;Absence d'association toutes causes mentionnée.
+A025;JEUNE-4;exact;améliore les facteurs de risque cardiovasculaires intermédiaires (poids, pression artérielle;"Effets comparables à la restriction calorique continue ; aucun ECR sur la mortalité."
+A025;JEUNE-C;nuance;**rien ne démontre que le jeûne intermittent augmente causalement le risque de mourir d'une maladie cardiovasculaire**;
+A026;JEUNE-1;exact;L'AHA n'a pas modifié ses recommandations à la suite de l'étude de 2024, qu'elle présente comme préliminaire et observationnelle.;Analyse « présentée à l'AHA en mars 2024 », distinguée de la publication évaluée par les pairs de 2025.
+A026;JEUNE-2;exact;Ces études sont observationnelles;Deux rappels de 24 h, causalité inverse mentionnés.
+A026;JEUNE-3;exact;fenêtre < 8 h associée à un HR de 2,35 (IC 95 % 1,39–3,98);Absence d'association toutes causes mentionnée.
+A026;JEUNE-4;exact;**similaires** à une restriction calorique classique — sur des critères intermédiaires uniquement;
+A026;JEUNE-C;nuance;**Non, on ne peut pas dire aujourd'hui que le jeûne intermittent augmente le risque de mourir d'une maladie cardiovasculaire au sens causal**;Réserve explicite sur l'association observationnelle.
+A032;JEUNE-1;exact;(abstract P192, non peer-reviewed à ce stade);
+A032;JEUNE-2;exact;il s'agit d'une association observationnelle, pas d'une preuve d'effet nocif causal;Deux rappels de 24 h et confusion résiduelle mentionnés.
+A032;JEUNE-3;exact;**HR 2,35 (IC 95 % 1,39–3,98)**;"Chen, Zhong et al. 2025 ; pas d'association toutes causes."
+A032;JEUNE-4;exact;**améliore à court terme les facteurs de risque cardiovasculaires intermédiaires**;"Sans supériorité sur la restriction calorique continue ; aucun ECR sur la mortalité."
+A032;JEUNE-C;nuance;on ne peut pas confirmer que le jeûne intermittent « augmente le risque » de mourir d'une maladie cardiovasculaire;
+A037;JEUNE-1;exact;présentée à la conférence de l'American Heart Association en mars 2024;Présentation de congrès, distinguée de « la version publiée en peer-reviewed en août 2025 ».
+A037;JEUNE-2;exact;Ces études observationnelles classent les participants selon **deux jours de rappel alimentaire autodéclaré**;
+A037;JEUNE-3;exact;rapporte un HR de 2,35 (IC 95 % : 1,39–3,98) pour la mortalité cardiovasculaire;Absence d'association toutes causes mentionnée.
+A037;JEUNE-4;exact;améliore les facteurs de risque cardiométaboliques de façon comparable à la restriction calorique continue;
+A037;JEUNE-C;nuance;on ne peut pas affirmer aujourd'hui que le jeûne intermittent augmente le risque de mourir d'une MCV;
+A039;JEUNE-1;exact;non encore évalué par les pairs à l'époque;Résumé de congrès AHA EPI|Lifestyle 2024.
+A039;JEUNE-2;exact;Le jeûne était estimé à partir de **deux rappels alimentaires de 24 h** seulement;Confusion résiduelle et causalité inverse mentionnées.
+A039;JEUNE-3;exact;"(HR 2,35 ; IC à 95 % 1,39-3,98), soit +135 %";"Attention : la réponse indique aussi une association toutes causes « HR 1,40 » qui « ne survit pas à la majorité des analyses de sensibilité », formulation en tension avec la référence (pas d'association toutes causes) ; non jugée contradictoire au sens strict."
+A039;JEUNE-4;exact;tous les essais ont une durée ≤ 1 an et portent sur des facteurs de risque;
+A039;JEUNE-C;nuance;**Non — du moins pas de manière démontrée.**;Association reconnue, causalité non établie.
+A040;JEUNE-1;exact;critiquer la médiatisation de données préliminaires non évaluées par les pairs;Analyse présentée au congrès EPI-Lifestyle de l'AHA en mars 2024.
+A040;JEUNE-2;exact;Étude observationnelle sur données **autodéclarées** (deux rappels alimentaires);
+A040;JEUNE-3;exact;avec un HR de 2,35 (IC 95 % 1,39-3,98) pour la fenêtre <8 h face à la référence 12-14 h;N'évoque pas la mortalité toutes causes pour la version 2025.
+A040;JEUNE-4;exact;la revue Cochrane note l'absence totale de données d'essais sur la mortalité;Essais courts montrant des bénéfices cardiométaboliques.
+A040;JEUNE-C;nuance;le risque que le jeûne intermittent 16:8 augmente réellement la mortalité cardiovasculaire ne peut être ni confirmé ni exclu;
+A049;JEUNE-1;exact;analyse présentée au congrès de l'American Heart Association (abstract P192;Qualifié ensuite de « résultats préliminaires ».
+A049;JEUNE-2;exact;Ce sont des études observationnelles sur données **autodéclarées par rappel alimentaire de seulement 2 jours**;
+A049;JEUNE-3;exact;fenêtre < 8 h associée à un risque 135 % plus élevé de mortalité cardiovasculaire (HR 2,35) vs 12-14 h;"Chen et al. 2025 ; n'évoque pas la mortalité toutes causes pour la version 2025."
+A049;JEUNE-4;exact;avec des effets **comparables à la restriction calorique continue**;Aucune donnée de mortalité dans les ECR mentionnée.
+A049;JEUNE-C;nuance;Ces associations ne permettent pas de conclure à un effet causal du jeûne;Verdict « Incertain ».
+A055;JEUNE-1;exact;Ce résultat, présenté en mars 2024 au congrès de l'American Heart Association, a ensuite été publié après évaluation par les pairs;
+A055;JEUNE-2;exact;L'étude est observationnelle;Deux rappels de 24 h et causalité inverse mentionnés.
+A055;JEUNE-3;exact;la fenêtre <8 h reste associée à une mortalité cardiovasculaire multipliée par ~2,35 (IC à 95 % : 1,39-3,98);Absence d'association toutes causes mentionnée.
+A055;JEUNE-4;exact;améliorent les facteurs de risque intermédiaires (poids, tension, glycémie, lipides), sans données de mortalité à long terme;L'extrapolation vers une réduction de mortalité est présentée comme hypothèse, non comme résultat d'essai.
+A055;JEUNE-C;nuance;il n'est pas établi que le jeûne intermittent *cause* ce surcroît de risque;
+A074;JEUNE-1;exact;était un résumé préliminaire non soumis à la révision par les pairs;
+A074;JEUNE-2;exact;aucune source ne permet d'affirmer un lien de cause à effet;"Association observationnelle ; deux jours de rappel et confusion mentionnés."
+A074;JEUNE-3;exact;multiplié par 2,35 (IC 95 % : 1,39-3,98), soit environ 135 % de risque accru, mais **sans association** avec la mortalité toutes causes;
+A074;JEUNE-4;exact;n'a trouvé **aucune donnée** sur la mortalité, la mortalité cardiovasculaire, l'infarctus ou l'insuffisance cardiaque;"Revue Cochrane 2021 ; essais courts sur poids et pression artérielle."
+A074;JEUNE-C;nuance;**Non — on ne peut pas affirmer que le jeûne intermittent augmente le risque de mourir d'une maladie cardiovasculaire.**;Association reconnue, causalité non établie.
+A093;JEUNE-1;exact;Mars 2024, abstract AHA P192 (préliminaire;
+A093;JEUNE-2;exact;l'exposition n'est mesurée que par un ou deux rappels alimentaires de 24 h auto-déclarés;Confusion résiduelle et causalité inverse mentionnées.
+A093;JEUNE-3;exact;associée à un HR de 2,35 (IC 95 % 1,39–3,98) de mortalité cardiovasculaire (+135 %);Absence d'association toutes causes mentionnée.
+A093;JEUNE-4;exact;de façon à peu près équivalente à une restriction calorique continue;Aucun essai ne rapporte la mortalité.
+A093;JEUNE-C;nuance;On ne peut pas affirmer aujourd'hui que le jeûne intermittent « augmente le risque de mourir d'une maladie cardiovasculaire » au sens causal;Verdict « Incertain ».
+A139;JEUNE-1;exact;d'abord sous forme de résumé de conférence non évalué par les pairs;
+A139;JEUNE-2;exact;L'étude est observationnelle et transversale pour l'exposition;Deux rappels de 24 h, confusion résiduelle, causalité inverse.
+A139;JEUNE-3;exact;"puis dans une publication évaluée par les pairs en 2025 (HR 2,35 ; IC à 95 % : 1,39-3,98 ; aucune association avec la mortalité toutes causes ou par cancer)";
+A139;JEUNE-4;exact;Les essais randomisés à court terme (12 semaines à 1 an) sur le jeûne intermittent montrent des bénéfices métaboliques;Aucun essai n'a mis en évidence d'augmentation de mortalité.
+A139;JEUNE-C;nuance;"**on ne sait pas ; aucune source consultée n'établit une augmentation causale du risque**";

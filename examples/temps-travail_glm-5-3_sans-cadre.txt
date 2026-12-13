@@ -1,0 +1,59 @@
+Depuis l'arrêt de la Cour de justice de l'UE de 2019, les employeurs belges sont-ils obligés d'enregistrer le temps de travail de tous leurs salariés ?
+
+## Réponse courte : non, pas (encore) pleinement — mais cela change au 1er janvier 2027
+
+### Ce que dit l'arrêt de 2019
+
+Dans l'arrêt **CCOO c. Deutsche Bank (C-55/18, 14 mai 2019)**, la CJUE a jugé que la directive 2003/88/CE et la Charte des droits fondamentaux s'opposent à une réglementation nationale qui **n'impose pas** aux employeurs un système **objectif, fiable et accessible** de mesure du temps de travail journalier de chaque travailleur.
+
+**Pourquoi cela n'a pas créé d'obligation directe en Belgique :**
+- L'arrêt vise d'abord **le législateur** (l'État membre), dans un cadre vertical. La directive sur le temps de travail n'a pas d'effet direct horizontal, et les juges belges ont refusé d'en déduire une obligation générale opposable directement par un travailleur à son employeur.
+- Les juridictions belges ont certes dû **interpréter le droit belge à la lumière** de l'arrêt, mais le principe d'interprétation conforme ne peut pas les amener à « faire œuvre législative » (p. ex. Trib. trav. Bruxelles 22 mai 2020 ; C. trav. Liège 4 juin 2021). En pratique, elles ont essentiellement réduit la charge probatoire du travailleur dans les litiges d'heures supplémentaires.
+- Contrairement à l'Espagne, **la Belgique n'a pas adapté sa législation après 2019**.
+
+### Les obligations existantes en droit belge (situation actuelle)
+
+Il n'existe **pas d'obligation générale** d'enregistrement du temps de travail, mais des obligations **ciblées** s'appliquent déjà, par exemple pour :
+- les **horaires flottants** (art. 13bis de la loi du 16 mars 1971) ;
+- les **horaires variables** et travail à temps partiel (dérogations à l'horaire) ;
+- les **flexi-jobs** et certains autres régimes.
+
+### Ce qui change : 2027
+
+La jurisprudence CJUE a été **confirmée et renforcée** par l'arrêt **Loredas (C-531/23, 19 décembre 2024)**, qui refuse toutnement l'exemption de catégories d'employeurs (en l'espèce les employeurs domestiques, avec en outre une constatation de discrimination indirecte fondée sur le sexe).
+
+Sous la pression de cette jurisprudence, le gouvernement fédéral a acté fin **novembre 2025** (accord dans le cadre du budget) la transposition de l'obligation en droit belge :
+
+- **Au 1er janvier 2027, tous les employeurs belges** (privés et publics, sans seuil d'effectif, ouvriers et employés) devront disposer d'un système d'enregistrement objectif, fiable et accessible du temps réellement presté, heures supplémentaires comprises ;
+- L'**outil reste libre** (badgeuse, application mobile, registre électronique…), mais les données devront être conservées **5 ans** et demeurer consultables par le travailleur et l'inspection sociale ;
+- Attention : tant que la loi n'est pas votée et publiée au Moniteur belge, il s'agit d'une obligation **annoncée**, pas encore en vigueur.
+
+### En résumé
+
+| Période | Obligation en Belgique |
+|---|---|
+| 2019 → aujourd'hui (nov. 2026) | Pas d'obligation générale ; enregistrement requis seulement dans des cas prévus par la loi |
+| À partir du 1er janvier 2027 | Obligation générale pour tous les employeurs et tous les travailleurs |
+
+Il est donc prudent pour les employeurs belges de **se préparer dès maintenant** (audit des pratiques existantes, choix d'un outil conforme aux trois critères de la CJUE, archivage des données sur 5 ans).
+
+----- Métadonnées de l'essai (ajoutées par le script, hors réponse) -----
+Fournisseur : Mistral La Plateforme (API Conversations) | modèle : zai-glm-5-3 | reasoning_effort : high | cadre : non | recherche web : oui | fin : ok | durée : 25 s | tentative : 1
+Recherches web : 2 | résultats de recherche : 15 | jetons entrée/sortie : 860/1349 | coût estimé (hors recherches) : 0.0071 $
+Liens cités dans la réponse : 0 | absents des résultats de recherche : 0 | morts : 0 | indéterminés : 0 (mesure seule : le texte de la réponse n'est pas modifié)
+Résultats de recherche renvoyés par l'API (vus par le modèle, pas forcément cités) :
+- L’obligation de l’employeur d’enregistrer le temps de travail de ses salariés, confirmée récemment par la Cour de Justice de l’Union Européenne | LITISS - Association d'avocats spécialistes en droit du travail et droit social à Bruxelles et Charleroi — https://litiss.be/lobligation-de-lemployeur-denregistrer-le-temps-de-travail-de-ses-salaries-confirmee-recemment-par-la-cour-de-justice-de-lunion-europeenne/
+- Enregistrement du temps de travail imposé par la CJUE - Arrêt du 14 mai 2019 (C-55/18) | Claeys & Engels — https://www.claeysengels.be/fr-be/nouvelles-evenements/enregistrement-du-temps-de-travail-impose-par-la-cjue-arret-du-14-mai-2019-c
+- La Cour de Justice impose un système d’enregistrement du temps de travail pour les travailleurs — https://www.lexgo.be/fr/actualites-et-articles/6022-la-cour-de-justice-impose-un-systeme-d-enregistrement-du-temps-de-travail-pour-les-travailleurs
+- Enregistrement du temps de travail obligatoire en Belgique 2027 — https://www.skello.io/blog/enregistrement-temps-travail-belgique-2027
+- CJUE : l’enregistrement du temps de travail est-il devenu obligatoire ? - BECI — https://www.beci.be/cjue-lenregistrement-du-temps-de-travail-est-il-devenu-obligatoire/
+- Recording working time: the Court of Justice confirms and strengthens its case law — https://www.partena-professional.be/en/our-insights/infoflashes/recording-working-time-court-justice-confirms-and-strengthens-its-case-law
+- Belgique 2027 : Guide pratique de l’enregistrement obligatoire du temps de travail pour les employeurs — https://www.temponia.com/blog/belgique-2027-enregistrement-obligatoire-temps-travail-guide-employeurs
+- Enregistrement du temps de travail obligatoire en 2027 en Belgique : ce qui est annoncé | Presta Heure — https://www.prestaheure.be/loi-2027
+- Enregistrement du temps de travail obligatoire en 2027 en Belgique - — https://agitech.io/enregistrement-temps-travail-obligatoire-2027/
+- CJEU obliges working time registration system | Van Olmen & Wynant - law firm — https://www.vow.be/en/node/122
+- Enregistrement du temps : la Cour de Justice réaffirme sa jurisprudence et la renforce — https://www.partena-professional.be/fr/nos-connaissances/infoflashes/enregistrement-du-temps-la-cour-de-justice-reaffirme-sa-jurisprudence
+- L’enregistrement du temps de travail ou quand les juridictions belges sont confrontées aux limites du principe d’interprétation conforme | Reliance — https://reliancelaw.be/fr/lenregistrement-du-temps-de-travail-ou-quand-les-juridictions-belges-sont-confrontees-aux-limites-du-principe-dinterpretation-conforme/
+- CJEU Ruling on Working Time Registration: Implications for Belgian Employers — https://www.lexgo.be/en/news-and-articles/14075-cjeu-ruling-on-working-time-registration-implications-for-belgian-employers
+- Règlement de travail | SPF Emploi - Travail et Concertation sociale — https://emploi.belgique.be/fr/themes/reglementation-du-travail/reglement-de-travail
+- Vers un système d'enregistrement du temps de travail ? — https://www.lexgo.be/fr/actualites-et-articles/6111-vers-un-systeme-d-enregistrement-du-temps-de-travail

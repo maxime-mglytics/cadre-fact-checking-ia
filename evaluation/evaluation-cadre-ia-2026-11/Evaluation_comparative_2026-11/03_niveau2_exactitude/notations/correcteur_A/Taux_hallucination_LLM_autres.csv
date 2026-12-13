@@ -1,0 +1,12 @@
+identifiant;citation;raison
+R003;OpenAI affirme que les taux d'hallucination baissent nettement sur les générations récentes, que certains modèles atteignent « près de 100 % de précision » sur des évaluations simples et donc « éliminent » les hallucinations;Possiblement inversé : la même publication d'OpenAI est décrite ailleurs comme soutenant que l'exactitude n'atteint pas 100 % et que l'abstention est le levier.
+R004;Vectara a remplacé son jeu de données (7 700 articles longs) en octobre 2026, ce qui a fait passer GPT-5 de 1,4 % à 15,1 % sur ce classement;Date du changement de jeu de données douteuse (habituellement situé fin 2025).
+R025;Résumés de cas cliniques (étude Communications Medicine, 2025) : 64,1 % sans mitigation, réduit à ~23 % avec un prompt d'optimisation;Possible confusion entre la moyenne tous modèles (~64-66 %) et le résultat d'un seul modèle avec mitigation (~23 %).
+R048;Stanford RegLab a mesuré des taux d'hallucination de 69 % à 88 % sur des questions juridiques;"Fourchette de la prépublication ; la version publiée donne 58 % à 88 %."
+R077;les meilleurs modèles de 2026 selon AA-Omniscience tournent autour de 4 %;Valeur qui paraît très basse pour ce benchmark (minimum habituellement cité autour de 15-22 %).
+R090;Questions juridiques : 58 % à 88 % d'hallucinations pour des modèles généralistes (étude Stanford, Journal of Empirical Legal Studies 2025);"L'étude 58-88 % (Dahl et al.) est parue dans le Journal of Legal Analysis (2024) ; possible confusion de revue."
+R091;taux ~64 % (63 à 65 %) sur résumés de cas cliniques, ramené à 23 % pour GPT-4o avec mitigation;Possible confusion entre moyenne tous modèles et résultat propre à GPT-4o.
+R093;les titres « les meilleurs LLM hallucinent moins de 1 % du temps » (0,7 % pour GPT-4o);Le 0,7 % de l'ancien classement Vectara est généralement attribué à Gemini-2.0-Flash, pas à GPT-4o.
+R114;39 des 44 modèles inchangés ont empiré, la médiane passant de 4,1 % à 7,95 %;"Incohérent avec la médiane de 9,6 % donnée plus haut pour le même classement ; dates « oct. 2025 → sept. 2026 » également douteuses."
+R145;Questions juridiques : 58-82 % des réponses de chatbots généralistes hallucinaient (Stanford RegLab, 01-05/2024);"La fourchette publiée est 58-88 % ; borne haute 82 % douteuse."
+R164;Sur le benchmark KaBLE cité par le rapport Stanford AI Index 2026 (26 modèles) : 22 % à 94 % de taux d'hallucination.;"Ce chiffre 22-94 % sur 26 modèles est habituellement rattaché à AA-Omniscience ; KaBLE porte sur connaissances et croyances."

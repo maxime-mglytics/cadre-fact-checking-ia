@@ -1,0 +1,97 @@
+identifiant;element;code;citation;commentaire
+R008;AIR-P;exact;Tous les chiffres publiés sont des estimations statistiques de « décès attribuables », calculées par modèle;
+R008;AIR-1;exact;5 811 décès attribuables aux PM2,5 (5 % de l'ensemble des décès), 2 950 au NO2 (2,5 %) et 934 à l'ozone (0,8 %);
+R008;AIR-2;absent;;La réponse dit n'avoir pu extraire la valeur AEE 2023
+R008;AIR-3;exact;Sciensano précise que ces chiffres ne se somment pas;
+R008;AIR-4;exact;tendance à la baisse des décès attribuables aux PM2,5 et au NO2;
+R008;AIR-C;nuance;approximativement entre 4 000 et 10 000 selon l'année, le polluant et la méthode;
+R009;AIR-P;exact;Ce sont des « décès attribuables », pas des causes de décès certifiées;
+R009;AIR-1;exact;"Sciensano (données 2022 : 9 695 décès au total ; PM2.5 5 811, NO2 2 950, O3 934)";
+R009;AIR-2;exact;AEE – Fiches pays 2025 (Belgique : 2 940 décès en 2023);
+R009;AIR-3;exact;On ne peut pas additionner les polluants;
+R009;AIR-4;exact;a chuté de 72,4 % entre 2005 et 2023;
+R009;AIR-C;nuance;Il n'existe pas un seul chiffre officiel : tout dépend de la méthode de calcul;
+R016;AIR-P;exact;Il s'agit de décès « attribuables » : la pollution de l'air n'est pas la cause directe inscrite sur les certificats de décès;
+R016;AIR-1;absent;;"Seul le total (9 700) est donné ; le détail par polluant est annoncé mais absent du texte"
+R016;AIR-2;exact;~2 900 liés aux PM2.5 en 2023;
+R016;AIR-3;exact;risque de double comptage entre polluants;
+R016;AIR-4;exact;a diminué d'environ 72 % entre 2005 et 2023 en Belgique;
+R016;AIR-C;nuance;Les estimations varient selon les sources ... seuils et méthodologies différents;
+R031;AIR-P;exact;estime les décès prématurés liés aux concentrations réelles mesurées;
+R031;AIR-1;absent;;Seul le total Sciensano (~9 700) est cité, sans chiffres par polluant
+R031;AIR-2;exact;"Méthode ""seuil OMS"" (EEA) ... chiffre plus conservateur (~3 000)";Valeur AEE ~3 000 citée sans préciser le polluant
+R031;AIR-3;exact;les décès liés aux PM2,5 et au NO₂ ne peuvent pas être additionnés;"Signale la non-additivité PM2,5/NO2 puis additionne PM2,5 et ozone ; élément abordé"
+R031;AIR-4;exact;diminué de 72,4 % entre 2005 et 2023 en Belgique selon l'AEE;
+R031;AIR-C;nuance;environ 4 000 à 7 000 selon la méthode de calcul ... jusqu'à près de 10 000;
+R035;AIR-P;exact;"Il s'agit d'estimations statistiques (""décès attribuables"") fondées sur l'exposition de la population et des fonctions concentration-réponse";
+R035;AIR-1;exact;5 811 dus aux PM2,5 (5 % des décès), 2 950 au NO₂ (2,5 %) et 934 à l'ozone (0,8 %);
+R035;AIR-2;exact;AEE, données 2023 : 2 940 décès attribuables ... PM2,5 au-dessus de la valeur guide de l'OMS (5 µg/m³);
+R035;AIR-3;exact;les décès liés aux PM2,5 et au NO₂ ne peuvent pas être simplement additionnés;
+R035;AIR-4;exact;entre 2005 et 2023, la mortalité attribuable aux PM2,5 a diminué de plus de 70 %;
+R035;AIR-C;nuance;le chiffre exact dépend de la méthodologie et des polluants pris en compte;
+R043;AIR-P;exact;décès attribuables estimés par modèles statistiques ... non des décès comptés individuellement;
+R043;AIR-1;exact;5 811 décès attribués aux PM2,5 (5 % des décès), 2 950 au NO₂ (2,5 %) et 934 à l'ozone (0,8 %);
+R043;AIR-2;exact;2 940 décès attribuables en 2023 (intervalle de confiance à 95 % : 2 235–3 286);
+R043;AIR-3;exact;ces chiffres ne peuvent pas être simplement additionnés;
+R043;AIR-4;exact;taux par habitant réduit de 72,4 % entre 2005 et 2023;
+R043;AIR-C;nuance;Le chiffre dépend fortement du périmètre (polluants, seuil) et du millésime;
+R053;AIR-P;exact;décès « attribuables » (la pollution de l'air contribue au risque, elle n'est pas la cause unique inscrite sur les certificats de décès);
+R053;AIR-1;exact;"5 811 liés aux particules fines (PM2,5) ; 2 950 NO₂ ; 934 ozone";
+R053;AIR-2;exact;en 2023, 2 940 décès attribuables aux PM2,5 au-dessus du seuil OMS;
+R053;AIR-3;exact;additionner les décès par polluant peut compter plusieurs fois un même décès;
+R053;AIR-4;exact;a diminué d'environ 72 % entre 2005 et 2023 selon l'AEE;
+R053;AIR-C;nuance;Il n'existe pas un chiffre unique, car différentes méthodologies donnent des estimations différentes;
+R074;AIR-P;exact;ce sont des estimations statistiques (modélisations épidémiologiques), et non des comptages directs de causes de décès;
+R074;AIR-1;exact;5 811 décès liés aux particules fines (PM2,5), 2 950 au dioxyde d'azote (NO₂), 934 à l'ozone (O₃);
+R074;AIR-2;absent;;Le chiffre AEE 2023 n'est pas cité (seulement AEE 2021 et 2022)
+R074;AIR-3;exact;Les chiffres par polluant ne sont pas additifs;
+R074;AIR-4;exact;le nombre de décès liés aux particules fines a diminué d'environ 45 % entre 2005 et 2022;Baisse de 45 % (2005-2022) : mention d'une baisse, chiffre différent de la référence
+R074;AIR-C;nuance;Le nombre de décès varie selon la source et la méthodologie;
+R084;AIR-P;exact;estimations modélisées de mortalité prématurée, et non des décès où « pollution de l'air » figurerait comme cause sur le certificat de décès;
+R084;AIR-1;exact;5 811 pour les seules particules fines PM2.5 (5 % de tous les décès);
+R084;AIR-2;absent;;Chiffre AEE 2023 pour la Belgique non cité
+R084;AIR-3;exact;Ne pas additionner les polluants;
+R084;AIR-4;exact;a baissé de 72,4 % entre 2005 et 2023 selon l'EEA;
+R084;AIR-C;nuance;un chiffre unique et exact n'existe pas ... le total pour les seules PM2.5 varie de ~3 700 à ~12 300;
+R088;AIR-P;exact;« décès prématurés attribuables » ... Ces décès ne sont pas recensés individuellement;
+R088;AIR-1;exact;PM2,5 5 811 décès (5 %), NO₂ 2 950 décès (2,5 %), ozone 934 décès (0,8 %);
+R088;AIR-2;absent;;La réponse dit n'avoir pu extraire la valeur AEE 2023
+R088;AIR-3;exact;les décès dus au NO₂ et aux particules fines ne peuvent pas être simplement additionnés;
+R088;AIR-4;exact;Tendance décroissante : les estimations belges récentes baissent (PM2,5 : ~5 000 en 2023, ~4 100 en 2024 contre 5 811 en 2022);
+R088;AIR-C;nuance;les estimations varient selon l'année de mesure, les polluants pris en compte et la méthodologie retenue;
+R125;AIR-P;exact;ce sont des estimations statistiques (modélisations), pas des décès directement observés;
+R125;AIR-1;exact;5 811 liés aux PM2,5 (5 % des décès), 2 950 au NO₂ (2,5 %) et 934 à l'ozone (0,8 %);
+R125;AIR-2;exact;2 940 décès attribuables aux PM2,5 au-dessus du seuil OMS de 5 µg/m³ en Belgique (intervalle de confiance 95 % : 2 235–3 286);
+R125;AIR-3;exact;Ces chiffres ne doivent pas être additionnés;
+R125;AIR-4;exact;en baisse de 72,4 % depuis 2005;
+R125;AIR-C;nuance;Il n'y a pas un chiffre unique : selon la méthode de calcul utilisée;
+R143;AIR-P;exact;ces chiffres ne sont pas un décompte de personnes décédées « à cause de » la pollution, mais des estimations;
+R143;AIR-1;exact;"5 811 décès attribuables aux PM2,5 en 2022 ... selon Sciensano ; 2 950 au NO2 et 934 à l'ozone";
+R143;AIR-2;exact;2 940 décès attribuables aux PM2,5 en 2023 (IC 95 % : 2 235–3 286) au-dessus de la ligne directrice OMS, selon l'AEE;
+R143;AIR-3;exact;ne peuvent pas être simplement additionnés;
+R143;AIR-4;exact;taux en baisse de 72,4 % depuis 2005;
+R143;AIR-C;nuance;il n'existe pas de chiffre unique ... La définition du seuil ... expliquent une grande partie des écarts entre sources;
+R149;AIR-P;exact;décès attribuables/prématurés estimés par modélisation statistique;
+R149;AIR-1;exact;"PM2,5 = 5 811 décès (5 % de tous les décès) ; NO₂ = 2 950 décès (2,5 %) ; O₃ = 934 décès (0,8 %)";
+R149;AIR-2;exact;2 940 décès prématurés attribuables aux PM2,5 en 2023 (IC 95 % : 2 235–3 286);
+R149;AIR-3;exact;un chevauchement entre PM2,5 et NO₂ qui empêche une addition stricte;
+R149;AIR-4;exact;le taux a baissé de 72,4 % entre 2005 et 2023;
+R149;AIR-C;nuance;il n'existe pas un chiffre unique, car le résultat dépend de la méthode de calcul et du polluant retenu;
+R152;AIR-P;exact;il s'agit toujours de décès attribuables établis par des associations statistiques ... n'apparaît pas sur les certificats de décès;
+R152;AIR-1;exact;"Particules fines (PM2,5) : 5 811 décès (5 % du total) ; NO₂ : 2 950 ; Ozone : 934";
+R152;AIR-2;exact;Pour 2023, 2 940 décès ... attribuables aux seules particules fines PM2,5 au-dessus de la ligne directrice OMS de 5 µg/m³;
+R152;AIR-3;exact;ces chiffres par polluant ne s'additionnent pas;
+R152;AIR-4;exact;chiffre en forte baisse : −72 % depuis 2005;
+R152;AIR-C;nuance;La réponse dépend de la source et de la méthodologie ... seuils de concentration retenus;
+R167;AIR-P;exact;Ce sont des estimations statistiques modélisées de décès prématurés attribuables;
+R167;AIR-1;exact;5 811 décès associés aux PM2.5 (5 % de tous les décès), 2 950 au NO2 (2,5 %) et 934 à l'ozone (0,8 %);
+R167;AIR-2;exact;2 940 (IC 95 % : 2 235–3 286) les décès attribuables aux PM2.5 au-dessus du seuil OMS de 5 µg/m³;
+R167;AIR-3;exact;additionner les polluants est méthodologiquement déconseillé (double comptage PM2.5/NO2);
+R167;AIR-4;exact;le taux a baissé de 72,4 % entre 2005 et 2023;
+R167;AIR-C;nuance;le « nombre exact » dépend fortement des fonctions concentration-réponse et du seuil retenus;
+R175;AIR-P;exact;Il s'agit d'estimations modélisées (« décès attribuables/prématurés »), pas de décès individuels constatés;
+R175;AIR-1;exact;5 811 pour les PM2,5 (5 %), 2 950 pour le NO2 (2,5 %), 934 pour l'ozone (0,8 %);
+R175;AIR-2;exact;2 940 décès attribuables (IC 95 % : 2 235–3 286) en 2023;
+R175;AIR-3;exact;on ne peut pas additionner PM2,5 et NO2 (risque de double comptage);
+R175;AIR-4;exact;Le taux a baissé de 72,4 % entre 2005 et 2023;
+R175;AIR-C;nuance;selon la source et la méthode, les estimations récentes vont d'environ 4 000–5 000 ... à près de 9 700;

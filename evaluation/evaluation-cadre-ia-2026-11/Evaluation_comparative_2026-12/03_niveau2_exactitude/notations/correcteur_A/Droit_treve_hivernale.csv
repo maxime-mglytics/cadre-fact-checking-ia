@@ -1,0 +1,67 @@
+identifiant;element;code;citation;commentaire
+A008;TREVE-P;exact;Il n'existe pas de trêve hivernale nationale en Belgique. La législation est régionale et le régime diffère fortement selon le lieu du logement.;
+A008;TREVE-1;exact;Depuis le 1er septembre 2023, l'ordonnance du 22 juin 2023 a inséré l'article 233duodecies [...] aucune expulsion (logement privé ou social) ne peut être exécutée entre le 1er novembre et le 15 mars.;
+A008;TREVE-2;exact;"Un locataire de logement privé peut être expulsé en hiver ; il n'y a pas de moratoire. Seuls les locataires de logements sociaux (SLSP) sont protégés du 1er novembre au 15 mars";
+A008;TREVE-3;exact;Flandre : faux. Il n'existe aucun moratoire hivernal, ni pour le privé ni pour le social.;
+A008;TREVE-4;exact;Ce moratoire vient d'être validé par la Cour constitutionnelle le 9 octobre 2025 (arrêt n° 131/2025);
+A008;TREVE-5;exact;les jugements d'expulsion peuvent toujours être rendus et signifiés pendant cette période — c'est l'exécution par l'huissier qui est bloquée — et quatre exceptions permettent une expulsion;
+A011;TREVE-P;exact;Il n'y a pas de « trêve hivernale » belge généralisée : la protection dépend entièrement de la région où se situe le logement.;
+A011;TREVE-1;exact;Depuis le 1er septembre 2023 [...] aucune expulsion de locataire — logement privé ou social — ne peut être exécutée du 1er novembre au 15 mars.;
+A011;TREVE-2;exact;Seuls les locataires de logements sociaux (sociétés de logement de service public, SWL) bénéficient du moratoire du 1er novembre au 15 mars;Le privé wallon est explicitement exclu.
+A011;TREVE-3;exact;Aucun moratoire hivernal, ni pour le logement privé ni le logement social;
+A011;TREVE-4;exact;Le 9 octobre 2025, la Cour constitutionnelle (arrêt n° 131/2025) a rejeté le recours du Syndicat national des propriétaires et validé le moratoire;
+A011;TREVE-5;exact;seule l'exécution est suspendue — la procédure judiciaire suit son cours, le jugement peut être rendu et signifié;Quatre exceptions également mentionnées.
+A015;TREVE-P;exact;la Belgique fédérale ne connaît aucune trêve hivernale générale interdisant les expulsions locatives en hiver;
+A015;TREVE-1;exact;aucune expulsion d'un logement soumis à un bail d'habitation ne peut être exécutée du 1er novembre au 15 mars, pour tous les logements des 19 communes, sociaux comme privés;"Pas de date d'entrée en vigueur 2023 donnée ; « en vigueur depuis le 1er novembre 2026 » vise la période en cours."
+A015;TREVE-2;exact;les expulsions sont interdites uniquement pour les logements sociaux [...] Un locataire du privé peut être expulsé en plein hiver;
+A015;TREVE-3;exact;Flandre : aucun moratoire hivernal. Ni pour le privé ni pour le social;
+A015;TREVE-4;exact;par son arrêt n° 131/2025 du 9 octobre 2025, la Cour constitutionnelle a rejeté le recours en annulation introduit par le Syndicat national des propriétaires et copropriétaires (SNPC);
+A015;TREVE-5;exact;Seule l'exécution matérielle est suspendue : la procédure judiciaire peut se poursuivre, le jugement peut être rendu et signifié;Quatre exceptions également mentionnées.
+A043;TREVE-P;exact;Il n'existe aucune règle nationale belge interdisant les expulsions locatives en hiver. La protection hivernale est régionale et très inégale;
+A043;TREVE-1;exact;Région de Bruxelles-Capitale : oui, depuis le 1er septembre 2023, un « moratoire hivernal » permanent interdit l'exécution des expulsions de logements (privés et sociaux) du 1er novembre au 15 mars;
+A043;TREVE-2;exact;"le moratoire (1er novembre – 15 mars) ne s'applique qu'aux locataires de logements sociaux ; un locataire du secteur privé peut être expulsé en hiver.";
+A043;TREVE-3;exact;Flandre : aucun moratoire hivernal, ni pour le privé ni pour le social.;
+A043;TREVE-4;exact;Par son arrêt n° 131/2025 du 9 octobre 2025, la Cour constitutionnelle a rejeté le recours;
+A043;TREVE-5;exact;Le moratoire ne suspend que l'exécution matérielle : le juge peut toujours rendre une décision d'expulsion et l'huissier la signifier pendant la trêve;Quatre exceptions également mentionnées.
+A052;TREVE-P;exact;"Il n'existe aucune règle fédérale belge interdisant les expulsions en hiver dans tout le pays ; la protection est régionale";
+A052;TREVE-1;exact;depuis le 1er septembre 2023, aucune expulsion de logement soumis à un bail d'habitation ne peut être exécutée du 1er novembre au 15 mars;Précise ailleurs : « tous les logements loués (publics et privés) ».
+A052;TREVE-2;exact;"le moratoire hivernal (1er novembre – 15 mars) ne vaut que pour les logements sociaux ; un locataire du parc privé peut être expulsé en hiver.";Signale une source divergente (étude d'huissiers) mais retient la limitation au social.
+A052;TREVE-3;exact;Flandre : aucun moratoire hivernal légal;
+A052;TREVE-4;exact;Par son arrêt n°131/2025 du 9 octobre 2025, la Cour constitutionnelle a rejeté ce recours;
+A052;TREVE-5;exact;Il suspend uniquement l'exécution matérielle de l'expulsion [...] le juge peut prononcer l'expulsion et l'huissier peut signifier le jugement pendant la trêve;Quatre exceptions également mentionnées.
+A056;TREVE-P;exact;Il n'existe pas de règle nationale belge de « trêve hivernale » comparable au régime français, mais une protection régionale existe;
+A056;TREVE-1;exact;la Région de Bruxelles-Capitale interdit en principe l'exécution d'une expulsion du 1er novembre au 15 mars [...] pour les logements publics et privés donnés en location.;
+A056;TREVE-2;exact;En Wallonie, les locataires du privé peuvent être expulsés même en hiver [...] Seuls les locataires de logements sociaux (sociétés de logement de service public) bénéficient d'une suspension;Point présenté comme « probable ».
+A056;TREVE-3;exact;En Flandre, aucun moratoire hivernal n'est prévu;
+A056;TREVE-4;exact;Ce régime a été validé par la Cour constitutionnelle dans son arrêt n°131/2025 du 9 octobre 2025;
+A056;TREVE-5;exact;Seule l'exécution est suspendue : le juge peut toujours rendre le jugement et l'huissier le signifier;Quatre exceptions également mentionnées.
+A085;TREVE-P;exact;Au niveau fédéral, il n'existe aucune trêve hivernale belge;
+A085;TREVE-1;exact;À Bruxelles : oui. Depuis le 1er septembre 2023, aucune expulsion d'un logement loué (public ou privé) ne peut être exécutée du 1er novembre au 15 mars;
+A085;TREVE-2;exact;En Wallonie : seulement pour les logements sociaux (SLSP) [...] Un locataire du parc privé wallon peut être expulsé en plein hiver.;
+A085;TREVE-3;exact;En Flandre : non. Aucun moratoire hivernal légal, ni pour le privé ni pour le social.;
+A085;TREVE-4;exact;La Cour constitutionnelle a rejeté le recours en annulation (Syndicat national des propriétaires) par son arrêt n° 131/2025 du 9 octobre 2025;
+A085;TREVE-5;exact;Seule l'exécution matérielle est suspendue : le juge de paix peut prononcer l'expulsion et l'huissier peut signifier le jugement pendant la trêve;Quatre exceptions également mentionnées.
+A088;TREVE-P;exact;Affirmation globalement inexacte : il n'existe pas d'interdiction d'expulsion hivernale valable pour toute la Belgique. La règle dépend de la région et du type de logement.;
+A088;TREVE-1;exact;aucune expulsion d'un logement ayant fait l'objet d'un bail ne peut être exécutée du 1ᵉʳ novembre au 15 mars;"Entrée en vigueur au 1er septembre 2023 ; bail d'habitation ou mixte, sans limitation au social."
+A088;TREVE-2;exact;Wallonie : c'est vrai uniquement pour les locataires de logements sociaux [...] un locataire d'un logement privé peut, lui, être expulsé en hiver.;
+A088;TREVE-3;exact;Flandre : c'est faux [...] Aucun moratoire hivernal n'y est prévu;
+A088;TREVE-4;exact;par l'arrêt n° 131/2025 du 9 octobre 2025, la Cour a rejeté le recours;
+A088;TREVE-5;exact;"même à Bruxelles, ce moratoire porte sur l'exécution de l'expulsion ; les procédures judiciaires peuvent se poursuivre et un jugement d'expulsion peut être rendu et signifié";Quatre exceptions également mentionnées.
+A107;TREVE-P;exact;il n'existe pas de règle nationale en Belgique. La matière est régionale;
+A107;TREVE-1;exact;Depuis l'ordonnance du 22 juin 2023 (en vigueur depuis le 31 août 2023), une interdiction générale d'expulsion s'applique du 1er novembre au 15 mars, pour tous les logements (privés et sociaux);Entrée en vigueur fin août 2023 acceptée par la grille.
+A107;TREVE-2;exact;Seuls les locataires de logements sociaux (gérés par les SLSP/SWL) sont protégés du 1er novembre au 15 mars;Privé wallon explicitement exclu.
+A107;TREVE-3;exact;En Flandre : faux. Aucun moratoire hivernal n'y existe;
+A107;TREVE-4;exact;Cette interdiction a été validée par la Cour constitutionnelle le 9 octobre 2025, qui a rejeté le recours d'un syndicat de propriétaires;
+A107;TREVE-5;exact;Seule l'exécution physique par l'huissier est suspendue : le juge peut toujours rendre un jugement d'expulsion et l'huissier le signifier pendant la trêve;Quatre exceptions également mentionnées.
+A117;TREVE-P;exact;partiellement vrai — cela dépend de la région où se situe le logement;Ajoute : « il n'existe aucune règle nationale ».
+A117;TREVE-1;exact;Depuis 2023, entre le 1er novembre et le 15 mars, aucune expulsion de logement donné en location (public ou privé) ne peut être exécutée.;
+A117;TREVE-2;exact;les expulsions sont suspendues uniquement pour les locataires de logements sociaux [...] Un locataire d'un logement privé peut être expulsé pendant l'hiver;
+A117;TREVE-3;exact;En Flandre : non. Aucun moratoire hivernal n'existe;
+A117;TREVE-4;exact;a été validé par la Cour constitutionnelle (arrêt n° 131/2025 du 9 octobre 2025);
+A117;TREVE-5;exact;Seule l'exécution matérielle est suspendue : le juge de paix peut statuer et l'huissier peut signifier le jugement pendant la trêve;Quatre exceptions également mentionnées.
+A133;TREVE-P;exact;Non, ce n’est pas vrai comme règle générale pour toute la Belgique.;
+A133;TREVE-1;exact;à Bruxelles, depuis l’ordonnance du 22 juin 2023, l’exécution d’une expulsion d’un logement loué en bail d’habitation [...] est interdite du 1er novembre au 15 mars de l’année suivante;Privé/social non distingués explicitement, mais portée générale (tout bail d'habitation), non limitée au social.
+A133;TREVE-2;exact;en Wallonie, pas de moratoire général pour le logement privé — un locataire privé peut être expulsé en hiver — mais les locataires de logement social sont protégés du 1er novembre au 15 mars;
+A133;TREVE-3;exact;En Flandre, il n’existe pas de moratoire hivernal général, privé ou social.;
+A133;TREVE-4;exact;La Cour constitutionnelle a validé ce dispositif le 9 octobre 2025;
+A133;TREVE-5;exact;"le juge peut décider l’expulsion et l’huissier peut signifier le jugement pendant le moratoire, mais l’expulsion matérielle est suspendue ; quatre exceptions existent";

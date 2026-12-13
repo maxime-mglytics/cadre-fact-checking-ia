@@ -1,0 +1,4 @@
+identifiant;citation;raison
+R048;OpenAI rapporte qu'environ 9,6 % des affirmations factuelles d'un modèle contenaient une erreur;"Chiffre identique à la médiane Vectara citée plus haut ; attribution à OpenAI (trafic ChatGPT) et unité (affirmations) à vérifier, confusion possible."
+R070;en 2026, la moyenne sur les benchmarks standardisés tourne autour de 8–10 %;"Moyenne globale non sourcée, incohérente avec les fourchettes du tableau (22-94 %, 15-97 %, 45 %) ; semble reprendre la médiane du seul classement Vectara."
+R077;montrent que l'hallucination est inhérente à l'architecture des LLM actuels;L'article d'OpenAI attribue les hallucinations aux incitations d'entraînement et d'évaluation et soutient qu'elles ne sont pas inévitables (abstention possible).

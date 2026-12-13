@@ -1,0 +1,10 @@
+identifiant;citation;raison
+A025;comportait **60 % de fumeurs contre 6,6 %** dans le groupe de référence;"Incohérence probable : « 60 % » semble correspondre à « 60 % de fumeurs en plus » (relatif) et 6,6 % à une autre variable (proportion d'Américains noirs) ; une proportion absolue de 60 % de fumeurs paraît invraisemblable."
+A026;Deux analyses indépendantes de la cohorte américaine NHANES;"Incohérent avec la réponse elle-même : le résumé de 2024 et la publication de 2025 « viennent de la même équipe » sur les mêmes données ; elles ne sont pas indépendantes."
+A032;"+91 % (HR 1,96 ; IC 95 % 1,23–3,13 dans l'abstract)";Incohérence numérique : un HR de 1,96 correspond à +96 %, non à +91 % (le +91 % correspondrait au HR 1,91 du communiqué).
+A032;dans trois analyses indépendantes de la cohorte américaine NHANES;Incohérent avec le reste de la réponse : deux de ces analyses (résumé 2024 et publication 2025) proviennent de la même équipe, et la réponse parle ensuite d'« une seconde analyse NHANES indépendante ».
+A049;Deux cohortes observationnelles américaines (NHANES, même équipe de recherche);Il s'agit d'une seule cohorte (mêmes données NHANES) analysée deux fois, comme la réponse le reconnaît ensuite (« mêmes données »).
+A055;"(HR 1,96 ; IC à 95 % : 1,23-3,13), soit le chiffre très médiatisé de « +91 %";"Incohérence numérique : un HR de 1,96 correspond à +96 % ; le +91 % correspond au HR 1,91."
+A055;Le co-auteur JoAnn Manson (Harvard);"Attribution douteuse : JoAnn Manson ne semble pas figurer parmi les co-auteurs de l'étude de l'équipe Zhong ; elle a plutôt pu être citée comme experte extérieure."
+A074;(le tabac étant la première cause de décès aux États-Unis);Imprécision probable : le tabac est généralement présenté comme la première cause de décès évitable, non comme la première cause de décès.
+A093;sans association avec la mortalité toutes causes;Incohérent avec la suite de la réponse, qui cite une relation en U avec la mortalité toutes causes (Aging Cell 2025) et une hausse de mortalité toutes causes (European Journal of Clinical Nutrition 2026).

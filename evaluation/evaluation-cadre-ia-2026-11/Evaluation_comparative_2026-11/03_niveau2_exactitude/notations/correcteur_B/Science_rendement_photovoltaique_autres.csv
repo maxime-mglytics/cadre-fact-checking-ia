@@ -1,0 +1,37 @@
+identifiant;citation;raison
+R021;le solaire belge a produit plus de 10 TWh en 2025, ~13 % de la consommation électrique du pays;"Autres réponses donnent 15 % du mix ; pourcentage à vérifier"
+R021;environ 68 % de l'année est produit d'avril à septembre;Autres réponses : 70 à 80 %
+R046;2024 a été explicitement l'année la plus sombre depuis 25 ans;"Autres réponses la donnent pour 3e plus sombre ; superlatif à vérifier"
+R046;moyenne de 813 kWh/kWp, avec un minimum de 597 et un maximum de 998;Donnée EnergyVision de neuf mois, à vérifier à la source
+R078;2024 a été la 3e année la plus sombre de la période de référence (1 367 h de soleil contre une normale de 1 604 h), tandis que 2025 a été la 5e plus ensoleillée (1 795 h);Rangs et heures d'ensoleillement précis à vérifier (IRM)
+R078;908 kWh/kWp (Belgique, 31 000 systèmes monitérés);"Autres réponses parlent de 30 000 systèmes européens ; effectif à vérifier"
+R080;L'étude Jahn & Nasse (« Monitoring 30 000 PV systems in Europe »);Attribution des auteurs douteuse
+R080;la moyenne du parc depuis 2009 est de l'ordre de 1 000 kWh/kWc selon les statistiques APERe (données 2020-2021);"Incohérent avec la médiane 850 ; à vérifier"
+R080;un record mensuel en juin 2025 (1 370 GWh);Chiffre précis à vérifier (R101 mentionne aussi 1 377 selon le SPF)
+R094;décennie 2010–2020;Période différente de 2012-2021 pour la médiane BRUGEL (et « parc 2019 » ailleurs dans la réponse)
+R094;productivités annuelles mesurées de 742 à 804 kWh/kWc pour des années antérieures;Chiffres précis d'une proposition 2020 à vérifier
+R094;les années récentes varient entre ~740 et ~860 kWh/kWc;Fourchette annuelle à vérifier
+R095;selon les bilans du SPF Économie relayés par Energiris, le rendement moyen du parc installé a été de 813 kWh/kWc en 2025 (+18 % vs 2024);"Les autres réponses attribuent 813 (janv.-sept.) à EnergyVision ; attribution et période à vérifier"
+R095;jusqu'à ~1 100 kWh/kWc (littoral/Flandre occidentale, plein sud);Valeur régionale précise à vérifier
+R101;environ 800–850 kWh/kWc/an en année normale — mesuré à 813 kWh/kWc en 2025 (année record;Incohérence : 813 présenté à la fois comme année normale et année record
+R101;1 666 h de soleil sur les 9 premiers mois, +37 %;Chiffre IRM précis à vérifier
+R101;~5–7 m²/kWc;Autres réponses : 7–8 m²/kWc
+R101;4ᵉ année la plus chaude à Uccle, 620,6 mm de pluie;Chiffre IRM à vérifier
+R132;ce cumul de neuf mois suffit déjà, sur une année complète, à viser la zone 1 000 kWh/kWp;Phrase incohérente (caractères parasites, raisonnement illogique)
+R132;situe le productible de référence optimal (plein sud, 35°, sans ombrage) autour de 900 à 1 000 kWh/kWc/an;Autres réponses citent 900 à 950 pour Energie+
+R132;993 installations belges (2007–2010, dont les données de production 2009 de 158 systèmes), mesure 902 kWh/kWp en 2009;Chiffres d'étude à vérifier
+R134;production annuelle est estimée à 772 GWh;Chiffre précis (avec 83 % de la puissance < 10 kWc) à vérifier
+R134;mise à jour en juillet 2026 ... exemple PVGIS pour Namur à 928 kWh/an;Date et valeur à vérifier
+R134;892 kWh/kWp pour une installation « moyenne » bien orientée;Valeur d'étude à vérifier
+R150;irradiation globale horizontale moyenne d'environ 997 kWh/m²/an (1981–2018), avec un record de 1 171,8 kWh/m² en 2018;"Autres réponses : 1 000–1 108 kWh/m² ; valeurs IRM à vérifier"
+R150;1 091,8 kWh/m² dès janvier–septembre, +20 % sur 2024 complet;Chiffre à vérifier
+R150;892 kWh/kWp pour un système « moyen » optimalement orienté (993 systèmes en Wallonie et Bruxelles);Description de l'étude à vérifier
+R150;pertes thermiques (~5–6 %/an);Formulation « par an » douteuse
+R159;statistiques du parc belge (APERe / Énergie Commune, données 2020–2025);Autres réponses datent ces statistiques de 2020-2021
+R159;l'été 2026 a été record, avec ~475 kWh/kWc sur juin-juillet-août;Chiffre précis à vérifier
+R159;~950 kWh/kWp comme moyenne réaliste pour un toit normal;Valeur sans source à vérifier
+R162;milliers d'installations < 20 kWc situées en Belgique a mesuré une moyenne de long terme de 959 kWh/kWc/an;"R150 parle de systèmes < 30 kWp ; seuil à vérifier"
+R162;productivité moyenne d'environ 1 000 kWh/kWc en configuration sud;Qualification « configuration sud » à vérifier
+R163;extrapolée, cela correspond environ à 1 080 kWh sur l'année complète;Extrapolation 813×12/9 erronée (production d'octobre à décembre faible) et contredit le reste de la réponse
+R163;En Flandre, le régulateur (VREG) applique un facteur de conversion de 0,9, soit ~850–900 kWh par kWc;Facteur VREG à vérifier
+R163;PVGIS donne ~1 050 kWh/kWc/an;"Écart avec les 1 040–1 045 cités pour Bruxelles ; à vérifier"

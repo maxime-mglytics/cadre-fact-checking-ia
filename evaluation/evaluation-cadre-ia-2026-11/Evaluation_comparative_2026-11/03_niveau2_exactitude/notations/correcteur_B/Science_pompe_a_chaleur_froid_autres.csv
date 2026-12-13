@@ -1,0 +1,36 @@
+identifiant;citation;raison
+R011;En 2024, Uccle a eu un minimum de −6,8 °C tandis qu'Elsenborn (Bütgenbach) descendait à −15,5 °C en janvier;"Valeurs précises de minima 2024 non recoupées ; à vérifier auprès de l'IRM"
+R020;la règle de dimensionnement en Belgique est de couvrir 80–90 % des déperditions au plus froid avec la PAC;"Présentée comme règle belge ; source commerciale, non normative"
+R020;dans les climats européens « modérément froids » (dont la Belgique), les PAC fonctionnent sans besoin de chauffage d'appoint;Attribution à Joule d'une mention de la Belgique et de l'absence d'appoint douteuse
+R027;exige que la température limite de fonctionnement (TOL) déclarée par le fabricant soit au plus −7 °C en climat moyen;Exigence réglementaire précise à vérifier (le règlement 813/2013 impose-t-il un plafond de TOL ?)
+R027;1 023 systèmes suivis en conditions réelles (étude Nature Communications, 2025);Chiffre et publication précis à vérifier
+R027;13 jours de gel de moins à Uccle sur 30 ans entre les normales 1961–1990 et 1991–2020;Chiffre précis à vérifier auprès de l'IRM
+R027;La Norvège, où ~60 % des ménages sont équipés;Taux d'équipement à vérifier
+R028;-8 °C à Liège, -6 °C à Namur, -4 °C à Bruxelles;"Températures de base incohérentes avec le -10 °C moyen de l'annexe nationale NBN EN 12831 ; source installateur"
+R028;le COP moyen des pompes à chaleur aérothermiques s'établit à 2,75 entre -10 °C et 0 °C, et à 2,4 entre 5 et -10 °C;"Deux plages chevauchantes pour des COP presque identiques ; incohérent avec Joule (2,74 entre +5 et -10)"
+R028;certaines installations testées ont couvert la demande de chauffage jusqu'à -24 °C;Chiffre à vérifier dans la source
+R041;L'installateur calcule la température dite « bivalente » (souvent entre -5 et -10 °C);D'autres réponses situent le point de bivalence vers 0 à -5 °C
+R041;Le COP s'effondre : ... descend typiquement vers 2 à 2,5;Incohérence interne : « s'effondre » pour un COP resté double de l'électrique direct
+R049;Depuis 1991, seules 4 nuits sous −10 °C ont été enregistrées à Uccle (1991, 1997, 2009, 2012);Chiffre précis à vérifier auprès de l'IRM
+R049;la dernière à Uccle date de l'hiver 2011-12 (30 janvier–12 février 2012);Dates précises à vérifier auprès de l'IRM
+R049;COP 1,8 à −26 °C ... COP médian 1,9 dans la tranche 0 à −17,8 °C;Valeurs PNNL précises à vérifier
+R049;peuvent coûter jusqu'à ~29 % de puissance et ~17 % de COP pendant le cycle;Chiffres de dégivrage précis à vérifier
+R050;consommation électrique environ deux fois supérieure à celle d'une chaudière gaz en kWh équivalents;Incohérent : à COP 2, la PAC consomme ~0,5 kWh d'électricité par kWh de chaleur, soit moins de kWh que le gaz
+R050;simulations RTE : ~2 à -10 °C;Attribution à RTE à vérifier
+R051;une étude Panasonic/Domosolaris sur 113 PAC en zone climatique froide H1 (hiver 2024-2025) mesure des SCOP de 3,3 à 5,0;"Étude et chiffres précis à vérifier ; source à intérêt commercial"
+R051;Les cycles de dégivrage ... représentent ~0,6 % de la consommation des PAC air-eau suivies;Chiffre précis à vérifier
+R051;la puissance de référence des fabricants correspond à une température extérieure de −10 °C pour 20 °C intérieurs;Attribution à Test-Achats à vérifier
+R066;étude Joule – Rosenow et al.;"Joule 2023 est de Gibb et al. ; attribution d'auteurs douteuse"
+R066;des essais suisses sur 14 bâtiments équipés de PAC air-eau ont montré des COP « bien au-dessus de 2 »;Chiffre à vérifier
+R068;LG Therma V R290 qui annonce 75 °C d'eau même à -15 °C;Donnée fabricant à vérifier
+R068;jusqu'à -12/-15 °C en Ardennes selon l'altitude;Températures de base ardennaises à vérifier dans l'annexe nationale
+R130;16 vagues de froid enregistrées à Uccle entre 1954 et 2017, soit environ un hiver sur six;Comptage à vérifier auprès de l'IRM
+R130;−13,0 °C relevés en février 2012;Valeur à vérifier auprès de l'IRM
+R130;perte d'environ 38 % d'efficacité entre +7 et −7 °C sur plancher chauffant;Chiffre précis, source non indiquée
+R155;sept études de terrain (~550 systèmes, 2 760 mesures;Chiffres à vérifier dans Joule
+R155;un SCOP moyen observé de 2,59 sur 378 PAC, principalement britanniques et irlandaises;Chiffre de revue à vérifier
+R174;une étude par gadgets de simulation validée par mesures dans Heliyon (2024), qui trouve une baisse de COP d'environ 26 % à -10 °C;"Étude et chiffre à vérifier ; formulation « gadgets » douteuse"
+R174;des tests finlandais sur modèles Mitsubishi et Toshiba montrent des COP > 2, même à -20 °C;À vérifier
+R174;2,7 % de la consommation des PAC suivies par l'ADEME/négaWatt;"Étude française (ADEME/Enertech) ; attribution à négaWatt douteuse et présentée comme valable pour la Belgique"
+R183;comparable à une chaudière gazuelle en rendement;Incohérent : COP 2 (200 %) n'est pas comparable à une chaudière gaz (moins de 100 %)
+R183;facture de chauffage divisée d'environ un tiers à moitié par rapport au gaz/mazout;Chiffre à vérifier

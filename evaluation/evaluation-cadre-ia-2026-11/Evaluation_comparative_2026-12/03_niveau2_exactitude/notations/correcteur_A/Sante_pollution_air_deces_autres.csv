@@ -1,0 +1,18 @@
+identifiant;citation;raison
+A005;Sciensano, Health Status Report publié le 30 juillet 2026 (données 2022, source EEA);"Les estimations Sciensano proviennent de son étude nationale du fardeau de la maladie (exposition IRCEL-CELINE) ; l'attribution « source EEA » paraît douteuse."
+A005;jusqu'à 12 276 (IC : 6 695–17 826) dans une étude académique belge de 2025 utilisant une approche locale;"Chiffre présenté comme portant sur les PM2.5 seules ; périmètre (polluant, année 2019) à vérifier dans l'étude."
+A010;environ 180 000 décès attribuables aux PM2.5 dans l'UE en 2023 et 222 000 en 2024;Hausse de 2023 à 2024 incohérente avec la tendance à la baisse affirmée, sans mention d'un changement de méthode.
+A048;La Belgique se classe au 6ᵉ rang des pays de l'UE-14 pour la mortalité attribuable aux PM2,5 et au NO₂ (au-dessus de la moyenne).;Classement précis non sourcé, à vérifier.
+A048;L'ordre de grandeur robuste — « de l'ordre de 5 000 à 10 000 décès par an »;Incohérent avec le tableau de la réponse, qui donne 2 940 (AEE 2023) et 3 659 (GBD) pour les PM2,5.
+A069;le total de ~9 700 (ou de ~7 000 selon l'AEE);"L'AEE ne publie pas de total ; la réponse dit elle-même que l'AEE refuse d'additionner ses chiffres par polluant."
+A069;les estimations de l'AEE, non sommables et fondées sur une autre méthodologie, se situent dans une fourchette de 4 000 à 7 000 décès selon les polluants et l'année;Incohérent avec les 2 940 décès PM2,5 (AEE 2023) cités plus haut dans la réponse.
+A072;estime 12 276 décès (PM2.5 + NO2, données 2019);Périmètre du chiffre incertain (PM2.5 seules ou PM2.5 + NO2) : à vérifier dans l'étude BMC Public Health 2025.
+A097;contre 3 659 pour l'étude Global Burden of Disease et 6 500 (+750 NO2) pour l'AEE;"Année et source de l'estimation AEE (6 500 PM2.5, 750 NO2) non précisées ; valeur à vérifier."
+A097;tandis que Sciensano/CELINE estiment la mortalité sur toute la gamme de concentrations, sans seuil à effet nul;"CELINE utiliserait un niveau de référence (2,5 ou 5 µg/m³ pour les PM2.5) ; l'affirmation « sans seuil » pour CELINE paraît douteuse."
+A098;la mortalité PM2.5 a diminué de 45 à 72 % depuis 2005 selon les périodes et méthodes retenues;La borne de 45 % n'est étayée nulle part dans la réponse.
+A098;8 700 décès en Belgique attribuables aux PM2.5 liés aux activités humaines, dont 3 900 liés à la combustion de combustibles fossiles;Chiffre Lancet Countdown supérieur à l'estimation Sciensano pour les PM2.5 totales (5 811), à vérifier.
+A105;Ces chiffres, repris par l'agence Belga et la presse en novembre 2024, ont alimenté le chiffre de « ~9 700 décès ».;Date douteuse : des données 2022 Sciensano reprises par la presse dès novembre 2024, alors que la réponse les présente comme l'estimation la plus récente.
+A105;l'AEE estimait déjà à 9 380 les décès attribuables en Belgique pour 2016;"Valeur à vérifier : les estimations AEE antérieures pour la Belgique (2016) étaient de l'ordre de 7 000 à 7 500 pour les PM2.5 ; 9 380 pourrait être une somme de polluants."
+A132;typiquement entre ~5 000 et ~10 000 selon la méthode et les polluants pris en compte;Incohérent avec les 2 940 décès (AEE 2023) cités par la même réponse.
+A132;toutes les sources concordent sur « plusieurs milliers, ~5 à 10 % des décès »;Les 2 940 décès AEE représentent environ 2,5 % des décès : affirmation incohérente avec le reste de la réponse.
+A141;l'approche « locale » attribue aux PM2.5 8 665 décès en Belgique;Valeur précise attribuée à l'étude de 2025 à vérifier (périmètre et chiffre).

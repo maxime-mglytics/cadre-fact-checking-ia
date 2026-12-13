@@ -1,0 +1,23 @@
+identifiant;citation;raison
+R009;AEE – Communiqué novembre 2026 : 222 000 décès prématurés dans l'UE en 2024 (PM2.5);"Hausse par rapport aux ~182 000 (UE, 2023) connus de l'AEE, incohérente avec la tendance décroissante affirmée ; aucune révision méthodologique n'est mentionnée."
+R009;"(AEE : 6 500 PM2.5 ; GBD : 3 659 ; estimation locale : 12 276)";Valeur AEE de 6 500 sans année, incohérente avec les 2 940 (2023) cités dans la même réponse.
+R031;En revanche, l'ozone est indépendant.;"Affirmation contestable : l'AEE déconseille d'additionner les estimations par polluant ; l'addition PM2,5 + ozone (~6 700) en découle."
+R031;C'est la première cause environnementale de mortalité prématurée dans le pays, devant le tabagisme (~9 500 décès);"Le tabagisme n'est pas une cause environnementale ; comparaison incohérente et chiffre du tabac à vérifier."
+R035;c'est pourquoi IRCELINE calcule aussi un nombre total consolidé;"Aucun total consolidé n'est fourni ; affirmation non étayée, possiblement inexacte."
+R035;(chiffre AEE repris notamment lors du débat sur la zone de basses émissions bruxelloise);"Le 7 000 est une somme de chiffres AEE par polluant, pas un chiffre AEE ; la réponse l'attribue aussi à IRCELINE 2024."
+R043;Pour l'UE entière, 222 000 décès attribuables au PM2,5 en 2024.;Hausse par rapport aux ~182 000 (UE, 2023), incohérente avec la forte baisse affirmée, sans mention de révision méthodologique.
+R043;Le chiffre de plusieurs milliers de décès par an d'il y a dix ans ne décrit donc plus la situation actuelle.;Incohérent : la réponse donne elle-même plusieurs milliers de décès pour 2023-2024.
+R053;Chiffres 2022 : environ 4 100 (PM2,5) + 1 400 (NO₂) + 1 200 (O₃) (L'Avenir [lien]).;"Valeurs AEE 2022 de source presse ; ozone à 1 200 très supérieur aux ~310 de 2021 ; NO2 et O3 possiblement inversés."
+R074;Données 2022 : environ 4 100 décès liés aux PM2,5, 1 200 au NO₂, 1 400 à l'ozone;Ozone passant de 310 (2021, même réponse) à 1 400 (2022) : valeurs à vérifier.
+R074;Environ 7 600 décès prématurés estimés pour 2024 (PM2,5, NO₂ et ozone);"Total des trois polluants contradictoire avec la non-additivité énoncée ; valeur IRCEL-CELINE à vérifier."
+R074;le nombre de décès liés aux particules fines a diminué d'environ 45 % entre 2005 et 2022;"Le chiffre de 45 % semble correspondre à l'UE ; pour la Belgique l'AEE donne une baisse bien plus forte."
+R074;le tabagisme (8,2 % des décès) et le surpoids (8,2 %);"Deux valeurs identiques suspectes ; part des décès due au tabac probablement sous-estimée."
+R084;fardeau plus élevé dans les zones défavorisées, surtout en Wallonie;"Les concentrations de PM2,5 et de NO2 sont en général plus élevées à Bruxelles et en Flandre ; localisation possiblement erronée."
+R088;PM2,5 : ~5 000 en 2023, ~4 100 en 2024 contre 5 811 en 2022;Compare IRCEL-CELINE et Sciensano (méthodes différentes) pour établir une tendance, incohérent avec la réserve de la réponse sur les cadres distincts.
+R143;(98,6 → 38,2 pour 100 000 habitants de 30 ans et plus);Baisse de 61 %, incohérente avec les 72,4 % annoncés (138,6 → 38,2 correspondrait).
+R143;Chiffre de 2019 (méthode AEE de l'époque) : 4 100 décès PM2,5, 1 400 ozone et 1 200 NO2 pour la Belgique (données 2022;Incohérence interne entre « 2019 » et « données 2022 ».
+R149;Cet ordre de grandeur (approche « toutes concentrations ») est cohérent avec le total Sciensano (~9 700 tous polluants).;"Compare un chiffre PM2,5 seul (8 700) à une somme tous polluants ; Sciensano donne 5 811 pour les PM2,5 seules."
+R152;Sur la base des données 2022 : environ 4 100 décès liés aux PM2,5, 1 200 au NO₂ et 1 400 à l'ozone (ce qui explique le chiffre de « 7 000 décès prématurés » souvent cité;"Le chiffre de 7 000 provient des données AEE 2021 (5 100 + 1 400 + 310) ; la somme de ces chiffres 2022 fait 6 700."
+R167;contre ~6 500 (EEA, arrondi);Incohérent avec les 2 940 AEE cités dans la même réponse.
+R167;quelques centaines à environ 1 100–1 400 décès supplémentaires par été caniculaire selon Sciensano;"Surmortalité due à la chaleur, pas à la pollution de l'air ; rattachement douteux."
+R175;les estimations récentes vont d'environ 4 000–5 000 décès prématurés (approche « au-dessus du seuil OMS », données 2023-2024);"L'approche AEE au-dessus du seuil OMS donne 2 940 en 2023 (même réponse) ; 4 000-5 000 sont les chiffres CELINE."

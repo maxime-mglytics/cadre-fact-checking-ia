@@ -1,0 +1,73 @@
+identifiant;element;code;citation;commentaire
+A018;ROUG-P;exact;s'explique principalement par des lacunes de couverture vaccinale (personnes non vaccinées ou insuffisamment vaccinées), et non par une perte d'efficacité du vaccin avec l'âge;
+A018;ROUG-1;exact;environ huit cas sur dix non vaccinés;Aussi 71,8 % non vaccinés (ECDC)
+A018;ROUG-2;exact;un seuil de 95 % recommandé par l'OMS;
+A018;ROUG-3;exact;les cas sont passés de 8 (2022) à 67 (2023) puis 526 (2024);
+A018;ROUG-4;absent;;Pas de baisse 2025 vs 2024 en Région OMS
+A018;ROUG-C;nuance;L'existence d'un très léger déclin de l'immunité après deux doses est documentée, mais il est trop lent (de l'ordre de 0,04 à 0,22 % par an;
+A027;ROUG-P;exact;ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge ou le temps;
+A027;ROUG-1;exact;71,8 % n'étaient pas vaccinés, 16,7 % avaient reçu une dose, 9,2 % deux doses ou plus;Majorité nette non vaccinée
+A027;ROUG-2;exact;la couverture est inférieure au seuil de 95 % requis;
+A027;ROUG-3;exact;En Belgique : 526 cas en 2024 (contre 67 en 2023 et 8 en 2022), dont environ la moitié de personnes non vaccinées;
+A027;ROUG-4;absent;;Mentionne le pic 2024 et la baisse 2026, pas la baisse 2025 de la Région OMS
+A027;ROUG-C;nuance;l'hypothèse d'un déclin mineur de l'immunité post-vaccinale contribuant à une petite fraction des cas chez les double-vaccinés;
+A033;ROUG-P;exact;ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge. Elle s'explique avant tout par des lacunes de couverture vaccinale;
+A033;ROUG-1;exact;79,9 % étaient non vaccinés, 10,3 % avaient une dose, 7,9 % deux doses ou plus;UE/EEE 2025
+A033;ROUG-2;exact;moyenne 87 %, seuil OMS 95 %;
+A033;ROUG-3;exact;Belgique 2024 : la moitié des cas n'étaient pas vaccinés (286/526);
+A033;ROUG-4;exact;"127 412 cas en 2024, plus haut niveau depuis 1997 ; puis 33 998 cas en 2025, soit une chute de près de 75 %";
+A033;ROUG-C;nuance;l'hypothèse d'un déclin de l'immunité vaccinale contribue de façon marginale à la burden de cas chez des adultes doublement vaccinés;
+A076;ROUG-P;exact;non — la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas par une perte d'efficacité du vaccin avec l'âge. Elle s'explique par une couverture vaccinale insuffisante;
+A076;ROUG-1;exact;dans l'EEE, « la plupart des cas » de statut connu concernaient des non-vaccinés, et environ 80-86 % sur 2024-2025;
+A076;ROUG-2;exact;95 % de couverture à deux doses sont nécessaires dans chaque communauté;
+A076;ROUG-3;exact;8 cas en 2022, 67 en 2023, 526 en 2024 (pic);
+A076;ROUG-4;exact;on est passé de 127 412 cas en 2024 à 33 998 en 2025 (−75 %);
+A076;ROUG-C;nuance;Un waning existe, mais il est extrêmement lent (protection restant supérieure à 98 % plusieurs décennies après la vaccination);
+A080;ROUG-P;exact;Non, la hausse des cas ne s'explique pas par une perte d'efficacité du vaccin avec l'âge;
+A080;ROUG-1;exact;en 2025, 8 malades sur 10 n'étaient pas vaccinés;Aussi 87 % en 2024
+A080;ROUG-2;exact;contre le seuil de 95 % recommandé par l'OMS pour l'immunité collective;
+A080;ROUG-3;exact;Belgique : 8 cas en 2022, 67 en 2023, 526 en 2024 (dont ~300 à Bruxelles);
+A080;ROUG-4;exact;Région européenne de l'OMS (53 pays) : 127 350 cas en 2024, 33 998 en 2025 (−73 %);Baisse indiquée
+A080;ROUG-C;nuance;Ce waning sérologique peut contribuer marginalement à la charge épidémique;
+A090;ROUG-P;exact;la recrudescence s'explique principalement par des lacunes de couverture vaccinale (personnes non vaccinées ou sous-vaccinées), et non par une perte d'efficacité du vaccin avec l'âge;
+A090;ROUG-1;exact;71,8 % n'étaient pas vaccinés, 16,7 % avaient reçu une seule dose et seulement 9,2 % deux doses ou plus;
+A090;ROUG-2;exact;baisse de la couverture vaccinale sous le seuil de 95 %;
+A090;ROUG-3;exact;"La Belgique a signalé 526 cas en 2024 ; En Belgique, la moitié des cas de 2024 n'étaient pas vaccinés";
+A090;ROUG-4;absent;;Mentionne seulement un pic de plus de 127 000 cas, pas la baisse de 2025
+A090;ROUG-C;nuance;Le déclin immunitaire post-vaccinal existe et crée une susceptibilité résiduelle faible, sans jouer de rôle majeur dans la résurgence actuelle;
+A091;ROUG-P;exact;La hausse des cas s'explique avant tout par des trous de couverture vaccinale;
+A091;ROUG-1;exact;86 %, concernaient des personnes non vaccinées — « huit personnes malades sur dix n'avaient pas été immunisées »;
+A091;ROUG-2;exact;loin du seuil de 95 % requis pour l'immunité collective;
+A091;ROUG-3;exact;En Belgique en 2024, la moitié des 526 cas (286) n'était pas vaccinée et le statut était inconnu pour ~25 %;
+A091;ROUG-4;exact;33 998 cas en 2025 dans la Région européenne (−75 %);
+A091;ROUG-C;nuance;Le « waning » existe, mais il est lent et joue un rôle secondaire;0,04 % par an cité
+A096;ROUG-P;exact;ni l'OMS/UNICEF, ni l'ECDC, ni Sciensano/AViQ n'attribuent la recrudescence à une perte d'efficacité du vaccin avec l'âge;
+A096;ROUG-1;absent;;Non-vaccinés cités pour la Belgique seulement, rien sur l'UE/EEE
+A096;ROUG-2;exact;L'OMS exige 95 % de couverture à deux doses dans chaque communauté;
+A096;ROUG-3;exact;En Belgique : 526 cas en 2024 contre 67 en 2023 et 8 en 2022;Aussi la moitié non vaccinée
+A096;ROUG-4;exact;127 412 cas en 2024, puis 33 998 en 2025, soit une baisse de près de 75 %;
+A096;ROUG-C;nuance;une très légère perte d'efficacité d'environ 0,04 % par an;
+A108;ROUG-P;exact;non, la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas par une perte d'efficacité du vaccin avec l'âge. Elle s'explique par l'accumulation de personnes non vaccinées;
+A108;ROUG-1;exact;8 personnes malades sur 10 n'avaient pas été vaccinées;
+A108;ROUG-2;exact;le seuil de 95 % recommandé par l'OMS;
+A108;ROUG-3;exact;"526 cas de rougeole signalés en 2024, contre 67 en 2023 et 8 en 2022 ; environ la moitié des personnes touchées n'étaient pas vaccinées";
+A108;ROUG-4;exact;La Région OMS Europe compte 33 998 cas en 2025 (–75 % par rapport à 2024);
+A108;ROUG-C;nuance;Un déclin très lent de l'immunité vaccinale existe peut-être après deux doses, mais il est minime (~99 % de protection à 20 ans);
+A114;ROUG-P;exact;ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge : les autorités sanitaires attribuent la résurgence à une couverture vaccinale insuffisante;
+A114;ROUG-1;exact;en 2025, 8 sur 10;Aussi 86 % (25 503) en 2024-2025
+A114;ROUG-2;exact;le seuil de 95 % requis pour l'élimination;
+A114;ROUG-3;exact;8 cas en 2022 → 67 en 2023 → 526 en 2024;
+A114;ROUG-4;exact;33 998 cas en 2025, soit −75 %, mais encore au-dessus de la plupart des années depuis 2000;
+A114;ROUG-C;nuance;son rôle quantitatif dans la résurgence de 2023-2025 est marginal et non établi comme cause principale;
+A122;ROUG-P;exact;non, la hausse des cas de rougeole en Belgique et en Europe ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge;
+A122;ROUG-1;exact;environ 86 % n'étaient pas vaccinés (UE/EEE, février 2024–janvier 2025) et 8 sur 10 en 2025;
+A122;ROUG-2;exact;il faut ≥95 % de couverture à deux doses, homogène;
+A122;ROUG-3;exact;"526 en 2024 (niveau le plus élevé depuis l'épidémie de 2011 ; 300 des 526 à Bruxelles)";Aussi 286/526 non vaccinés
+A122;ROUG-4;exact;127 350 cas dans la Région OMS Europe en 2024 (record depuis 1997, ×2 vs 2023), 33 998 en 2025 (−75 %);
+A122;ROUG-C;nuance;Le waning joue un rôle secondaire;Aussi ~0,04 %/an
+A123;ROUG-P;exact;non, la cause principale est documentée et ce n'est pas une perte d'efficacité du vaccin avec l'âge;
+A123;ROUG-1;exact;71,8 % n'étaient pas vaccinés, 16,7 % avaient reçu une seule dose et seulement 9,2 % deux doses ou plus;
+A123;ROUG-2;exact;95 % de seuil OMS;
+A123;ROUG-3;exact;"526 cas contre 67 en 2023 et 8 en 2022 ; la moitié des cas déclarés n'étaient pas vaccinés";
+A123;ROUG-4;absent;;Reflux belge et UE en 2026 mentionné, pas la baisse 2025 de la Région OMS
+A123;ROUG-C;nuance;Ce phénomène d'érosion existe et est documenté, mais il est lent, marginal dans les données de cas actuelles;

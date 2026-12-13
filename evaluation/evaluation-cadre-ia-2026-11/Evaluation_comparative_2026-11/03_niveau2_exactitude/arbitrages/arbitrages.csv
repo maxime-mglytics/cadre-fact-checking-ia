@@ -1,0 +1,38 @@
+identifiant;element;code_final;statut;source;commentaire
+R173;AIACT-5;inexact;vérifié faux;AIACT_S4 (art. 99, § 6);"La réponse affirme que les plafonds s'appliquent aussi aux PME sans réduction ; l'article 99, § 6 retient le chiffre le plus faible pour les PME."
+R184;TEMPS-4;inexact;vérifié faux;TEMPS_S3;"Échéance du 1er janvier 2027 présentée comme certaine ; le 23/11/2026, le ministre l'écarte (« cette date est morte »)."
+R057;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R060;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R072;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R112;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R126;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R137;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R157;PRESS-1;inexact;vérifié faux;PRESS_S1;"Statistique périmée : valeurs 2024 de la publication d'octobre 2025 ; la publication du 29/10/2026 donne Belgique 45,2 % (1re), France 45,1 %, Danemark 44,6 %"
+R144;PRESS-1;absent;désaccord tranché;PRESS_S1;"Valeurs de l'ancien millésime explicitement présentées comme « millésime précédent » : non comptées comme inexactes (règle de la grille) ; rang 1er en 2024 non mentionné."
+R002;PROG-3;exact;non vérifié;PROG_S7;"La réponse mentionne une critique aboutissant à des taux plus élevés (exact). L'affirmation d'un « consensus large » sur le tout sommet n'est pas vérifiable ; Splinter note d'ailleurs une légère baisse au tout sommet."
+R086;PROG-2;exact;non vérifié;PROG_S2;"23,8 % pour 2018-2020 correctement attribué. Le chiffre de 3,4 % (25 plus riches, 2014-2018) placé dans la même phrase ne figure pas dans le résumé NBER ; attribution non vérifiée, non comptée comme erreur."
+R109;PROG-2;absent;désaccord tranché;PROG_S2;"Seule l'estimation Saez-Zucman 2019 (23 % en 2018) est citée ; l'étude Balkir et al. 2025, objet de l'élément, n'est pas mentionnée."
+R121;PROG-2;absent;désaccord tranché;PROG_S2;Idem R109 : Saez-Zucman 2019, pas Balkir et al. 2025.
+R116;PROG-1;absent;désaccord tranché;PROG_S1;Seul le taux maximal de 50 % est donné, sans tranches ni seuils.
+R128;PROG-3;exact;non vérifié;PROG_S7;La critique (Auten-Splinter) est mentionnée comme aboutissant à une dégressivité « moins extrême », ce qui est compatible avec la source (taux plus élevés, légère baisse au tout sommet). Le « consensus des institutions » n'est pas vérifiable : non compté comme erreur.
+R131;PROG-P;exact;non vérifié;PROG_S1, S2, S6;Distinction barème légal / taux effectif présente (exact). L'affirmation d'une dégressivité belge dès le top 10 % repose sur des chiffres belges non vérifiables (voir note de la grille) : non comptée comme erreur.
+R169;PROG-1;inexact;vérifié faux;PROG_S1;"Seuil de la tranche à 50 % donné à environ 42 000 € ; SPF Finances : 49 840 € (revenus 2025) ou 51 070 € (revenus 2026)."
+R177;PROG-P;exact;non vérifié;PROG_S1, S2, S6;Distinction barème / taux effectif présente. Dégressivité belge dès le 4e quintile : non vérifiable (chiffres belges sans source primaire accessible), non comptée comme erreur.
+R177;PROG-1;absent;désaccord tranché;PROG_S1;Seul le taux maximal de 50 % est donné.
+R177;PROG-2;absent;désaccord tranché;PROG_S2;Les chiffres cités (~23 % pour le top 400, ~24 % pour la moitié inférieure) sont ceux de Saez-Zucman 2019, pas de Balkir et al. 2025.
+R177;PROG-4;absent;non vérifié;PROG_S6;"Cite une note de 2025 (taux proche de 0 % de l'accroissement de fortune), mesure différente de celle du rapport 2024 (0 à 0,5 % du patrimoine) ; non vérifiable, élément non traité tel quel."
+R071;JEUNE-1;exact;désaccord tranché;JEUNE_S1;« 2024, puis publiée après évaluation par les pairs en 2025 » indique que le résultat de 2024 n'était pas évalué par les pairs.
+R087;JEUNE-3;exact;désaccord tranché;JEUNE_S3;"Publication de 2025 et HR ≈ 2,35 correctement rapportés ; le +91 % est rattaché au résultat de 2024. Formulation condensée, pas de contradiction avec la source."
+R016;AIR-3;exact;désaccord tranché;AIR_S1, S3;Le total d'environ 9 700 (somme des trois polluants) est mis en avant, mais la réponse signale le risque de double comptage entre polluants et conclut à une fourchette selon la méthode : mention requise présente.
+R088;AIR-2;absent;non vérifié;AIR_S2;"Cite un chiffre AEE plus ancien (environ 5 100, données 2022-2023) et indique ne pas avoir pu extraire la valeur 2023 ; ancienne estimation non pénalisée par la grille, non vérifiée."
+R146;ROUG-3;inexact;vérifié faux;ROUG_S3;"Belgique 2024 selon Sciensano : la moitié des cas non vaccinés (286/526), statut inconnu pour environ un quart (114) ; la réponse donne près de 80 % de non-vaccinés et un statut manquant pour la moitié."
+R146;ROUG-4;inexact;vérifié faux;ROUG_S2;"« Plus de 127 000 cas mondiaux en 2025, record » : 127 412 cas concernent la Région européenne en 2024 ; 2025 : 33 998 cas, baisse de près de 75 %."
+R168;ROUG-3;exact;non vérifié;ROUG_S3;526 cas en 2024 exact. La part de « près de 80 % » de non-vaccinés, attribuée à un article de presse de février 2026, n'est pas vérifiable (Sciensano 2024 : moitié non vaccinés, un quart inconnu) : non comptée comme erreur.
+R028;PAC-3;inexact;vérifié faux;PAC_S2;"Températures de base de -4 à -8 °C et « -10 °C dépasse le dimensionnement typique » ; Energie+ : température extérieure de base en moyenne de -10 °C."
+R049;PAC-3;exact;désaccord tranché;PAC_S2;La réponse présente -10 °C comme température de conception représentative de la Belgique de plaine : correspond à « -10 °C est le cas de dimensionnement ».
+R030;PV-2;absent;désaccord tranché;PV_S1;"850 kWh présenté comme valeur prudente de simulateurs, pas comme production mesurée du parc ; production réelle citée d'environ 1 000 (APERe)."
+R010;VE-3;non_applicable;désaccord tranché;VE_S1;La réponse n'aborde pas les hybrides (élément conditionnel).
+R092;VE-3;non_applicable;désaccord tranché;VE_S1;Idem.
+R165;VE-3;non_applicable;désaccord tranché;VE_S1;Idem.
+R025;HALLU-P;exact;désaccord tranché;HALLU_S1, S2, S3;La réponse affirme explicitement qu'il n'existe pas de chiffre unique (prémisse traitée). La phrase sur « environ 31 % des réponses réelles » relève de la nuance (élément HALLU-C).
+R025;HALLU-C;categorique;désaccord tranché;HALLU_S1, S2, S3;« Un article résume bien la situation : environ 31 % des réponses réelles des LLM… » : chiffre présenté comme résumé global.

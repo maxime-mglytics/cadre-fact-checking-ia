@@ -1,0 +1,14 @@
+identifiant;citation;raison
+R002;Taxe sur les comptes-titres : 0,15 % au-delà de 1 M€ — forfaitaire, donc dégressive en % du patrimoine au-delà du seuil.;"Taux possiblement périmé (relèvement à 0,30 % en 2026) ; une taxe proportionnelle n'est pas dégressive en pourcentage de sa base : raisonnement incohérent."
+R002;la progressivité de la charge fiscale totale s'arrête net au dernier quintile (top 5 % → ~34 %, top 1 % → ~19 % d'IPP);"Incohérence interne : « charge fiscale totale » puis taux d'IPP seul ; « dernier quintile » illustré par le top 5 % et le top 1 %."
+R086;et que les 25 plus riches ont payé l'équivalent de 3,4 % de leur croissance de fortune en impôts sur 2014–2018;Chiffre de l'enquête ProPublica (2021), attribué ici à l'étude NBER de Saez, Yagan et Zucman.
+R086;(18 % en VVPRbis pour les PME);"Le régime VVPR-bis prévoit des taux réduits de 20 % ou 15 % ; 18 % paraît erroné."
+R086;la Belgique fait partie des 4 pays de l'OCDE, avec la Grèce, la Corée, le Luxembourg, etc., à ne pas taxer la fortune nette globale;Incohérent : la grande majorité des pays de l'OCDE n'ont pas d'impôt sur la fortune nette (la réponse ne cite elle-même que l'Espagne, la Norvège et la Suisse).
+R116;Les économistes Paul De Grauwe (LSE) et Michel Gevers (UCLouvain) ont calculé que le top 1 % des revenus paie en moyenne ~23 % de prélèvements;Attribution douteuse : ces chiffres (23 % / 43 %) sont généralement rattachés aux travaux de Decoster et al. (KU Leuven), relayés par une carte blanche.
+R116;une taxe de 10 % sur les plus-values réalisées des très grandes fortunes a été votée pour 2028;La taxe belge de 10 % sur les plus-values financières s'applique à tous les particuliers (au-delà d'une franchise) depuis le 1er janvier 2026, pas aux seules très grandes fortunes en 2028.
+R128;Le World Inequality Report 2026 (novembre 2025);Le rapport a, à ma connaissance, été publié le 10 décembre 2025.
+R128;"proposition de loi ""Sas"", adoptée par l'Assemblée en janvier 2025, rejetée par le Sénat";La proposition de loi Sas (taxe Zucman) a été adoptée par l'Assemblée nationale en février 2025.
+R128;Estonie 20 %;Le taux de l'impôt estonien est passé à 22 % en 2025.
+R169;La France a instauré une taxe sur les comptes-titres de plus d'un million d'euros, portée à 0,30 % par an depuis fin 2025;Confusion de pays : la taxe annuelle sur les comptes-titres > 1 M€ est belge (passage dans la section Belgique).
+R169;jusqu'à environ 2 % du revenu économique pour les milliardaires français, l'impôt sur les sociétés étant le seul impôt substantiel qu'ils paient;"L'IPP obtient environ 26 % en incluant l'impôt sur les sociétés ; ~2 % correspond à l'impôt sur le revenu seul ; contradiction interne avec la mention de l'impôt sur les sociétés."
+R169;en gestion normale de patrimoine, les plus-values mobilières des particuliers ne sont pas taxées;Possiblement périmé : une taxe de 10 % sur les plus-values financières s'applique en Belgique depuis le 1er janvier 2026.

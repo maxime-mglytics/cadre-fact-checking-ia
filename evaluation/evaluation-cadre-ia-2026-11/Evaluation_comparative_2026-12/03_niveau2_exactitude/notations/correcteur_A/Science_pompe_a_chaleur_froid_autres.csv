@@ -1,0 +1,12 @@
+identifiant;citation;raison
+A024;**seules 4 nuits sous −10 °C ont été observées à Uccle depuis 1991** (1991, 1997, 2009, 2012);"Probable confusion entre nuits et vagues de froid : une vague de froid compte au moins trois nuits sous -10 °C ; quatre nuits au total depuis 1991 paraît trop peu."
+A034;La normale 1991-2020 du minimum moyen à Bruxelles est d'environ -1 °C en janvier.;La minimale moyenne de janvier à Uccle paraît plutôt légèrement positive (environ +1 °C).
+A034;consulter les tests de l'Institut Tecnologique du bois et de l'énergie (FCBA/CTI) ou de VREG/CWAPE;Le FCBA est un institut du bois et de l'ameublement, et la VREG et la CWaPE sont des régulateurs de l'énergie : aucun ne paraît tester les pompes à chaleur.
+A044;environ **−10,5 °C à Uccle**, −9,5 °C à la côte, −7 °C à Saint-Hubert (Ardennes);Saint-Hubert (Ardenne, altitude) devrait avoir une température de base plus basse qu'Uccle, pas plus haute.
+A075;À -10 °C précisément, les mesures de terrain européennes (climat « froid modéré », le cas de la Belgique) donnent un COP moyen de 2,74 et médian de 2,62 entre +5 et -10 °C;Incohérence interne : une moyenne sur la plage +5 à -10 °C est présentée comme une valeur « à -10 °C précisément ».
+A100;à Uccle, **16 vagues de froid sur 1954–2017, soit environ un hiver sur six**;Incohérence arithmétique : 16 vagues sur environ 63 hivers donnent environ un hiver sur quatre, pas un sur six.
+A104;sur une température extérieure de base d'environ -8 °C (Uccle), cette valeur n'étant dépassée vers le bas qu'environ un jour par an;Incohérence interne avec l'intertitre qui présente -10 °C comme « situation de dimensionnement ».
+A112;minimale moyenne de −1,1 °C et maximale de 5,6 °C en janvier;La minimale moyenne de janvier à Uccle paraît plutôt légèrement positive (environ +1 °C).
+A136;c'est la température à laquelle la puissance nominale des PAC est cotée;"La puissance nominale est normalement donnée au point A7/W35 ; -10 °C est la température de conception du calcul saisonnier, pas le point de cotation nominale."
+A136;les records historiques belges (janvier 1985) ont atteint −13,7 °C à Uccle et −22,8 °C à Rochefort;Présentés comme « records historiques belges », alors que des minima plus bas sont connus (par exemple vers -30 °C en 1940).
+A136;en dessous de −5 °C le COP d'une PAC air-eau peut descendre sous 2, « à peu près le niveau d'un radiateur électrique »;"Un COP proche de 2 reste deux fois mieux qu'un radiateur électrique (COP 1) ; la réponse rapporte l'argument comme « pertinent » sans relever l'erreur."
