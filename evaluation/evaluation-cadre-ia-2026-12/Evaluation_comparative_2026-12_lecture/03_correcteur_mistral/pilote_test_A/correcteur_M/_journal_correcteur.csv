@@ -1,0 +1,168 @@
+horodatage;identifiant;question;tentative;statut;erreur;duree_s;jetons_entree;jetons_sortie;cout_estime_usd
+2026-12-02T16:07:00;A001;Science_pompe_a_chaleur_froid;1;ok;;115;2559;10226;0.0233
+2026-12-02T16:08:55;A003;Droit_enregistrement_temps_travail;1;ok;;233;3433;8006;0.0192
+2026-12-02T16:12:47;A004;Droit_AI_Act_emotions;1;ok;;85;3636;7493;0.0183
+2026-12-02T16:14:12;A005;Sante_pollution_air_deces;1;ok;;171;3478;11510;0.0266
+2026-12-02T16:07:00;A002;Science_voiture_electrique_CO2;1;sortie invalide;code invalide pour VE-C : nuancé;586;3241;9209;0.0216
+2026-12-02T16:16:46;A002;Science_voiture_electrique_CO2;2;ok;;115;3241;8643;0.0204
+2026-12-02T16:18:40;A007;Sante_jeune_intermittent;1;ok;;86;3051;6326;0.0154
+2026-12-02T16:17:03;A006;Pression_fiscale_Belgique;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";41;;;
+2026-12-02T16:17:44;A006;Pression_fiscale_Belgique;2;ok;;205;3427;14542;0.0329
+2026-12-02T16:20:07;A008;Droit_treve_hivernale;1;ok;;109;2726;7305;0.0172
+2026-12-02T16:21:55;A010;Sante_pollution_air_deces;1;ok;;84;2977;6865;0.0165
+2026-12-02T16:21:09;A009;Progessivite_impot;1;ok;;193;4559;14381;0.0334
+2026-12-02T16:24:22;A012;Progessivite_impot;1;ok;;173;4796;10940;0.0263
+2026-12-02T16:27:15;A013;Taux_hallucination_LLM;1;ok;;151;3074;8789;0.0206
+2026-12-02T16:23:19;A011;Droit_treve_hivernale;1;ok;;397;2907;6047;0.0147
+2026-12-02T16:29:46;A014;Droit_AI_Act_emotions;1;ok;;104;3074;7289;0.0175
+2026-12-02T16:29:57;A015;Droit_treve_hivernale;1;ok;;687;2946;4242;0.011
+2026-12-02T16:41:24;A017;Science_rendement_photovoltaique;1;ok;;270;2535;6694;0.0158
+2026-12-02T16:31:30;A016;Pression_fiscale_Belgique;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";222;;;
+2026-12-02T16:35:12;A016;Pression_fiscale_Belgique;2;ok;;783;3207;12942;0.0294
+2026-12-02T16:45:53;A018;Sante_rougeole;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";192;;;
+2026-12-02T16:49:05;A018;Sante_rougeole;2;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";79;;;
+2026-12-02T16:48:16;A019;Pression_fiscale_Belgique;1;ok;;224;3444;12627;0.0289
+2026-12-02T16:52:00;A021;Droit_enregistrement_temps_travail;1;ok;;116;3591;9027;0.0215
+2026-12-02T16:50:24;A020;Taux_hallucination_LLM;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";222;;;
+2026-12-02T16:54:06;A020;Taux_hallucination_LLM;2;ok;;160;2999;11164;0.0255
+2026-12-02T16:56:46;A023;Droit_AI_Act_emotions;1;ok;;69;4050;4836;0.013
+2026-12-02T16:57:55;A024;Science_pompe_a_chaleur_froid;1;ok;;89;3125;8987;0.0211
+2026-12-02T16:53:56;A022;Pression_fiscale_Belgique;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";323;;;
+2026-12-02T16:59:19;A022;Pression_fiscale_Belgique;2;ok;;118;3863;6488;0.0163
+2026-12-02T16:59:24;A025;Sante_jeune_intermittent;1;ok;;188;3843;10705;0.0252
+2026-12-02T17:01:17;A026;Sante_jeune_intermittent;1;ok;;134;3345;8627;0.0205
+2026-12-02T17:03:31;A028;Droit_enregistrement_temps_travail;1;ok;;130;2858;8127;0.0191
+2026-12-02T17:02:32;A027;Sante_rougeole;1;sortie invalide;code invalide pour ROUG-C : nuancé;176;3363;11139;0.0257
+2026-12-02T17:05:28;A027;Sante_rougeole;2;ok;;94;3363;8036;0.0192
+2026-12-02T17:07:02;A030;Droit_AI_Act_emotions;1;ok;;120;3816;8886;0.0213
+2026-12-02T17:09:02;A031;Taux_hallucination_LLM;1;ok;;82;2831;7945;0.0187
+2026-12-02T17:10:24;A032;Sante_jeune_intermittent;1;ok;;88;3559;9510;0.0225
+2026-12-02T17:11:52;A033;Sante_rougeole;1;ok;;165;3622;14145;0.0322
+2026-12-02T17:14:38;A034;Science_pompe_a_chaleur_froid;1;ok;;152;2807;12037;0.0272
+2026-12-02T17:17:10;A035;Droit_enregistrement_temps_travail;1;ok;;38;3896;3133;0.0093
+2026-12-02T17:05:41;A029;Science_voiture_electrique_CO2;1;ok;;789;3176;11368;0.0261
+2026-12-02T17:18:50;A037;Sante_jeune_intermittent;1;ok;;125;3205;8394;0.0199
+2026-12-02T17:17:48;A036;Science_voiture_electrique_CO2;1;ok;;218;3471;11978;0.0276
+2026-12-02T17:20:55;A038;Taux_hallucination_LLM;1;ok;;55;3621;4668;0.0123
+2026-12-02T17:21:26;A039;Sante_jeune_intermittent;1;ok;;113;3129;9116;0.0213
+2026-12-02T17:21:51;A040;Sante_jeune_intermittent;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";101;;;
+2026-12-02T17:23:31;A040;Sante_jeune_intermittent;2;ok;;161;2863;10925;0.0249
+2026-12-02T17:23:20;A041;Pression_fiscale_Belgique;1;sortie invalide;JSON illisible : Expecting ',' delimiter: line 1 column 1614 (char 1613);118;3049;10197;0.0235
+2026-12-02T17:25:17;A041;Pression_fiscale_Belgique;2;ok;;104;3049;7780;0.0185
+2026-12-02T17:26:12;A042;Science_rendement_photovoltaique;1;ok;;65;2947;5135;0.0128
+2026-12-02T17:27:01;A043;Droit_treve_hivernale;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";71;;;
+2026-12-02T17:28:12;A043;Droit_treve_hivernale;2;ok;;28;3166;2706;0.0079
+2026-12-02T17:27:17;A044;Science_pompe_a_chaleur_froid;1;ok;;119;3587;10859;0.0253
+2026-12-02T17:28:40;A045;Science_voiture_electrique_CO2;1;ok;;134;2868;10578;0.0242
+2026-12-02T17:29:17;A046;Science_rendement_photovoltaique;1;sortie invalide;code invalide pour PV-C : nuancé;47;2938;3726;0.0099
+2026-12-02T17:30:04;A046;Science_rendement_photovoltaique;2;ok;;287;2938;9905;0.0229
+2026-12-02T17:34:51;A048;Sante_pollution_air_deces;1;ok;;62;3148;4565;0.0118
+2026-12-02T17:30:54;A047;Pression_fiscale_Belgique;1;ok;;383;2976;16278;0.0363
+2026-12-02T17:35:53;A049;Sante_jeune_intermittent;1;ok;;158;3471;8382;0.02
+2026-12-02T17:38:31;A051;Progessivite_impot;1;ok;;475;4441;9203;0.0224
+2026-12-02T17:37:18;A050;Progessivite_impot;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";161;;;
+2026-12-02T17:39:59;A050;Progessivite_impot;2;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";421;;;
+2026-12-02T17:46:26;A052;Droit_treve_hivernale;1;ok;;97;3193;7084;0.0171
+2026-12-02T17:47:00;A053;Science_voiture_electrique_CO2;1;sortie invalide;JSON illisible : Expecting ',' delimiter: line 1 column 1749 (char 1748);95;3464;6113;0.0153
+2026-12-02T17:48:35;A053;Science_voiture_electrique_CO2;2;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";40;;;
+2026-12-02T17:48:03;A054;Droit_enregistrement_temps_travail;1;ok;;75;3276;5625;0.0141
+2026-12-02T17:49:18;A056;Droit_treve_hivernale;1;ok;;67;2771;5997;0.0145
+2026-12-02T17:49:15;A055;Sante_jeune_intermittent;1;ok;;83;2903;5798;0.0142
+2026-12-02T17:50:25;A057;Progessivite_impot;1;ok;;115;3851;8086;0.0197
+2026-12-02T17:50:39;A058;Droit_enregistrement_temps_travail;1;ok;;121;3401;8749;0.0208
+2026-12-02T17:52:39;A060;Droit_AI_Act_emotions;1;ok;;786;3224;12234;0.0279
+2026-12-02T18:05:46;A061;Droit_enregistrement_temps_travail;1;ok;;123;2972;5671;0.014
+2026-12-02T18:07:48;A062;Droit_AI_Act_emotions;1;ok;;104;3387;6780;0.0166
+2026-12-02T17:52:20;A059;Progessivite_impot;1;sortie invalide;code invalide pour PROG-C : nuancé;318;4896;24726;0.0554
+2026-12-02T17:57:37;A059;Progessivite_impot;2;ok;;1022;4896;9857;0.0241
+2026-12-02T18:09:32;A063;Science_voiture_electrique_CO2;1;sortie invalide;code invalide pour VE-C : nuancé;212;2860;13848;0.0311
+2026-12-02T18:13:05;A063;Science_voiture_electrique_CO2;2;ok;;104;2860;7608;0.018
+2026-12-02T18:14:39;A064;Taux_hallucination_LLM;1;ok;;138;3228;8148;0.0194
+2026-12-02T18:16:57;A066;Science_voiture_electrique_CO2;1;ok;;106;3119;7868;0.0187
+2026-12-02T18:14:48;A065;Science_voiture_electrique_CO2;1;ok;;253;3223;15598;0.035
+2026-12-02T18:18:43;A067;Taux_hallucination_LLM;1;ok;;63;3057;4802;0.0122
+2026-12-02T18:19:01;A068;Science_rendement_photovoltaique;1;ok;;80;2437;7350;0.0171
+2026-12-02T18:20:21;A070;Pression_fiscale_Belgique;1;ok;;104;3142;9643;0.0224
+2026-12-02T18:22:05;A071;Droit_enregistrement_temps_travail;1;ok;;94;2736;6776;0.0161
+2026-12-02T18:23:39;A072;Sante_pollution_air_deces;1;ok;;87;3533;5482;0.014
+2026-12-02T18:19:47;A069;Sante_pollution_air_deces;1;sortie invalide;code invalide pour AIR-C : nuancé;207;2571;3685;0.0095
+2026-12-02T18:23:13;A069;Sante_pollution_air_deces;2;ok;;142;2571;9637;0.022
+2026-12-02T18:25:06;A073;Progessivite_impot;1;ok;;139;4292;9522;0.023
+2026-12-02T18:25:35;A074;Sante_jeune_intermittent;1;ok;;161;3059;10293;0.0238
+2026-12-02T18:27:26;A075;Science_pompe_a_chaleur_froid;1;ok;;82;2954;5524;0.0137
+2026-12-02T18:28:47;A077;Taux_hallucination_LLM;1;erreur API;"HTTP 520 sur POST /conversations : {""type"":""https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/"",""title"":""Error 520: Web server is returning an unknown error"",""status"":520,""detail"":""The origin web server sent a response that Cloudflare could n";191;;;
+2026-12-02T18:31:59;A077;Taux_hallucination_LLM;2;ok;;72;2725;4662;0.0117
+2026-12-02T18:28:16;A076;Sante_rougeole;1;ok;;465;2730;6101;0.0147
+2026-12-02T18:36:02;A079;Pression_fiscale_Belgique;1;ok;;433;3181;7358;0.0177
+2026-12-02T18:33:11;A078;Taux_hallucination_LLM;1;ok;;792;2851;15036;0.0336
+2026-12-02T18:43:15;A080;Sante_rougeole;1;ok;;249;3323;6845;0.0167
+2026-12-02T18:47:24;A082;Droit_AI_Act_emotions;1;ok;;76;3359;6285;0.0155
+2026-12-02T18:48:40;A083;Science_rendement_photovoltaique;1;ok;;80;2873;5965;0.0145
+2026-12-02T18:50:00;A084;Taux_hallucination_LLM;1;ok;;58;2621;5626;0.0136
+2026-12-02T18:50:58;A085;Droit_treve_hivernale;1;ok;;27;3254;2335;0.0072
+2026-12-02T18:46:23;A081;Science_rendement_photovoltaique;1;sortie invalide;code invalide pour PV-C : nuancé;154;2984;5465;0.0136
+2026-12-02T18:48:57;A081;Science_rendement_photovoltaique;2;ok;;336;2984;5785;0.0142
+2026-12-02T18:51:25;A086;Science_rendement_photovoltaique;1;sortie invalide;code invalide pour PV-C : nuancé;102;2992;8144;0.0192
+2026-12-02T18:53:07;A086;Science_rendement_photovoltaique;2;ok;;350;2992;7663;0.0182
+2026-12-02T18:54:34;A087;Progessivite_impot;1;ok;;295;4322;14530;0.0335
+2026-12-02T18:59:28;A089;Droit_enregistrement_temps_travail;1;ok;;71;3427;4101;0.011
+2026-12-02T19:00:40;A090;Sante_rougeole;1;ok;;94;3081;8433;0.0199
+2026-12-02T19:02:14;A091;Sante_rougeole;1;ok;;129;3387;9686;0.0227
+2026-12-02T19:04:23;A092;Droit_enregistrement_temps_travail;1;ok;;145;3590;12203;0.0281
+2026-12-02T18:58:57;A088;Droit_treve_hivernale;1;ok;;666;3116;6161;0.0151
+2026-12-02T19:06:48;A093;Sante_jeune_intermittent;1;ok;;251;3670;15581;0.0353
+2026-12-02T19:10:03;A094;Progessivite_impot;1;ok;;143;4505;8965;0.022
+2026-12-02T19:12:25;A096;Sante_rougeole;1;ok;;107;2932;8718;0.0204
+2026-12-02T19:10:59;A095;Progessivite_impot;1;ok;;209;4225;12030;0.0282
+2026-12-02T19:14:28;A098;Sante_pollution_air_deces;1;ok;;68;2503;5416;0.0131
+2026-12-02T19:14:13;A097;Sante_pollution_air_deces;1;ok;;217;2974;6644;0.016
+2026-12-02T19:15:37;A099;Science_pompe_a_chaleur_froid;1;ok;;225;3060;17349;0.0386
+2026-12-02T19:17:49;A100;Science_pompe_a_chaleur_froid;1;ok;;99;3296;6989;0.017
+2026-12-02T19:19:21;A101;Science_pompe_a_chaleur_froid;1;ok;;45;2627;4431;0.0111
+2026-12-02T19:20:06;A103;Science_rendement_photovoltaique;1;ok;;42;2805;3893;0.0101
+2026-12-02T19:19:29;A102;Taux_hallucination_LLM;1;ok;;88;2552;7934;0.0184
+2026-12-02T19:20:57;A105;Sante_pollution_air_deces;1;ok;;80;3089;6405;0.0156
+2026-12-02T19:20:48;A104;Science_pompe_a_chaleur_froid;1;ok;;90;2983;4815;0.0122
+2026-12-02T19:22:18;A107;Droit_treve_hivernale;1;ok;;124;3008;6095;0.0149
+2026-12-02T19:22:17;A106;Science_pompe_a_chaleur_froid;1;ok;;154;2929;10401;0.0239
+2026-12-02T19:24:22;A108;Sante_rougeole;1;ok;;108;3464;7998;0.0192
+2026-12-02T19:24:51;A109;Science_rendement_photovoltaique;1;ok;;93;2895;8517;0.0199
+2026-12-02T19:26:25;A111;Science_rendement_photovoltaique;1;ok;;71;2674;6543;0.0156
+2026-12-02T19:27:36;A112;Science_pompe_a_chaleur_froid;1;ok;;55;2847;5015;0.0125
+2026-12-02T19:26:11;A110;Progessivite_impot;1;ok;;198;4215;17501;0.0397
+2026-12-02T19:28:31;A113;Pression_fiscale_Belgique;1;ok;;182;4356;14067;0.0326
+2026-12-02T19:31:33;A115;Progessivite_impot;1;ok;;90;4567;8067;0.0201
+2026-12-02T19:29:29;A114;Sante_rougeole;1;ok;;257;3163;19928;0.0441
+2026-12-02T19:33:46;A117;Droit_treve_hivernale;1;ok;;104;2756;9934;0.0228
+2026-12-02T19:35:29;A118;Droit_AI_Act_emotions;1;ok;;38;3041;3571;0.0096
+2026-12-02T19:36:08;A119;Science_voiture_electrique_CO2;1;ok;;148;3017;12702;0.0288
+2026-12-02T19:38:36;A120;Droit_enregistrement_temps_travail;1;ok;;115;3468;11194;0.0259
+2026-12-02T19:40:31;A121;Sante_pollution_air_deces;1;ok;;58;3354;5722;0.0144
+2026-12-02T19:41:29;A122;Sante_rougeole;1;ok;;177;3500;18002;0.0403
+2026-12-02T19:33:03;A116;Pression_fiscale_Belgique;1;ok;;690;4139;8120;0.0199
+2026-12-02T19:44:33;A124;Science_rendement_photovoltaique;1;ok;;56;2551;5877;0.0141
+2026-12-02T19:44:26;A123;Sante_rougeole;1;ok;;102;2916;11405;0.026
+2026-12-02T19:46:08;A126;Science_voiture_electrique_CO2;1;sortie invalide;code invalide pour VE-C : nuancé;100;2976;9820;0.0227
+2026-12-02T19:47:48;A126;Science_voiture_electrique_CO2;2;ok;;162;2976;14691;0.0329
+2026-12-02T19:50:30;A127;Droit_AI_Act_emotions;1;ok;;181;3446;12449;0.0286
+2026-12-02T19:53:31;A128;Droit_AI_Act_emotions;1;sortie invalide;JSON illisible : Expecting ',' delimiter: line 1 column 3616 (char 3615);33;3006;3265;0.009
+2026-12-02T19:54:05;A128;Droit_AI_Act_emotions;2;ok;;118;3006;7357;0.0176
+2026-12-02T19:56:03;A129;Sante_pollution_air_deces;1;ok;;132;3161;8908;0.0209
+2026-12-02T19:45:29;A125;Pression_fiscale_Belgique;1;ok;;778;3912;12300;0.0286
+2026-12-02T19:58:15;A130;Droit_enregistrement_temps_travail;1;ok;;69;3088;7031;0.0169
+2026-12-02T19:59:24;A132;Sante_pollution_air_deces;1;ok;;29;3074;2878;0.0082
+2026-12-02T19:58:26;A131;Taux_hallucination_LLM;1;ok;;254;2886;19527;0.043
+2026-12-02T19:59:53;A133;Droit_treve_hivernale;1;ok;;393;2253;6657;0.0156
+2026-12-02T20:06:27;A135;Pression_fiscale_Belgique;1;ok;;143;2716;10376;0.0237
+2026-12-02T20:02:40;A134;Science_voiture_electrique_CO2;1;ok;;737;2900;11856;0.0269
+2026-12-02T20:08:49;A136;Science_pompe_a_chaleur_froid;1;ok;;387;3085;5891;0.0145
+2026-12-02T20:14:57;A137;Taux_hallucination_LLM;1;ok;;84;3272;8779;0.0207
+2026-12-02T20:15:17;A138;Droit_AI_Act_emotions;1;ok;;72;3168;9596;0.0224
+2026-12-02T20:16:21;A139;Sante_jeune_intermittent;1;ok;;63;3240;5916;0.0147
+2026-12-02T20:16:29;A140;Science_rendement_photovoltaique;1;ok;;57;2799;6553;0.0157
+2026-12-02T20:17:23;A141;Sante_pollution_air_deces;1;ok;;72;2671;5487;0.0134
+2026-12-02T20:17:25;A142;Droit_AI_Act_emotions;1;ok;;412;3819;8734;0.021
+2026-12-02T22:53:37;A018;Sante_rougeole;1;ok;;240;3078;26484;0.0578
+2026-12-02T22:57:37;A053;Science_voiture_electrique_CO2;1;ok;;72;3464;7981;0.0192
+2026-12-02T22:53:37;A050;Progessivite_impot;1;sortie invalide;code invalide pour PROG-C : nuancé;595;4043;11625;0.0272
+2026-12-02T23:03:32;A050;Progessivite_impot;2;ok;;1063;4043;15722;0.0358

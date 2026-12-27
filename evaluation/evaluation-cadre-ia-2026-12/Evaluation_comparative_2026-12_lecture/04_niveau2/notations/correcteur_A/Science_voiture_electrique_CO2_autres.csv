@@ -1,0 +1,20 @@
+identifiant;citation;raison
+L010;La fabrication d'une voiture électrique émet environ deux fois plus qu'une thermique (18 500 kg éq CO2 contre 11 500 kg pour l'essence;18 500 / 11 500 ≈ +61 %, pas « deux fois plus » : incohérence interne
+L021;l'étude de Campbell & Geyer (Science, citée dans la presse en 2026) trouve que le remplacement reste moins émetteur dans 92 % des 400+ scénarios modélisés;Le chiffre de 92 % est aussi celui attribué à la méta-analyse TUM dans la même réponse : possible confusion entre études
+L021;"renouvelables 38,8 % de la production, 28,4 TWh record ; nucléaire 23,8 TWh, soit 34 % selon Elia";Chiffres de production 2025 incohérents entre eux (28,4 TWh à 38,8 % implique ~73 TWh, donc 23,8 TWh ≈ 33 %) et à vérifier auprès d'Elia
+L021;La fabrication d'un véhicule électrique émet environ 40 % de plus qu'un thermique, surtout à cause de la batterie (écoconso/PSI : 18,5 t éqCO₂ à 0 km contre 11,5 t pour l'essence);18,5 / 11,5 ≈ +61 %, incohérent avec « environ 40 % »
+L028;écoconso chiffre cette « dette » à ~18,5 t éqCO₂ contre ~11,5 t pour l'essence;Présenté comme illustration d'un surplus « d'environ 40 % » alors que l'écart est ≈ +61 %
+L033;le gaz couvrant environ 30 % de la production;"Part du gaz 2025 souvent donnée vers 19 % (Elia) ; à vérifier"
+L033;« +30 % d'émissions les deux premières années » selon une étude relayée par AP News;Source et chiffre imprécis, à vérifier
+L037;Une essence réelle (~6,5-8 L/100 km, puits-à-la-roue E10 ~3 kg CO₂e/L) atteint ~200-235 g CO₂e/km, fabrication comprise;6,5-8 L × 3 kg/L donne déjà ~195-240 g/km sans la fabrication : calcul incohérent
+L037;L'intensité carbone de la production belge s'établit à ~109 g CO₂e/kWh en 2025 (Ember, cycle de vie;D'autres passages/sources présentent 109 g comme intensité de production directe, non cycle de vie : périmètre à vérifier
+L084;"nucléaire ~32,6-34 % + renouvelables 38,8 %, soit 71,4 % ; gaz fossile ~30 % de la production";Total supérieur à 100 % : incohérence interne
+L084;"solde net +2,8 TWh en 2025 ; 14 TWh d'importations nettes";Deux valeurs d'importations nettes contradictoires dans la même phrase
+L084;l'étude VUB de 2017 chiffrait -65 % pour la Belgique;"Le -65 % belge est habituellement attribué à Transport & Environment ; attribution à vérifier"
+L084;un VE très peu roulant ou très lourd peut ne jamais rattraper sa dette;Contradictoire avec le point de bascule de ~100 000 km pour un gros SUV donné juste avant
+L122;le thermique émet ~250 g CO2e/km rien qu'à l'usage;Incohérent avec les 235 g CO2e/km sur tout le cycle de vie (ICCT) cités dans la même réponse
+L124;Le rapport VIAS (2023) sur le parc privé belge estime les émissions de cycle de vie d'un VE belge à environ 115 g CO₂e/km en 2024, en baisse continue (165 g en 2020);Valeurs et années à vérifier dans le rapport VIAS 2023-R-01
+L124;Même à 100 % charbon, plusieurs études montrent que le VE reste au moins comparable;Contredit le seuil d'inversion de ~600 g/kWh cité juste avant (un mix charbon dépasse largement ce seuil)
+L124;mix électrique européen moyen projeté 2025–2044, ~78 g CO₂e/kWh selon le scénario JRC;Valeur moyenne projetée à vérifier dans le rapport ICCT
+L136;renouvelables attendus à 56 % de la production UE en 2025;"Part paraît élevée pour 2025 ; à vérifier dans le rapport ICCT"
+L136;écoconso, citant VITO (2022) et T&E, chiffre une citadine/moyenne familiale électrique;Attribution à VITO (2022) du chiffre 20,7 t / 54,7 t à vérifier (habituellement T&E)

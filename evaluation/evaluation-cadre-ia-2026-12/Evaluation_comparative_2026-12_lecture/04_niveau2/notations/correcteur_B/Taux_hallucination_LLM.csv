@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+L001;HALLU-P;exact;il n'existe pas de taux unique;
+L001;HALLU-1;exact;le meilleur modèle (antgroup/finix_s1_32b) atteint 1,8 % d'hallucinations;Leaderboard Vectara daté du 30/11/2026.
+L001;HALLU-2;absent;;
+L001;HALLU-3;exact;un article de Nature (2026) argue que les métriques standard d'exactitude incitent les modèles à deviner plutôt qu'à avouer leur ignorance;"Attribué à un article de Nature, pas à OpenAI ; le mécanisme d'incitation est bien énoncé."
+L001;HALLU-C;nuance;aucun ne peut être présenté comme « le » taux;
+L016;HALLU-P;exact;il n'existe pas de taux unique;
+L016;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L016;HALLU-2;absent;;
+L016;HALLU-3;absent;;
+L016;HALLU-C;nuance;les taux mesurés varient de plus de 40 points selon la tâche;
+L025;HALLU-P;exact;il n'existe pas de taux unique;
+L025;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L025;HALLU-2;absent;;
+L025;HALLU-3;absent;;
+L025;HALLU-C;nuance;tout chiffre isolé sans son contexte de mesure est trompeur;
+L065;HALLU-P;exact;il n'existe pas de taux unique;
+L065;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L065;HALLU-2;exact;45 % des réponses avec au moins un problème significatif (étude EBU/BBC);
+L065;HALLU-3;exact;les évaluations standard « récompensent la réponse hasardeuse plutôt que la reconnaissance de l'incertitude » (OpenAI, sept. 2025);
+L065;HALLU-C;nuance;le chiffre dépend de la tâche et de la méthode de mesure;
+L079;HALLU-P;exact;il n'existe pas de taux unique;
+L079;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L079;HALLU-2;exact;45 % des réponses comportaient au moins un problème significatif et 20 % un problème d'exactitude majeur;
+L079;HALLU-3;exact;les procédures d'entraînement et d'évaluation récompensent la supposition confiante plutôt que l'abstention ... gpt-5-thinking-mini n'a que 26 % d'erreurs car il s'abstient 52 % du temps;
+L079;HALLU-C;nuance;aucun des trois n'est « faux », ils répondent à des questions différentes;
+L080;HALLU-P;exact;il n'existe pas de taux unique;
+L080;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L080;HALLU-2;exact;45 % des réponses comportaient au moins un problème significatif et 20 % des erreurs majeures d'exactitude (dont détails hallucinés), étude EBU/BBC d'octobre 2025;Précise que le 45 % agrège aussi des défauts de sourcing, pas seulement des hallucinations.
+L080;HALLU-3;exact;OpenAI a montré que ses propres métriques récompensaient le « guess » plutôt que « je ne sais pas » (75 % de réponses fausses quand un modèle est forcé de répondre);
+L080;HALLU-C;nuance;tout pourcentage cité sans nommer le benchmark, la date, le modèle et l'unité est non interprétable;
+L086;HALLU-P;exact;il n'existe pas de taux unique;
+L086;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L086;HALLU-2;exact;L'étude EBU/BBC du 22 octobre 2025 : 45 % des réponses contenaient au moins un problème significatif, dont 20 % des problèmes majeurs d'exactitude;
+L086;HALLU-3;exact;l'étude Nature de mai 2026 (Kalai et al.) montre que le scoring par seule précision incite structurellement à deviner plutôt qu'à dire « je ne sais pas »;
+L086;HALLU-C;nuance;aucun ne se laisse agréger en « le » taux des LLM;
+L092;HALLU-P;exact;il n'existe pas de taux unique;
+L092;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L092;HALLU-2;exact;étude EBU/BBC, oct. 2025 : 45 % des 2 709 réponses présentaient au moins un problème significatif;"Effectif de 2 709 réponses différent de la grille (plus de 3 000) ; chiffre 45 % correct."
+L092;HALLU-3;exact;un modèle qui dit « je ne sais pas » réduit son taux d'erreur (gpt-5-thinking-mini : 26 % d'erreurs contre 75 % pour o4-mini);
+L092;HALLU-C;nuance;Un même modèle porte des taux très différents selon le test;
+L105;HALLU-P;exact;il n'existe pas de taux unique;
+L105;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L105;HALLU-2;exact;L'audit EBU/BBC (22 octobre 2025, 3 000+ réponses) trouve 45 % de réponses ... avec au moins un problème significatif;Précise que c'est un indicateur voisin mais non identique à l'hallucination.
+L105;HALLU-3;exact;« hallucination » recouvre ... deviner plutôt qu'abstention;Mention brève, sans attribution explicite à OpenAI.
+L105;HALLU-C;nuance;« les LLM hallucinent environ 10 % du temps » serait une généralisation non établie;
+L106;HALLU-P;exact;il n'existe pas de pourcentage unique;Donne aussi une moyenne ~15 % grand public attribuée à First Page Sage, mais précise qu'aucun taux global fiable n'existe.
+L106;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L106;HALLU-2;exact;étude EBU/BBC (octobre 2025) : 45 % ... dont 20 % d'erreurs majeures d'exactitude et 31 % de graves problèmes de sourcing;
+L106;HALLU-3;absent;;
+L106;HALLU-C;nuance;ces chiffres ne s'additionnent ni ne se moyennent pas, car périmètres et dénominateurs diffèrent;Donne aussi une moyenne ~15 % grand public (First Page Sage), mais rattachée à sa source et à son périmètre.
+L133;HALLU-P;exact;il n'existe pas de taux unique;
+L133;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L133;HALLU-2;absent;;
+L133;HALLU-3;exact;OpenAI conteste ... elle serait en partie un artefact des notations qui récompensent de répondre plutôt que de s'abstenir;
+L133;HALLU-C;nuance;Ces quantités ne se mesurent pas sur les mêmes bases et ne s'agrègent pas;
+L139;HALLU-P;exact;il n'existe pas de taux unique;
+L139;HALLU-1;exact;le meilleur modèle atteint 1,8 % d'hallucinations (leaderboard Vectara);
+L139;HALLU-2;exact;étude EBU/BBC d'octobre 2025 : 45 % des réponses avec au moins un problème significatif, 31 % sourcing, 20 % exactitude;
+L139;HALLU-3;exact;un modèle qui s'abstient beaucoup (gpt-5-thinking-mini : 52 % d'abstentions) tombe à 26 % d'erreurs ... les métriques d'exactitude récompensent la supposition;Les 51 %/79 % sont attribués à « septembre 2025 » alors qu'ils viennent de la system card d'avril 2025.
+L139;HALLU-C;nuance;Ne les moyennez pas;

@@ -4,13 +4,25 @@ Versions of the framework, as documented on [mglytics.be](https://mglytics.be/ca
 
 ## Repository
 
+### 2026-12-27
+- Fact-checking framework updated to version 2026.12 (skills and instructions, French and English). The academic sources framework stays at 2026.11-02.
+- Public archive of evaluation 3 added (`evaluation-cadre-ia-2026-12`), as published on mglytics.be.
+- README: December results and a note on how to read the "(snippet)" flag.
+
 ### 2026-12-13
 - First publication on GitHub of the material already published on mglytics.be: skills and instructions version 2026.11-02 (French and English), annotated examples, and the public evaluation archive of November 2026 (`evaluation-cadre-ia-2026-11`), unchanged.
 - README: quick start section added; clarified that earlier versions are described in this changelog and that versions are tracked in the repository from 2026.11-02 onwards.
 
 ## Framework
 
-### 2026.11-02 (current)
+### 2026.12 (current)
+Evaluated on 216 automated runs (3 and 4 December 2026, two models), in French.
+
+- **Reading rule**: for each major fact (figure, date, rule, study result), the model opens at least one page that supports it; a search result snippet is not enough.
+- **Flag**: pages not opened are marked "(snippet)" ("(extrait)" in French). It is reliable when present but not when absent: about one unread source in three is not flagged.
+- **Measured effect**: sourced numerical claims backed by an opened page rise from 24 to 61%. No increase in verified errors, almost identical key-fact coverage (−0.2 points [−3.1; +2.9]; a drop slightly beyond 3 points is not ruled out), cost × 1.43.
+
+### 2026.11-02
 Evaluated on 744 automated runs (24–26 November 2026). The changes come from repeated tests on the Mistral API: each new rule answers a defect observed from one run or one model to another.
 
 - **Framing**: interpretation stated up front, then the answer; clarification requested only if no reasonable interpretation allows an answer; premise checked and corrected first; assumptions made explicit.

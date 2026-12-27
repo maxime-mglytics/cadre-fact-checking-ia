@@ -1,0 +1,10 @@
+DeuxiÃ¨me relance (essai Large 4 / Sante_jeune_intermittent / FC 03) : lancement 2026-12-04 01:33:40
+Clé API lue depuis : fichier C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\_outils\Clé_API\Clé_API.txt — son contenu n'est jamais affiché ni journalisé.
+Date transmise au modèle : 3 décembre 2026 (figée pour toute la collecte) ; ordre des bras : aleatoire (graine 20261125)
+Modèles mistral-large-4, effort high, recherche web oui, 1 répétition(s), 1 relance(s) si réponse vide, test des liens oui, 1 essai(s) :
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+Bras « fact-checking-ia » : cadre(s) fact-checking-ia (11196 caractères ; SHA-256 289adb02e7c3…)
+[1/1] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 97 s (tentative 1), 11 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0225 $ (hors recherches web)
+
+Terminé en 1.6 min, 0 échec(s). Journal : C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\Tests_serie_lecture_2026-12\_journal_api_mistral.csv
+Fin : 2026-12-04 01:35:20

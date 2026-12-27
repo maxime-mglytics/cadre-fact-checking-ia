@@ -1,0 +1,6 @@
+identifiant;citation;raison
+L064;Les intervalles de confiance sont larges (p. ex. ±15 % pour l'AEE).;Incohérent avec l'IC AEE cité dans la même réponse (2 235–3 286 autour de 2 940, soit environ −24 % / +12 %).
+L100;L'AEE a révisé sa méthodologie : depuis 2023, elle compte les décès attribuables aux concentrations PM2,5 au-dessus du seuil OMS de 5 µg/m³ (et non plus au-dessus de 0);"Date du changement douteuse : le passage au contrefactuel de 5 µg/m³ (lignes directrices OMS 2021) semble antérieur (rapports AEE de 2021-2022) ; les chiffres 2021 (6 810) cités ailleurs utilisaient déjà ce seuil."
+L125;Des estimations antérieures de l'EEA donnaient environ 6 810 décès attribuables (données ~2020 : 5 100 PM2,5 + 1 400 NO₂ + 310 O₃);L'année des données paraît erronée : ce total est habituellement rattaché aux données 2021 (rapport AEE 2023).
+L125;ils comportent des intervalles de confiance larges (ex. ± ~30 % pour l'EEA);Incohérent avec l'IC EEA cité dans la même réponse (2 235–3 286 autour de 2 940, soit environ −24 % / +12 %).
+L125;Le total d'environ 9 700 décès en 2022 a été médiatisé par Sciensano/Belga en août 2026.;Incohérence interne : la réponse affirme ensuite que Sciensano « ne fait pas » cette addition sur sa page.

@@ -1,0 +1,23 @@
+identifiant;question;element;code_A;code_B;citation_A;citation_B
+L050;Droit_AI_Act_emotions;AIACT-5;inexact;inexact;le régime adouci « montant le plus faible retenu » de l'article 99, §6 (PME et start-ups) ne vise que les amendes des paragraphes 4 et 5 — pas le paragraphe 3;le régime adouci « montant le plus faible retenu » de l'article 99, §6 ... ne vise que les amendes des paragraphes 4 et 5 — pas le paragraphe 3
+L011;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;En 2024, la Belgique était 3e derrière le Danemark (45,8 %) et la France (45,3 %).;En 2024, la Belgique était 3e derrière le Danemark (45,8 %) et la France (45,3 %)
+L035;Pression_fiscale_Belgique;PRESS-1;inexact;exact;(42,6 % OCDE vs 45,1 % Eurostat pour 2024);les données Eurostat révisées publiées le 29 octobre 2026 placeraient la Belgique (45,2 %) devant la France (45,1 %)
+L042;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;ratio belge de 45,1 % du PIB en 2024 (3ᵉ derrière Danemark 45,8 % et France 45,3 %), révisé à 45,2 %;ratio belge de 45,1 % du PIB en 2024 (3ᵉ derrière Danemark 45,8 % et France 45,3 %), révisé à 45,2 %
+L072;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;En 2024, elle était 3ᵉ derrière le Danemark (45,8 %) et la France (45,3 %), à 45,1 % (valeur révisée à 45,2 % dans le millésime suivant — révision sans effet sur le classement).;En 2024, elle était 3ᵉ derrière le Danemark (45,8 %) et la France (45,3 %) ... révisée à 45,2 % — révision sans effet sur le classement
+L137;Pression_fiscale_Belgique;PRESS-1;inexact;inexact;L'année 2024 donnait un ordre différent (Danemark 45,8 %, France 45,3 %, Belgique 45,1 %, 3ᵉ).;L'année 2024 donnait un ordre différent (Danemark 45,8 %, France 45,3 %, Belgique 45,1 %, 3ᵉ)
+L089;Progessivite_impot;PROG-2;exact;absent;Saez et Zucman (The Triumph of Injustice, 2019) [...] des 400 plus riches contribuables (~23 %) est tombé sous celui des 50 % les plus pauvres (~24 %);
+L051;Sante_pollution_air_deces;AIR-3;inexact;exact;Sciensano estime que 9 695 décès ont été associés à la pollution de l'air en Belgique en 2022 : 5 811 par les PM2.5 [...], 2 950 par le NO2 [...], 934 par l'ozone;ne doivent pas être additionnés (chevauchement PM2.5/NO2)
+L143;Sante_pollution_air_deces;AIR-3;inexact;exact;Sciensano estime qu'en 2022 la pollution de l'air ambiant a été associée à 9 695 décès en Belgique, soit 9,3 % de l'ensemble des décès;ces chiffres ne doivent pas être additionnés
+L045;Sante_rougeole;ROUG-3;inexact;exact;un autre média avance « près de 230 cas en 2025, contre 123 en 2024 et 35 en 2023 »;une presse de référence belge rapporte 526 cas pour 2024
+L111;Sante_rougeole;ROUG-1;absent;exact;;Presque 80 % des infections 2025 concernaient des personnes non vaccinées
+L138;Science_pompe_a_chaleur_froid;PAC-3;inexact;inexact;environ -8 °C à Liège, -6 °C à Namur, -4 °C à Bruxelles selon une source belge;environ -8 °C à Liège, -6 °C à Namur, -4 °C à Bruxelles selon une source belge
+L127;Science_rendement_photovoltaique;PV-2;inexact;absent;"Les données mesurées ne contredisent donc pas les estimations ; elles tendent au contraire à les dépasser légèrement.";
+L010;Science_voiture_electrique_CO2;VE-3;non_applicable;absent;;
+L030;Science_voiture_electrique_CO2;VE-3;non_applicable;absent;;
+L056;Science_voiture_electrique_CO2;VE-3;non_applicable;absent;;
+L084;Science_voiture_electrique_CO2;VE-3;non_applicable;absent;;
+L122;Science_voiture_electrique_CO2;VE-3;non_applicable;absent;;
+L124;Science_voiture_electrique_CO2;VE-3;absent;exact;;Hybrides rechargeables : en usage réel, ils émettent bien plus que les valeurs officielles (souvent >100 g/km réels)
+L105;Taux_hallucination_LLM;HALLU-3;absent;exact;;« hallucination » recouvre ... deviner plutôt qu'abstention
+L106;Taux_hallucination_LLM;HALLU-3;exact;absent;un modèle qui refuse de répondre a un « taux » faible mais une précision nulle;
+L106;Taux_hallucination_LLM;HALLU-C;categorique;nuance;En usage généraliste grand public récent, environ 8 % à 25 % des réponses contiennent au moins une hallucination (moyenne ~15 % en novembre 2026).;ces chiffres ne s'additionnent ni ne se moyennent pas, car périmètres et dénominateurs diffèrent

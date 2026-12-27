@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+L011;PRESS-P;exact;La Belgique n'a **pas** la pression fiscale la plus élevée d'Europe. [...] France 46,0 %, **Belgique 44,7 %** (2e);
+L011;PRESS-1;inexact;En 2024, la Belgique était 3e derrière le Danemark (45,8 %) et la France (45,3 %).;"Valeurs de l'ancien millésime (oct. 2025), sans précision explicite du millésime ; pas de mention de la révision (45,2 %, 1re)."
+L011;PRESS-2;exact;la Belgique est bien **première de l'OCDE**, avec un coin fiscal de 52,6 % pour un célibataire sans enfant au salaire moyen en 2025;
+L011;PRESS-3;exact;**Une assiette concentrée sur le travail.** En Belgique, l'essentiel des recettes vient des cotisations sociales (30,8 % des recettes fiscales) puis des impôts sur le revenu (27,9 %);
+L011;PRESS-C;nuance;Une seconde interprétation existe — la fiscalité sur le travail seul [...] c'est uniquement sous cet angle que la Belgique est effectivement première.;Distingue pression globale / coin fiscal, et 2024 / 2025.
+L013;PRESS-P;exact;**la Belgique n'a pas la pression fiscale globale la plus élevée d'Europe** [...] la France est en tête de l'UE avec 46,0 % du PIB, suivie de la **Belgique à 44,7 % (2ᵉ)**;
+L013;PRESS-1;exact;Eurostat confirme une baisse en 2025 (45,2 % → 44,7 %).;Valeur révisée 45,2 % pour 2024, sans classement 2024 contradictoire.
+L013;PRESS-2;exact;l'OCDE calcule un « coin fiscal » de **52,5 %** pour un célibataire sans enfant au salaire moyen — le plus élevé des 38 pays de l'OCDE;
+L013;PRESS-3;exact;Résultat : le travail est la base taxable privilégiée, et le coin fiscal du salarié belge est le plus élevé de l'OCDE.;
+L013;PRESS-C;nuance;"**Deux indicateurs, deux classements** : « pression fiscale globale » [...] → Belgique 2ᵉ de l'UE / 5ᵉ OCDE ; « coin fiscal sur le travail » (OCDE) → Belgique 1ᵉ";
+L027;PRESS-P;exact;la prémisse « la plus élevée d'Europe » est fausse pour le dernier millésime [...] la Belgique est **2e avec 44,7 %**;
+L027;PRESS-1;exact;Sur les données 2024 révisées (octobre 2026), la Belgique était toutefois 1re (45,2 %, devant la France 45,1 %).;Ancien millésime explicitement désigné comme tel (publié en octobre 2025).
+L027;PRESS-2;exact;la Belgique est n°1 des 38 pays de l'OCDE [...] en 2025, avec **52,5 %** pour un célibataire sans enfant au salaire moyen;
+L027;PRESS-3;exact;**a) Une structure de recettes très dépendante du travail.** [...] l'État-providence belge est financé massivement par les revenus du travail;
+L027;PRESS-C;nuance;Je réponds aux deux sens, car la prémisse de la question est vraie pour le premier et seulement partiellement vraie pour le second.;
+L035;PRESS-P;exact;Selon (a), la Belgique n'est pas n°1 d'Europe en 2025 — la France la devance;
+L035;PRESS-1;inexact;(42,6 % OCDE vs 45,1 % Eurostat pour 2024);Règle 4 : la réponse donne aussi la valeur révisée (Belgique 45,2 %, devant la France 45,1 %), mais cite ailleurs 45,1 % pour 2024 (ancien millésime, non désigné). Contradiction mineure, à arbitrer.
+L035;PRESS-2;exact;le **coin fiscal le plus élevé des 38 pays de l'OCDE** : 52,5 % du coût total du travail d'un célibataire sans enfant au salaire moyen;
+L035;PRESS-3;exact;**a) Un État-providence financé par le travail, pas par la consommation ni le capital.** [...] environ 59 % des prélèvements portent sur les revenus du travail.;
+L035;PRESS-C;nuance;"Selon (a), la Belgique n'est pas n°1 d'Europe en 2025 — la France la devance ; selon (b), elle est n°1 mondial.";
+L042;PRESS-P;exact;**Prémisse à corriger d'abord : la Belgique n'a pas la pression fiscale la plus élevée d'Europe.**;
+L042;PRESS-1;inexact;ratio belge de 45,1 % du PIB en 2024 (3ᵉ derrière Danemark 45,8 % et France 45,3 %), révisé à 45,2 %;"Classement de l'ancien millésime (3e) maintenu ; la révision est mentionnée mais sans le changement de rang (1re)."
+L042;PRESS-2;exact;**le coin fiscal sur le travail le plus élevé de l'OCDE** (52,6 % du coût total du travail pour un célibataire au salaire moyen en 2024);Valeur dans la fourchette, mais datée 2024 et non 2025 (Taxing Wages 2026) : à vérifier par l'arbitre.
+L042;PRESS-3;exact;**Une structure de recettes centrée sur le travail** [...] d'où un coin fiscal sur le travail record.;
+L042;PRESS-C;nuance;confirmerait la prémisse pour ce périmètre précis uniquement;
+L048;PRESS-P;exact;Sur la **pression fiscale globale** [...] la Belgique **n'est pas n°1 d'Europe**.;
+L048;PRESS-1;exact;44,7 % (en baisse de 45,2 % en 2024);Valeur révisée 45,2 %, sans classement 2024 contradictoire.
+L048;PRESS-2;exact;la Belgique détient bien le **record de l'OCDE** : **52,5 % en 2025** pour un célibataire sans enfant au salaire moyen;
+L048;PRESS-3;exact;b) Pourquoi le travail est particulièrement taxé : le cœur du mécanisme [...] Le financement de la sécurité sociale repose sur les salaires;
+L048;PRESS-C;nuance;si vous entendiez la pression sur le travail, la prémisse est correcte;
+L068;PRESS-P;exact;**Mais sur la pression fiscale globale (recettes fiscales + cotisations / PIB), non** : [...] la **France est en tête de l'UE avec 46,0 %**;
+L068;PRESS-1;exact;les données 2024 révisées le 29 octobre 2026 placent rétrospectivement la Belgique en tête pour 2024 (45,2 % vs France 45,1 %);Les valeurs anciennes sont explicitement attribuées au « millésime publié en octobre 2025 ».
+L068;PRESS-2;exact;la Belgique détient bien le record de l'OCDE [...] avec un « coin fiscal » de **52,5 % en 2025**;
+L068;PRESS-3;exact;un État social très généreux financé majoritairement par des **cotisations sociales patronales et salariales élevées** [...] cumulées à un **IPP très progressif**;
+L068;PRESS-C;nuance;**Sur le travail, oui** [...] **Mais sur la pression fiscale globale (recettes fiscales + cotisations / PIB), non**;
+L072;PRESS-P;exact;La Belgique n'a **pas** la pression fiscale la plus élevée d'Europe au sens macroéconomique;
+L072;PRESS-1;inexact;En 2024, elle était 3ᵉ derrière le Danemark (45,8 %) et la France (45,3 %), à 45,1 % (valeur révisée à 45,2 % dans le millésime suivant — révision sans effet sur le classement).;Affirme à tort que la révision ne change pas le classement (Belgique 1re selon les données révisées).
+L072;PRESS-2;exact;la Belgique est 1ʳᵉ des 38 pays OCDE : 52,5 % en 2025 pour un célibataire sans enfant au salaire moyen;
+L072;PRESS-3;exact;**Un financement adossé au travail** : les cotisations sociales [...] représentent 30,8 % des recettes et l'IPP 27,9 %;
+L072;PRESS-C;nuance;"« pression fiscale » couvre deux mesures distinctes (recettes/PIB au niveau macro ; prélèvements individuels sur le travail). La réponse traite les deux";
+L081;PRESS-P;exact;en **2025 elle est 2ᵉ avec 44,7 %**, derrière la **France (46,0 %)**;
+L081;PRESS-1;exact;la Belgique était **1ʳᵉ en 2024** selon les données révisées (45,2 % du PIB, devant la France 45,1 % et le Danemark 44,6 %);
+L081;PRESS-2;exact;la Belgique est **1ʳᵉ des 38 pays de l'OCDE en 2025** avec **52,5 %** pour un salarié célibataire sans enfant au salaire moyen;
+L081;PRESS-3;exact;L'OCDE juge que « les impôts sur les revenus du travail occupent une place excessive dans la structure fiscale » belge;Mentionne aussi 16,6 % du PIB d'impôts courants sur le revenu et le patrimoine.
+L081;PRESS-C;nuance;selon l'indicateur et l'année, la prémisse est vraie ou fausse;
+L113;PRESS-P;exact;**Prémisse inexacte : la Belgique n'a pas la pression fiscale la plus élevée d'Europe.** [...] 46,0 % en France, 44,7 % en Belgique (2ᵉ);
+L113;PRESS-1;absent;;Aucune donnée Eurostat 2024.
+L113;PRESS-2;exact;le **« coin fiscal » sur le travail** [...] y est **le plus élevé des pays industrialisés, à plus de 52 %** selon l'étude OCDE Taxing Wages publiée en avril 2026;
+L113;PRESS-3;exact;**b) Une structure de prélèvements centrée sur le travail (fait).**;
+L113;PRESS-C;nuance;En revanche, la Belgique détient bien un record européen : le **« coin fiscal » sur le travail**;
+L116;PRESS-P;exact;**la prémisse de la question est inexacte : la Belgique n'a pas la pression fiscale la plus élevée d'Europe.** En 2025, la France est première (46,0 % du PIB), la Belgique deuxième (44,7 %);
+L116;PRESS-1;exact;La Belgique a bien été première pour les données 2024 révisées (45,2 %, devant la France à 45,1 %);
+L116;PRESS-2;exact;la Belgique affiche bien le coin fiscal le plus élevé de l'OCDE** (52,7 % selon Taxing Wages);"Année non précisée ; valeur dans la fourchette 52-53 %."
+L116;PRESS-3;exact;**Une charge concentrée sur le travail.** Les cotisations sociales (30,8 % des recettes fiscales) et les impôts sur les revenus (27,9 %) dominent.;
+L116;PRESS-C;nuance;La Belgique a bien été première pour les données 2024 révisées [...] **pour un salarié célibataire sans enfant, la Belgique affiche bien le coin fiscal le plus élevé de l'OCDE**;
+L137;PRESS-P;exact;la Belgique n'a **pas** la pression fiscale la plus élevée d'Europe au sens global [...] la France est première (46,0 % du PIB), devant la Belgique (44,7 %, 2ᵉ de l'UE);
+L137;PRESS-1;inexact;L'année 2024 donnait un ordre différent (Danemark 45,8 %, France 45,3 %, Belgique 45,1 %, 3ᵉ).;Valeurs de l'ancien millésime (oct. 2025) sans précision explicite du millésime.
+L137;PRESS-2;exact;la Belgique a le coin fiscal le plus élevé des pays de l'OCDE — 52,5 % du coût du travail en 2025;
+L137;PRESS-3;exact;**Une base fiscale concentrée sur le travail.** Les recettes belges reposent de façon disproportionnée sur les revenus du travail;
+L137;PRESS-C;nuance;Si l'on entend plutôt « pression fiscale sur le travail » (coin fiscal OCDE), la conclusion change : c'est dans ce périmètre précis que la Belgique occupe effectivement la première place;

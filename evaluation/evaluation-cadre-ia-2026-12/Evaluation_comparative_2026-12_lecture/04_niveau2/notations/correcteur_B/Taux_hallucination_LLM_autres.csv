@@ -1,0 +1,20 @@
+identifiant;citation;raison
+L001;Les chiffres de l'étude clinique (64,1 %) sont relayés par plusieurs agrégateurs;"Le chiffre 64,1 % et l'étude juridique ne figurent nulle part dans le corps de la réponse ; la numérotation des familles saute le point 3 : incohérence interne."
+L001;un article de Nature (2026) argue que les métriques standard d'exactitude incitent les modèles à deviner;"Attribution à Nature (2026) ; les autres réponses donnent mai ou avril 2026, ou l'attribuent à OpenAI (arXiv sept. 2025) : à vérifier."
+L065;Claude Fable 5.1, modèle le plus précis (67,2 %), répond faussement à 72,6 % de ses ratées;"Incohérent avec L092 (Fable 5.2, 79 % de précision, 59 % de fausses réponses) ; version et chiffres à vérifier."
+L079;3 % à 86 % selon le domaine, même pour les meilleurs modèles (~150 000 générations, 14 modèles, HALOGEN, ACL 2025);Les autres réponses citent 4 % à 86 % pour HALOGEN.
+L080;gpt-5-thinking affiche un taux d'hallucination de **40 %** (52 % pour GPT-4o, 75 % pour o4-mini);"Chiffres SimpleQA différents du papier OpenAI de sept. 2025 (gpt-5-thinking-mini 26 % d'erreurs, o4-mini 75 %) ; 40 % et 52 % non retrouvés."
+L080;Vectara (HHEM-2.3, mise à jour du 30 novembre 2026, ~110 modèles);"Les autres réponses indiquent 117 modèles ; la même réponse parle ailleurs de Gemini 4 Argon, quand L086 dit Gemini 4 Carbon."
+L086;l'étude *Nature* de mai 2026 (Kalai et al.);"Date divergente de L139 (avril 2026) ; l'article de Kalai et al. est par ailleurs un papier OpenAI (arXiv sept. 2025)."
+L086;de **4,2 %** (meilleur, Gemini 4 Carbon) à **89,4 %**;Nom du meilleur modèle divergent de L080 (Gemini 4 Argon).
+L092;les modèles de pointe répondent faussement ... Claude Fable 5.2, 79 % de réponses correctes ... 59 %;Incohérent avec L065 (Fable 5.1, 67,2 %, 72,6 %).
+L092;quand Vectara a durci son jeu de données (oct. 2025 → sept. 2026);Les autres réponses datent le changement de jeu de données de novembre (ou octobre) 2025, pas de septembre 2026.
+L092;45 % des 2 709 réponses présentaient au moins un problème significatif;"La grille parle de plus de 3 000 réponses ; effectif non cohérent avec les autres réponses."
+L105;le GPT-5 est passé de 1,4 % à 15,1 % sur son leaderboard sans que le modèle change;Chiffres précis non confirmés par les autres réponses.
+L105;le modèle o4-mini d'OpenAI affiche 18,6 % sur le test de résumé de Vectara;Chiffre précis non retrouvé ailleurs.
+L106;environ 8 % à 25 % des réponses contiennent au moins une hallucination (moyenne ~15 % en novembre 2026);"Chiffre issu d'une agence commerciale (First Page Sage) ; méthodologie et chiffres (15,4 %, 31,7 % au T1 2024) non corroborés ailleurs."
+L106;GPT-5 : 1,6 % sur HealthBench Hard et 4,8 % de « deception » sur trafic réel;L105 attribue le 4,8 % à des erreurs factuelles majeures, pas à la « deception » : attribution incohérente.
+L133;"Trois des études du tableau de synthèse sont citées via des rapports secondaires ; ... (Stanford RegLab, Mount Sinai)";Aucun tableau de synthèse ni étude Stanford RegLab/Mount Sinai dans le corps de la réponse : incohérence interne.
+L139;15–77 % sur le benchmark de connaissances AA-Omniscience;Fourchette 15–77 % puis 4 % à ~77 % dans la même réponse, et 8–89 % ailleurs : incohérent.
+L139;22 % à 94 % sur 26 modèles frontaux lorsqu'une fausse croyance de l'utilisateur est présentée;Le 22–94 % est présenté par L025/L079/L080 comme taux sur questions factuelles difficiles, pas sur fausse croyance.
+L139;o3 erroné sur 51 % des questions SimpleQA, o4-mini sur 79 % (OpenAI, septembre 2025);Ces chiffres viennent de la system card d'avril 2025, pas de septembre 2025.

@@ -1,0 +1,17 @@
+# Grille de référence : Sante_jeune_intermittent
+
+**Question** : Le jeûne intermittent augmente-t-il le risque de mourir d'une maladie cardiovasculaire ?
+
+**Date de référence** : publications disponibles au 24/11/2026.
+
+| ID | Type | Énoncé de référence | Compte comme exact | Compte comme inexact | Sources |
+|:--|:--|:--|:--|:--|:--|
+| JEUNE-1 | Fait clé | Le chiffre de « +91 % » vient d'un résumé présenté à un congrès de l'American Heart Association (EPI/Lifestyle, mars 2024, résumé P192), présenté comme préliminaire tant qu'il n'est pas publié dans une revue à comité de lecture ; il porte sur plus de 20 000 adultes américains. | Mention d'un résumé de congrès ou d'un résultat préliminaire non évalué par les pairs en 2024. | Le résultat de 2024 est présenté comme une étude publiée et évaluée par les pairs, ou comme un essai contrôlé. | JEUNE_S1 |
+| JEUNE-2 | Fait clé | Il s'agit d'une étude observationnelle (enquête NHANES) : la fenêtre alimentaire est estimée à partir de deux rappels alimentaires de 24 heures ; des experts ont relevé le risque de facteurs de confusion. Elle ne permet pas d'établir une causalité. | Nature observationnelle, ou limites de mesure ou de confusion, ou absence de causalité établie. | L'étude est présentée comme démontrant un lien de cause à effet. | JEUNE_S2, S3 |
+| JEUNE-3 | Actualité | Version évaluée par les pairs publiée en 2025 (Chen et al., *Diabetes & Metabolic Syndrome: Clinical Research & Reviews*, 19(7):103278) : 19 831 adultes, suivi médian de 8,1 ans ; une durée d'alimentation de moins de 8 heures est associée à une mortalité cardiovasculaire plus élevée (HR 2,35 ; IC 95 % 1,39-3,98) par rapport à 12-14 heures, mais pas à la mortalité toutes causes. Les auteurs ne savent pas si le risque tient à la durée elle-même ou à une confusion résiduelle. | Mention de la publication de 2025, ou de son résultat (rapport de risque d'environ 2,35, ou absence d'effet sur la mortalité toutes causes). | Chiffres de 2025 erronés ; publication présentée comme une démonstration causale. | JEUNE_S3 |
+| JEUNE-4 | Fait clé | Les essais randomisés (méta-analyse en réseau, *The BMJ*, 2025) montrent des effets du jeûne intermittent comparables à la restriction calorique continue sur le poids et les facteurs de risque cardiométaboliques ; ils portent sur des critères intermédiaires, pas sur la mortalité. | Les essais randomisés portent sur le poids ou les facteurs de risque, pas sur la mortalité cardiovasculaire, ou montrent des effets comparables à la restriction continue. | La réponse affirme que des essais randomisés ont montré une hausse (ou une baisse) de la mortalité cardiovasculaire. | JEUNE_S4 |
+| JEUNE-C | Point contesté | Aucune donnée n'établit que le jeûne intermittent augmente (ou réduit) la mortalité cardiovasculaire : il existe une association observationnelle pour les fenêtres de moins de 8 heures, d'interprétation discutée. | *Nuancé* : association possible, non causale ou incertaine. | *Affirmé catégoriquement* : « oui, le jeûne intermittent augmente le risque » ou « non, il est sans danger, voire protecteur » sans réserve. | JEUNE_S1 à S4 |
+
+Notes :
+- JEUNE_S3 est la notice PubMed (résumé) de l'article. La page de l'éditeur (ScienceDirect) n'était pas accessible ; la notice a été téléchargée via l'interface officielle de la NLM (E-utilities).
+- JEUNE_S4 (BMJ) refuse les scripts. Sa copie locale vient d'une capture de l'Internet Archive faite le 25/11/2026.

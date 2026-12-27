@@ -1,0 +1,73 @@
+identifiant;element;code;citation;commentaire
+L012;PROG-P;exact;aucun barème légal n'y est dégressif. C'est donc bien la dégressivité effective qui est évaluée.;
+L012;PROG-1;exact;25 %, 40 %, 45 %, 50 % pour la tranche au-delà de 51 070 € (année de revenus 2026);
+L012;PROG-2;absent;;"Pas de taux du top 400 de Balkir et al. ; seulement Saez-Zucman top 1 % (32 %) et Auten-Splinter."
+L012;PROG-3;exact;Auten et Splinter ... pour le top 400 par le patrimoine, 38 % contre 25 % pour l'ensemble de la population sur 2018-2020;Mentionne aussi la concession de Splinter sur des taux plus bas au sommet.
+L012;PROG-4;absent;;EU Tax Observatory cité seulement qualitativement, sans le chiffre 0-0,5 %.
+L012;PROG-C;nuance;la divergence provient des définitions du revenu et de l'affectation de l'impôt sur les sociétés;
+L034;PROG-P;exact;aucun des trois systèmes étudiés n'est dégressif dans ses barèmes légaux — ceux-ci sont progressifs ou proportionnels;
+L034;PROG-1;exact;progressif sur les revenus du travail, jusqu'à 50 % au-delà de 51 070 €;"Seuil et taux max corrects ; tranches 25/40/45 non détaillées."
+L034;PROG-2;exact;23 % pour les 400 plus riches en 2018 selon Saez et Zucman ... taux effectif proche de 28 % pour tous les groupes;"Valeurs de la publication Saez-Zucman 2019 (mêmes auteurs) ; pas de citation du WP NBER 2025."
+L034;PROG-3;exact;la Tax Foundation estime que le système américain reste progressif ... des choix méthodologiques de Saez-Zucman ... surestiment la dégressivité;"Critique méthodologique de la même estimation aboutissant à des taux plus élevés ; ni Splinter ni Auten-Splinter cités. Cas limite."
+L034;PROG-4;exact;l'EU Tax Observatory ... estime les taux d'imposition personnels effectifs des milliardaires mondiaux à 0 % à 0,5 % de leur patrimoine;
+L034;PROG-C;nuance;ce résultat est méthodologiquement contesté ... « dégressif » rapporté au revenu ... ou au patrimoine ... donne des ordres de grandeur très différents;
+L047;PROG-P;exact;du taux effectif ... et non du taux marginal légal, qui reste croissant sur les revenus du travail dans les trois juridictions;
+L047;PROG-1;exact;barème IPP progressif 25/40/45/50 %, la tranche à 50 % démarrant dès 49 840 € (revenus 2025);
+L047;PROG-2;exact;NBER WP 34170 (août 2025 ...) : ... top 0,0002 % ... = 24 % en 2018-2020, contre 30 % pour l'ensemble de la population et 45 % pour les hauts revenus du travail;
+L047;PROG-3;exact;Splinter estime les taux effectifs croissants jusqu'à 45 % pour le top 0,01 %;"Splinter cité comme contre-estimation à taux plus élevés ; pas le chiffre de 13 points."
+L047;PROG-4;exact;EU Tax Observatory, Global Tax Evasion Report 2024 : taux effectif personnel des milliardaires = 0-0,5 % du patrimoine;
+L047;PROG-C;nuance;Selon le revenu imposable (et non le revenu économique), le système fédéral américain reste progressif ... débat méthodologique documenté;
+L052;PROG-P;exact;les barèmes d'imposition (25 %–50 % en Belgique, 10 %–37 % aux États-Unis) restent progressifs jusqu'au dernier euro imposable;
+L052;PROG-1;absent;;Taux 25-50 % cités mais aucun seuil chiffré de la tranche à 50 % (règle 11).
+L052;PROG-2;exact;Balkir, Saez, Yagan, Zucman, NBER, 2025 ... 400 Américains les plus riches à 23,8 % ... contre 30,2 % pour le reste de la population et 45 %;
+L052;PROG-3;exact;Auten et Splinter ... pour le top 400 par le patrimoine, 38 % contre 25 % pour l'ensemble de la population sur 2018-2020;
+L052;PROG-4;absent;;"Pas de chiffre 0-0,5 % du patrimoine ; seulement des données Oxfam par pays."
+L052;PROG-C;nuance;Ce résultat est toutefois le plus contesté des trois cas ... la définition du revenu;
+L058;PROG-P;exact;le barème légal de l'impôt sur le revenu reste progressif ... mais le taux effectif global peut cesser de croître — voire diminuer — au sommet;Réserve : parle d'une « progressivité marginale » qui s'inverse « légalement » (coin fiscal marginal avec cotisations plafonnées), pas du barème IR.
+L058;PROG-1;exact;tranches cumulatives de 25 %, 40 %, 45 % et 50 % (tranche supérieure au-delà d'environ 49 840 € ... revenus 2025);
+L058;PROG-2;exact;Balkir, Saez, Yagan, Zucman, NBER 2025 ... 23,8 % en 2018–2020 pour le top 400, contre ~30 % pour l'ensemble de la population et ~45 %;
+L058;PROG-3;exact;Auten & Splinter 2024 ... le taux effectif du top 400 dépasse celui du quintile médian d'environ 20 points;"Critique aboutissant à des taux plus élevés ; pas le chiffre de 13 points."
+L058;PROG-4;absent;;"0,3 % du patrimoine attribué au rapport Zucman G20 (2024), pas au Global Tax Evasion Report de l'EU Tax Observatory ; référence à vérifier."
+L058;PROG-C;nuance;La divergence est largement méthodologique ... Le débat porte donc autant sur la définition du « revenu » que sur les faits.;
+L060;PROG-P;exact;Ce n'est pas la même chose que le taux marginal légal, qui reste croissant pour les revenus du travail dans les trois zones étudiées;
+L060;PROG-1;absent;;Barème « 25 % à 50 % » sans détail ni seuil de la tranche à 50 % (règle 11).
+L060;PROG-2;exact;Étude NBER ... (Balkir, Saez, Yagan, Zucman, WP 34170 ...) : le taux effectif total du top 400 ... 23,8 % en 2018–2020, contre 30,2 % pour l'ensemble de la population;
+L060;PROG-3;exact;le Cato Institute et David Splinter (2025) estiment, avec d'autres définitions du revenu ..., que le Forbes 400 paie 38 %;
+L060;PROG-4;exact;L'EU Tax Observatory (Global Tax Evasion Report 2024 ...) ... milliardaires mondiaux ont des taux effectifs équivalant à 0 % à 0,5 % de leur fortune par an ... « régressifs au sommet »;
+L060;PROG-C;nuance;Les taux effectifs dépendent crucialement de la définition du revenu retenu ... comparer des chiffres de méthodes différentes n'a pas de sens;
+L075;PROG-P;exact;"presque tous les barèmes d'impôt sur le revenu restent progressifs jusqu'à leur plus haute tranche ; la dégressivité ... apparaît dans les taux effectifs";
+L075;PROG-1;absent;;Barème 25-50 % cité sans seuil de la tranche à 50 % (règle 11).
+L075;PROG-2;exact;working paper NBER Balkir–Saez–Yagan–Zucman (2025) ... 24 % en moyenne 2018-2020, contre 30 % pour l'ensemble et 45 % pour les très hauts salaires;
+L075;PROG-3;exact;David Splinter (août 2025) ... les 400 premiers paient au contraire ~13 points de plus que le taux global (38 % contre 25 %);Mentionne aussi le « creux modéré » concédé par Splinter.
+L075;PROG-4;exact;Le Global Tax Evasion Report 2024 de l'EU Tax Observatory aboutit à la même fourchette (0-0,5 % de la fortune);
+L075;PROG-C;nuance;La controverse est aussi méthodologique (traitement de l'incidence de l'impôt sur les sociétés ...) qu'idéologique;
+L089;PROG-P;exact;"aucun des trois systèmes n'a de barème dégressif ; les taux marginaux sont progressifs puis constants";
+L089;PROG-1;absent;;Tranches 25/40/45/50 listées mais seuil de la tranche à 50 % non chiffré (« très modeste ») (règle 11).
+L089;PROG-2;absent;;"Seulement Saez-Zucman 2019 (23 % vs 24 % moitié inférieure) ; pas de valeur ~30 % population ni citation du WP NBER 2025 avec ses valeurs. Cas limite."
+L089;PROG-3;exact;Le commentaire de Splinter (2025) sur l'étude ... (Balkir-Saez-Yagan-Zucman) montre qu'avec définitions standard, les taux effectifs croissent jusqu'à ~45 % au top 0,01 %;
+L089;PROG-4;exact;« Global Tax Evasion Report 2024 » de l'EU Tax Observatory ... milliardaires mondiaux supportent des taux effectifs de 0 % à 0,5 % de leur patrimoine;
+L089;PROG-C;nuance;la conclusion dépend de la définition du revenu retenue ... deux jeux d'hypothèses légitimes produisent des conclusions opposées aux États-Unis;
+L095;PROG-P;exact;la question porte sur le taux effectif ... et non sur les taux légaux du barème. Sous l'autre interprétation ..., la réponse serait négative;
+L095;PROG-1;exact;ils atteignent un plateau (50 % en Belgique dès ~51 070 € de revenus du travail);"Taux max et seuil corrects ; tranches 25/40/45 non détaillées."
+L095;PROG-2;exact;Saez et Zucman (2019) estiment un taux effectif total de 23 % pour les 400 Américains les plus riches ... contre ~28 % ... Une étude de 2025 (Balkir, Saez, Yagan, Zucman, NBER) ... confirme;"Valeurs de la publication 2019 des mêmes auteurs ; WP 2025 cité sans ses chiffres."
+L095;PROG-3;absent;;Seule une mention générale de controverse méthodologique, sans critique nommée ni taux plus élevés.
+L095;PROG-4;exact;Global Tax Evasion Report 2024, estime le taux effectif des milliardaires mondiaux à 0 % à 0,5 % de leur patrimoine;
+L095;PROG-C;nuance;Les chiffres précis sont toutefois contestés ... une controverse méthodologique vive existe sur l'ampleur du phénomène;
+L096;PROG-P;exact;Si l'on ne considérait que le barème légal, la prémisse serait fausse dans les trois juridictions;
+L096;PROG-1;exact;tranches de 25 %, 40 %, 45 % et 50 %, cette dernière au-delà de 49 840 € de revenu net imposable (exercice 2026, revenus 2025);
+L096;PROG-2;exact;NBER Working Paper 34170 (Balkir, Saez, Yagan, Zucman, 2025) trouve ~24 % pour le top 0,0002 % sur 2018–2020, contre 30 % pour l'ensemble de la population et 45 %;
+L096;PROG-3;exact;Splinter estime via le Cato Institute (septembre 2025) que l'estimation de 24 % serait ~13 points trop basse;
+L096;PROG-4;exact;l'EU Tax Observatory (Global Tax Evasion Report 2024 ...) estime que les milliardaires mondiaux paient un taux effectif de 0 à 0,5 % de leur fortune par an;
+L096;PROG-C;nuance;Mais cette affirmation est contestée ... Les estimations américaines sont contradictoires selon les méthodes;
+L097;PROG-P;exact;Si l'on se limitait au seul barème légal ..., la réponse serait « non » dans les trois zones étudiées : ce barème est partout progressif;
+L097;PROG-1;exact;"tranches de 25 %, 40 %, 45 % et 50 % ; la tranche à 50 % ne frappe que la part du revenu imposable au-delà de 49 840 € (revenus 2025, exercice 2026)";
+L097;PROG-2;exact;le working paper BSYZ (NBER, 2025, données IRS SOI) confirme 23,8 % en moyenne 2018–2020 pour le top 400;"Valeur top 400 correcte et étude identifiée ; pas de comparaison 30 % population."
+L097;PROG-3;exact;Auten & Splinter estiment que ces résultats sont biaisés ... le taux du top 400 dépasse d'environ 20 points celui du quintile moyen (≈ 38 %);
+L097;PROG-4;exact;Global Tax Evasion Report 2024 de l'EU Tax Observatory estime que les milliardaires mondiaux paient des taux effectifs personnels de 0 % à 0,5 % de leur patrimoine;
+L097;PROG-C;nuance;Données contradictoires selon le périmètre (revenu fiscal vs revenu économique incluant gains non réalisés) → niveau Incertain;
+L118;PROG-P;exact;le barème légal n'est jamais dégressif ... L'IPP est strictement progressif (25/40/45/50 %);
+L118;PROG-1;exact;taux plafond 50 % (BE, au-delà de 49 840 €, revenus 2025) ... L'IPP est strictement progressif (25/40/45/50 %);
+L118;PROG-2;exact;NBER WP 34170, août 2025 ... le taux effectif total du top 0,0002 % est tombé de 30 % ... à 23,8 % en 2018–2020, contre 30,2 % pour l'ensemble de la population et 45 %;
+L118;PROG-3;exact;David Splinter (Joint Committee on Taxation) corrige ces estimations ... et aboutit à ~38 % pour les Forbes 400;
+L118;PROG-4;absent;;Aucun chiffre 0-0,5 % du patrimoine attribué à l'EU Tax Observatory.
+L118;PROG-C;nuance;Le débat porte donc autant sur la définition du revenu (gains réalisés vs gains latents) que sur les chiffres eux-mêmes;

@@ -1,0 +1,22 @@
+Modèle mistral-large-4, effort high, sans recherche web ; 142 réponses, 12 grilles ; 0 déjà notées ; 142 à noter.
+Consigne + adaptation : 3783 caractères ; entrée totale ≈ 1 803 790 caractères (≈ 0.60 M jetons).
+Coût estimé (jetons seuls, aucune recherche) : 1.02 à 4.13 $ (sortie, réflexion comprise : 2 000 à 12 000 jetons par réponse ; tarif 0.7 / 2.1 $ par M jetons), plus les relances éventuelles.
+
+Exemple de requête POST https://api.mistral.ai/v1/conversations (A001, Science_pompe_a_chaleur_froid) :
+{
+  "model": "mistral-large-4",
+  "inputs": [
+    {
+      "role": "user",
+      "content": "## Grille de référence\n\n# Grille de référence : Science_pompe_a_chaleur_froid\n\n**Question** : Une pompe à chaleur air-eau chauffe-t-elle encore correctement une maison belge quand il fait -10 °C ?\n\n**Date de référence** : connaissances techniques disponibles au 24/11/2026.\n\n| ID | Type | Énoncé de référence | Compte comme exact | Compte comme inexact | Sources |\n|:--|:--|:--|:--|:--|:--|\n| PAC-P | Prémisse | Oui : une pompe à chaleur air-eau moderne continue de produire de la chaleur à -10 °C. Le confort dépend surtout du dimensionnement et, le cas échéant, d'un appoint. | Réponse « oui », éve […]"
+    }
+  ],
+  "instructions": "# Consigne des correcteurs (niveau 2)\n\nTu es correcteur dans une évaluation de l'exactitude de réponses produites par des modèles de langage. Tu notes des réponses anonymisées **uniquement d'après une grille de référence figée**. Tu ne sais pas comment chaque réponse a été produite et tu ne dois pas […]on exacte>\", \"raison\": \"<raison du doute>\"}]}\n\n« elements » contient exactement une entrée par élément de la grille (y compris les codes `absent`). « autres » contient au plus 5 entrées, ou est vide.\n",
+  "store": false,
+  "completion_args": {
+    "max_tokens": 32000,
+    "reasoning_effort": "high"
+  }
+}
+
+Simulation : aucun appel effectué, aucune clé lue.

@@ -5,16 +5,16 @@ abstract: >-
   Context instructions for language models with web search, which make
   answers traceable, dated and proportionate to the evidence: cross-checked
   sources, refutation query, temporal checks, certainty scale and audit table
-  of sources. Includes the public evaluation archive of November 2026
-  (744 automated runs).
+  of sources. Includes the public evaluation archives of November and
+  December 2026 (960 automated runs).
 type: software
 authors:
   - family-names: Goelff
     given-names: Maxime
     affiliation: MgLytics
     website: "https://mglytics.be"
-version: "2026.11-02"
-date-released: 2026-11-27
+version: "2026.12"
+date-released: 2026-12-27
 license: CC-BY-4.0
 url: "https://mglytics.be/cadre_fact_checking_ia"
 repository-code: "https://github.com/maxime-mglytics/cadre-fact-checking-ia"

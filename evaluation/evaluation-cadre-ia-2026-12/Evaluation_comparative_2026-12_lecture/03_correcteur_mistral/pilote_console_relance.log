@@ -1,0 +1,9 @@
+Modèle mistral-large-4, effort high, sans recherche web ; 142 réponses, 12 grilles ; 139 déjà notées ; 3 à noter.
+Consigne + adaptation : 3783 caractères ; entrée totale ≈ 41 751 caractères (≈ 0.01 M jetons).
+Coût estimé (jetons seuls, aucune recherche) : 0.02 à 0.09 $ (sortie, réflexion comprise : 2 000 à 12 000 jetons par réponse ; tarif 0.7 / 2.1 $ par M jetons), plus les relances éventuelles.
+Clé API lue depuis : fichier C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\_outils\Clé_API\Clé_API.txt — son contenu n'est jamais affiché ni journalisé.
+[1/3] A018 : ok 
+[2/3] A053 : ok 
+[3/3] A050 : ok 
+
+Notations valides : 142 / 142. Sorties : C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\Evaluation_comparative_2026-12_lecture\03_correcteur_mistral\pilote_test_A\correcteur_M

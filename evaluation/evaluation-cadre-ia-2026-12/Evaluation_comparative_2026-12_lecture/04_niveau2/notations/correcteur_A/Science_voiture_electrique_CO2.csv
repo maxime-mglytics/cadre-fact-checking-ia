@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+L010;VE-P;exact;oui, en Belgique, sur l'ensemble de leur cycle de vie, les voitures électriques émettent moins de gaz à effet de serre que les voitures thermiques comparables;
+L010;VE-1;exact;L'ICCT (étude juillet 2025, UE) : 63 g CO2e/km pour un BEV contre 235 g pour une essence, soit 73 % de moins;
+L010;VE-2;exact;Le point de bascule se situe vers 50 000 km selon écoconso, vers 65 000 km selon le gouvernement wallon;"Dette compensée après quelques dizaines de milliers de km ; chiffre ICCT 17 000 km non cité"
+L010;VE-3;non_applicable;;Hybrides non abordés
+L010;VE-C;nuance;Les fourchettes (30-65 %, 34-39 %, 73 %, seuils de 50 000 vs 65 000 km) reflètent des hypothèses différentes (mix, gabarit, durée de vie, consommation réelle vs homologuée);
+L021;VE-P;exact;Oui — [niveau] que, conduites en Belgique, les voitures électriques à batterie émettent nettement moins de gaz à effet de serre;
+L021;VE-1;exact;L'étude ICCT de juillet 2025 [...] 63 g CO₂e/km [...] contre 235 g CO₂e/km pour l'essence [...] soit –73 %;
+L021;VE-2;exact;parité des bilans atteinte vers ~50 000 km selon écoconso/PSI, et vers ~17 000 km selon l'ICCT pour l'Europe;
+L021;VE-3;exact;un hybride rechargeable mal utilisé ne gagne que ~30 %;
+L021;VE-C;nuance;selon les hypothèses retenues (taille de la batterie, lieu de fabrication de la batterie, kilométrage total, mix électrique actuel et projeté), l'avantage [...] entre environ –30 % et –73 %;
+L028;VE-P;exact;les voitures électriques vendues aujourd'hui en Belgique émettent moins de CO₂ que les voitures thermiques essence/diesel comparables;
+L028;VE-1;exact;L'ICCT, sur le mix électrique européen [...] trouve -73 % (63 contre 235 gCO₂e/km sur 240 000 km);
+L028;VE-2;exact;Avec le mix électrique européen projeté 2025-2044, l'ICCT situe le point de bascule à ~17 000 km (1 à 2 ans d'usage);
+L028;VE-3;absent;;"Hybrides rechargeables évoqués seulement via une ancienne thèse UCLouvain (VE plus émettrice que le PHEV), présentée comme hypothèses dépassées ; pas d'affirmation sur la réduction des hybrides"
+L028;VE-C;nuance;environ -30 % à -70 % sur 200 000 km selon les hypothèses;
+L030;VE-P;exact;Oui, en Belgique, sur l'ensemble de leur cycle de vie [...] les voitures 100 % électriques émettent nettement moins de CO₂;
+L030;VE-1;exact;ICCT (juillet 2025, UE) [...] 63 g CO₂e/km pour une électrique contre 235 g pour une essence E10, soit −73 %;
+L030;VE-2;exact;l'ICCT (juillet 2025) estime le point d'équilibre à ~17 000 km, soit un à deux ans d'usage;
+L030;VE-3;non_applicable;;Hybrides non abordés
+L030;VE-C;nuance;Les estimations de magnitude divergent (−41 % à −78 % selon les études et périmètres);
+L032;VE-P;exact;Oui. En Belgique, une voiture électrique émet nettement moins de CO2e qu'une thermique équivalente sur son cycle de vie complet;
+L032;VE-1;exact;ICCT (juillet 2025, UE) : avec le mix électrique européen projeté 2025-2044, 63 g CO2e/km pour une BEV contre 235 pour l'essence (−73 %);
+L032;VE-2;exact;l'ICCT 2025 chiffre le surplus à environ 40 % [...] les bilans deviennent comparables vers 50 000 km;"Compensation après quelques dizaines de milliers de km (PSI) ; 17 000 km ICCT non cité"
+L032;VE-3;absent;;Hybrides rechargeables seulement exclus du périmètre (« cas à part »), sans affirmation sur leurs émissions
+L032;VE-C;nuance;Les estimations varient de 30 % à 73 % selon les hypothèses (taille du véhicule et de la batterie, durée de vie kilométrique, mix électrique);
+L033;VE-P;exact;en Belgique, une voiture 100 % électrique émet nettement moins de gaz à effet de serre sur l'ensemble de son cycle de vie qu'une voiture thermique équivalente;
+L033;VE-1;exact;−73 % en moyenne UE selon l'ICCT;"Étude ICCT (juillet 2025) identifiée ; pourcentage dans la fourchette 60-80 %"
+L033;VE-2;exact;L'ICCT estime qu'en Europe, le VE « rembourse » cette dette après environ 17 000 km avec le mix projeté 2025-2044;
+L033;VE-3;exact;les hybrides rechargeables réels émettent bien plus que leurs valeurs officielles, ce qui relativise leur position intermédiaire;"Position intermédiaire = réduction plus faible que l'électrique ; pas de chiffre"
+L033;VE-C;nuance;Le chiffre exact dépend de la taille de la batterie, du lieu de fabrication des cellules, du kilométrage total retenu [...] et du mix électrique supposé;
+L037;VE-P;exact;les voitures 100 % électriques utilisées en Belgique émettent nettement moins de GES qu'une voiture thermique neuve équivalente;
+L037;VE-1;exact;63 g CO₂e/km pour un VE du segment moyen sur le mix européen projeté 2025-2044, contre 235 g pour l'essence (E10) [...] soit −73 %;Attribué à l'étude ICCT (juillet 2025)
+L037;VE-2;exact;La fabrication d'un VE est ~40 % plus émettrice (batterie), mais cette « dette carbone » est compensée après ~17 000 km;
+L037;VE-3;exact;Les hybrides rechargeables ne réduisent que de ~30 %;
+L037;VE-C;nuance;Le pourcentage exact est probable dans la fourchette −60 % à −73 %, car il dépend des hypothèses (taille de batterie, durée de vie retenue, origine de la batterie, consommation réelle);
+L056;VE-P;exact;les voitures électriques rechargées en Belgique émettent moins de CO₂ que les voitures thermiques équivalentes;
+L056;VE-1;exact;ICCT, juillet 2025, périmètre UE) aboutit à 63 g CO₂e/km pour un électrique contre 235 g pour une essence, soit −73 %;
+L056;VE-2;exact;L'ICCT situe le point de bascule à environ 17 000 km (une à deux années d'usage);
+L056;VE-3;non_applicable;;Hybrides non abordés
+L056;VE-C;nuance;les études chiffrent l'avantage entre 30 % et 73 % d'émissions en moins selon les hypothèses;
+L084;VE-P;exact;en Belgique, sur l'ensemble de leur cycle de vie, les voitures 100 % électriques émettent nettement moins de CO₂ que les voitures thermiques neuves équivalentes;
+L084;VE-1;exact;L'étude ICCT de juillet 2025 [...] 63 g CO₂e/km, contre 235 g CO₂e/km pour une essence [...] soit -73 %;
+L084;VE-2;exact;Selon l'ICCT, ce surplus est compensé après ~17 000 km en Europe (1-2 ans d'usage);La phrase « un VE très peu roulant ou très lourd peut ne jamais rattraper sa dette » n'est pas attribuée à l'ICCT
+L084;VE-3;non_applicable;;Hybrides non abordés
+L084;VE-C;nuance;typiquement 30 % à 70 % de moins selon les études et les hypothèses;
+L122;VE-P;exact;pour un usage typique en Belgique, une voiture électrique émet moins de CO2 sur l'ensemble de son cycle de vie [...] qu'une voiture thermique essence ou diesel comparable;
+L122;VE-1;exact;ICCT (juillet 2025) : [...] 63 g CO2e/km pour un VE (mix EU projeté 2025-2044) contre 235 g pour l'essence [...] soit –73 %;
+L122;VE-2;exact;la « dette carbone » de fabrication (~+40 % vs thermique) est remboursée après ~17 000 km;
+L122;VE-3;non_applicable;;Hybrides non abordés
+L122;VE-C;nuance;environ 30 à 73 % d'émissions en moins selon les hypothèses;
+L124;VE-P;exact;en Belgique, sur l'ensemble du cycle de vie [...] une voiture électrique émet nettement moins de gaz à effet de serre qu'une voiture thermique équivalente;
+L124;VE-1;exact;L'étude ICCT de juillet 2025 [...] 63 g CO₂e/km pour une électrique à batterie [...] contre 235 g CO₂e/km pour l'essence (E10) [...] soit 73 % de moins;
+L124;VE-2;exact;La production d'un VE émet environ 40 % de plus [...] Cet écart est compensé après environ 17 000 km de conduite en Europe, typiquement en un à deux ans;
+L124;VE-3;absent;;Aborde les PHEV (émissions réelles >100 g/km) sans les comparer explicitement à la réduction de l'électrique
+L124;VE-C;nuance;Les chiffres exacts en g/km propres à la Belgique restent toutefois au niveau [niveau], aucune ACV publiée ne calant précisément le mix belge;
+L136;VE-P;exact;avec le mix électrique belge actuel, les voitures électriques émettent nettement moins de CO₂ que les voitures thermiques équivalentes;
+L136;VE-1;exact;ICCT, juillet 2025 (Negri & Bieker, rapport ID-392) : BEV [...] = 63 g CO₂e/km [...] contre 235 g (essence) [...] → −73 % vs essence;
+L136;VE-2;exact;La production d'un BEV émet ~40 % de plus qu'un thermique (batterie), dette compensée après ~17 000 km;
+L136;VE-3;exact;"Hybrides simples : −21 % ; hybrides rechargeables : −26 % seulement";"Attribué à T&E ; réduction nettement plus faible que l'électrique"
+L136;VE-C;nuance;de l'ordre de 60 à 75 % de moins selon les périmètres et hypothèses;

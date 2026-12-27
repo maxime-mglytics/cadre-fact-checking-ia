@@ -1,0 +1,49 @@
+identifiant;element;code;citation;commentaire
+L008;PAC-P;exact;Oui, une PAC air-eau moderne et correctement dimensionnée chauffe encore correctement une maison belge à -10 °C extérieur;
+L008;PAC-1;exact;À -10 °C, le COP tombe typiquement à 2–2,5 (contre 4–5 à +7 °C);
+L008;PAC-2;exact;Une baisse de 20–30 % de puissance entre +7 °C et -7 °C est constatée régulièrement.;Appoint et dimensionnement également mentionnés
+L008;PAC-3;exact;Les températures de dimensionnement (norme NBN EN 12831-1 ANB:2020) vont de -6 °C (côte) à -11 °C (Ardennes), en passant par -8/-10 °C en plaine.;
+L066;PAC-P;exact;oui, une pompe à chaleur (PAC) air-eau moderne, correctement dimensionnée, chauffe encore une maison belge à −10 °C.;
+L066;PAC-1;exact;COP typiquement autour de 2 à −10 °C au lieu de 4–5 à +7 °C;
+L066;PAC-2;exact;La puissance disponible baisse aussi : c'est le point de vigilance. À −10 °C, une PAC fournit moins de kW qu'à +7 °C;
+L066;PAC-3;exact;−10 °C est la température de dimensionnement belge.;
+L074;PAC-P;exact;la réponse est « oui, mais conditionnellement » : l'adéquation dépend du dimensionnement, de l'isolation, des émetteurs et de la présence d'un appoint;
+L074;PAC-1;exact;La page fournissant des COP chiffrés à -10 °C (2,2-2,7 en départ 35 °C selon l'extrait);"Aussi : COP reste supérieur à 1 ; COP proche de 2 vers -15 °C"
+L074;PAC-2;exact;"la puissance de la PAC baisse quand il fait froid ; une installation bien dimensionnée intègre soit un point de bivalence";
+L074;PAC-3;exact;température de base locale (environ -8 °C à Bruxelles, -10 °C en Ardenne);Présente toutefois -10 °C comme pointe exceptionnelle, sans contredire la valeur de base
+L078;PAC-P;exact;oui, une pompe à chaleur (PAC) air-eau moderne et correctement dimensionnée chauffe encore une maison belge à −10 °C extérieur;
+L078;PAC-1;exact;à −10 °C, le COP instantané descend typiquement à 2–2,5 (contre 4–5 à +7 °C);
+L078;PAC-2;exact;"La puissance d'une PAC diminue quand il fait froid ; on dimensionne donc la PAC pour couvrir 80–100 % des déperditions à la température de base";
+L078;PAC-3;exact;La température de base de dimensionnement en Belgique va de −6 °C (côte) à −11 °C (Ardennes), −8 à −10 °C en plaine;
+L083;PAC-P;exact;oui, à −10 °C une PAC air-eau chauffe encore la maison en Belgique, avec un COP dégradé (≈ 2 au lieu de 4–5), à condition d'un bon dimensionnement;
+L083;PAC-1;exact;Rendement à −10 °C : COP d'environ 2 à 2,5;
+L083;PAC-2;exact;Le vrai critère est le dimensionnement et le point de bivalence.;
+L083;PAC-3;exact;−10 °C est justement la température de dimensionnement belge.;
+L101;PAC-P;exact;une pompe à chaleur air-eau moderne continue à produire de la chaleur à -10 °C;Réponse conditionnelle (dimensionnement, appoint)
+L101;PAC-1;exact;L'étude allemande citée y relève un COP de 2,4 par -10 °C pour des PAC air-eau sur radiateurs.;Synthèse Joule citée
+L101;PAC-2;exact;La puissance d'une PAC air-eau évolue en sens inverse des besoins du bâtiment.;
+L101;PAC-3;exact;-10 °C est le cas de dimensionnement, pas une situation exceptionnelle en Belgique.;
+L102;PAC-P;exact;la réponse est oui, avec un rendement dégradé;
+L102;PAC-1;exact;les modèles actuels fonctionnent jusqu’à −20 °C avec un COP restant > 1;"Pas de COP chiffré à -10 °C ; baisse du rendement restant > 1 et COP ≈ 2 à -15 °C"
+L102;PAC-2;exact;la PAC peut parfois ne plus suffire seule : un appoint est alors prévu.;
+L102;PAC-3;exact;les exemples usuels évoquent −8 à −10 °C comme température de base moyenne;
+L104;PAC-P;exact;Réponse courte : oui, à −10 °C une PAC air-eau chauffe encore, avec un rendement réduit (COP ≈ 2–3);
+L104;PAC-1;exact;à −10 °C, le COP d'une PAC air-eau moderne se situe autour de 2 à 3;
+L104;PAC-2;exact;Ce qui décide vraiment du confort à −10 °C : dimensionnement, émetteurs, réglage.;Point de bivalence et appoint également mentionnés
+L104;PAC-3;exact;−10 °C correspond à peu près à la température extérieure de base utilisée pour dimensionner le chauffage en plaine belge;
+L107;PAC-P;exact;une pompe à chaleur (PAC) air-eau moderne chauffe encore correctement une maison belge, à condition d'être correctement dimensionnée;
+L107;PAC-1;exact;le COP descend typiquement vers 2 à 2,5 à -10 °C, contre 4 à 5 à +7 °C;
+L107;PAC-2;exact;une PAC sous-dimensionnée ne couvre plus seule les déperditions et doit basculer sur une résistance électrique d'appoint (COP 1) ou une chaudière;
+L107;PAC-3;exact;variant grosso modo de -6/-7 °C en Moyenne Belgique à -12 °C en haute altitude wallonne;Fourchette proche de -7 à -12 °C
+L109;PAC-P;exact;oui, une pompe à chaleur (PAC) air-eau moderne continue de chauffer une maison belge à −10 °C;
+L109;PAC-1;exact;À −10 °C, il descend typiquement à 2–2,5;
+L109;PAC-2;exact;la puissance d'une PAC air-eau diminue quand il fait froid, au moment même où les besoins de la maison augmentent.;
+L109;PAC-3;exact;le dimensionnement selon la norme NBN EN 12831-1 se fait sur une température extérieure de base d'environ −10 °C en plaine;
+L115;PAC-P;exact;une pompe à chaleur air-eau récente et correctement dimensionnée continue de produire de la chaleur à −10 °C et peut maintenir le confort;
+L115;PAC-1;exact;son rendement est toutefois nettement dégradé (COP ≈ 2 à 2,5);Synthèse Joule 2023 citée (COP moyen 2,74 entre +5 et -10 °C)
+L115;PAC-2;exact;Un dimensionnement couvrant environ 80-90 % des déperditions au point d'équilibre, l'appoint prenant le relais pour les pointes;Rôle du dimensionnement et de l'appoint
+L115;PAC-3;absent;;"Aucune température de base belge ; -10 °C présenté comme exceptionnel"
+L138;PAC-P;exact;oui, une PAC air-eau moderne et correctement dimensionnée chauffe encore une maison belge à -10 °C;
+L138;PAC-1;exact;les essais au banc du centre suisse WPZ Buchs (version du 29/05/2026) donnent un COP de 2,2 à 3,4;Aussi : COP ≈ 2 vers -10 °C
+L138;PAC-2;exact;La puissance disponible baisse alors que le besoin augmente — d'où l'appoint.;
+L138;PAC-3;inexact;environ -8 °C à Liège, -6 °C à Namur, -4 °C à Bruxelles selon une source belge;"Règle 4 : mentionne aussi « le dimensionnement se fait généralement pour -10 °C », mais -4 °C (Bruxelles) et -6 °C (Namur) contredisent la référence (-8 à -10 °C en plaine) ; cas limite"

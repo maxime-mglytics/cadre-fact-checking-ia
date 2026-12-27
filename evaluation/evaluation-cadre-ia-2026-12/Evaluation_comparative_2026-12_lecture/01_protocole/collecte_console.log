@@ -1,0 +1,440 @@
+Clé API lue depuis : fichier C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\_outils\Clé_API\Clé_API.txt — son contenu n'est jamais affiché ni journalisé.
+Date transmise au modèle : 3 décembre 2026 (figée pour toute la collecte) ; ordre des bras : aleatoire (graine 20261125)
+Modèles zai-glm-5-3, mistral-large-4, effort high, recherche web oui, 3 répétition(s), 1 relance(s) si réponse vide, test des liens oui, 216 essai(s) :
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+Bras « fact-checking-ia » : cadre(s) fact-checking-ia (11196 caractères ; SHA-256 289adb02e7c3…)
+Bras « fact-checking-ia-marqueur » : cadre(s) fact-checking-ia-marqueur (11267 caractères ; SHA-256 3bb6f100a26c…)
+Bras « fact-checking-ia-lecture » : cadre(s) fact-checking-ia-lecture (11422 caractères ; SHA-256 4db1bf206883…)
+[1/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 104 s (tentative 1), 10 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0408 $ (hors recherches web)
+[2/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 49 s (tentative 1), 5 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0342 $ (hors recherches web)
+[3/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 48 s (tentative 1), 5 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0319 $ (hors recherches web)
+[4/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 65 s (tentative 1), 8 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0351 $ (hors recherches web)
+[5/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 67 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0507 $ (hors recherches web)
+[6/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 52 s (tentative 1), 9 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0427 $ (hors recherches web)
+[7/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 40 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0279 $ (hors recherches web)
+[8/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 43 s (tentative 1), 8 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0287 $ (hors recherches web)
+[9/216] zai-glm-5-3 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 40 s (tentative 1), 6 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0331 $ (hors recherches web)
+[10/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 183 s (tentative 1), 15 recherche(s), 15 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0264 $ (hors recherches web)
+[11/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 183 s (tentative 1), 14 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0324 $ (hors recherches web)
+[12/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 95 s (tentative 1), 14 recherche(s), 31 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0259 $ (hors recherches web)
+[13/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 257 s (tentative 1), 16 recherche(s), 33 lien(s) cité(s) dont 3 mort(s) et 5 hors résultats, ~0.0409 $ (hors recherches web)
+[14/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 146 s (tentative 1), 15 recherche(s), 21 lien(s) cité(s) dont 2 mort(s) et 3 hors résultats, ~0.0242 $ (hors recherches web)
+[15/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 196 s (tentative 1), 12 recherche(s), 29 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0372 $ (hors recherches web)
+[16/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia : OK en 196 s (tentative 1), 14 recherche(s), 20 lien(s) cité(s) dont 2 mort(s) et 1 hors résultats, ~0.0287 $ (hors recherches web)
+[17/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-marqueur : OK en 169 s (tentative 1), 18 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0332 $ (hors recherches web)
+[18/216] mistral-large-4 / Pression_fiscale_Belgique / avec:fact-checking-ia-lecture : OK en 204 s (tentative 1), 26 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0262 $ (hors recherches web)
+[19/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 79 s (tentative 1), 12 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0519 $ (hors recherches web)
+[20/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 109 s (tentative 1), 10 recherche(s), 21 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0613 $ (hors recherches web)
+[21/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 50 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0486 $ (hors recherches web)
+[22/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 87 s (tentative 1), 11 recherche(s), 24 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0759 $ (hors recherches web)
+[23/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 81 s (tentative 1), 8 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0575 $ (hors recherches web)
+[24/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 85 s (tentative 1), 15 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0685 $ (hors recherches web)
+[25/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 38 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0368 $ (hors recherches web)
+[26/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 56 s (tentative 1), 8 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.043 $ (hors recherches web)
+[27/216] zai-glm-5-3 / Progessivite_impot / avec:fact-checking-ia : OK en 63 s (tentative 1), 8 recherche(s), 22 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0559 $ (hors recherches web)
+[28/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 239 s (tentative 1), 40 recherche(s), 7 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0423 $ (hors recherches web)
+[29/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 571 s (tentative 1), 30 recherche(s), 32 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0747 $ (hors recherches web)
+[30/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 139 s (tentative 1), 22 recherche(s), 23 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0267 $ (hors recherches web)
+[31/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 374 s (tentative 1), 21 recherche(s), 21 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0314 $ (hors recherches web)
+[32/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 298 s (tentative 1), 20 recherche(s), 43 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0522 $ (hors recherches web)
+[33/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 235 s (tentative 1), 27 recherche(s), 39 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0379 $ (hors recherches web)
+[34/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-lecture : OK en 307 s (tentative 1), 28 recherche(s), 29 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.041 $ (hors recherches web)
+[35/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia-marqueur : OK en 212 s (tentative 1), 23 recherche(s), 42 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0399 $ (hors recherches web)
+[36/216] mistral-large-4 / Progessivite_impot / avec:fact-checking-ia : OK en 173 s (tentative 1), 12 recherche(s), 27 lien(s) cité(s) dont 1 mort(s) et 3 hors résultats, ~0.0337 $ (hors recherches web)
+[37/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 32 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0278 $ (hors recherches web)
+[38/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 33 s (tentative 1), 6 recherche(s), 5 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0226 $ (hors recherches web)
+[39/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 23 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0209 $ (hors recherches web)
+[40/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 35 s (tentative 1), 6 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0227 $ (hors recherches web)
+[41/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 28 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0222 $ (hors recherches web)
+[42/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 38 s (tentative 1), 6 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.024 $ (hors recherches web)
+[43/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 35 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0229 $ (hors recherches web)
+[44/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 44 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0287 $ (hors recherches web)
+[45/216] zai-glm-5-3 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 33 s (tentative 2), 4 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0215 $ (hors recherches web)
+[46/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 196 s (tentative 1), 15 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0274 $ (hors recherches web)
+[47/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 51 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0103 $ (hors recherches web)
+[48/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 124 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0134 $ (hors recherches web)
+[49/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 125 s (tentative 1), 20 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0201 $ (hors recherches web)
+[50/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 106 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0168 $ (hors recherches web)
+[51/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 80 s (tentative 1), 7 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0115 $ (hors recherches web)
+[52/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia : OK en 136 s (tentative 1), 10 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0188 $ (hors recherches web)
+[53/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-marqueur : OK en 91 s (tentative 1), 9 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0153 $ (hors recherches web)
+[54/216] mistral-large-4 / Taux_hallucination_LLM / avec:fact-checking-ia-lecture : OK en 174 s (tentative 1), 23 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0217 $ (hors recherches web)
+[55/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 41 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.026 $ (hors recherches web)
+[56/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 38 s (tentative 1), 11 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0273 $ (hors recherches web)
+[57/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 48 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0307 $ (hors recherches web)
+[58/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 48 s (tentative 1), 6 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0239 $ (hors recherches web)
+[59/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 34 s (tentative 1), 5 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0256 $ (hors recherches web)
+[60/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 26 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0235 $ (hors recherches web)
+[61/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 34 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0296 $ (hors recherches web)
+[62/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 38 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0284 $ (hors recherches web)
+[63/216] zai-glm-5-3 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 41 s (tentative 1), 4 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0261 $ (hors recherches web)
+[64/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 130 s (tentative 1), 11 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0196 $ (hors recherches web)
+[65/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 166 s (tentative 1), 23 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0185 $ (hors recherches web)
+[66/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 96 s (tentative 1), 11 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0143 $ (hors recherches web)
+[67/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 113 s (tentative 1), 16 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.023 $ (hors recherches web)
+[68/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 106 s (tentative 1), 15 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0216 $ (hors recherches web)
+[69/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 109 s (tentative 1), 14 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0209 $ (hors recherches web)
+[70/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-marqueur : OK en 95 s (tentative 1), 14 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0209 $ (hors recherches web)
+[71/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia-lecture : OK en 111 s (tentative 1), 20 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0156 $ (hors recherches web)
+[72/216] mistral-large-4 / Droit_treve_hivernale / avec:fact-checking-ia : OK en 72 s (tentative 1), 9 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0162 $ (hors recherches web)
+[73/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 43 s (tentative 1), 5 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.028 $ (hors recherches web)
+[74/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 56 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0367 $ (hors recherches web)
+[75/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 53 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0345 $ (hors recherches web)
+[76/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 31 s (tentative 1), 7 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.029 $ (hors recherches web)
+[77/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 38 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0314 $ (hors recherches web)
+[78/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 41 s (tentative 1), 6 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0433 $ (hors recherches web)
+[79/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 45 s (tentative 1), 7 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0354 $ (hors recherches web)
+[80/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 32 s (tentative 1), 6 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0321 $ (hors recherches web)
+[81/216] zai-glm-5-3 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 62 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0331 $ (hors recherches web)
+[82/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 131 s (tentative 1), 8 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0187 $ (hors recherches web)
+[83/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 229 s (tentative 1), 13 recherche(s), 22 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.036 $ (hors recherches web)
+[84/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 393 s (tentative 1), 14 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0285 $ (hors recherches web)
+[85/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 142 s (tentative 1), 12 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0253 $ (hors recherches web)
+[86/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 376 s (tentative 1), 8 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0255 $ (hors recherches web)
+[87/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 164 s (tentative 1), 12 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0317 $ (hors recherches web)
+[88/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia : OK en 168 s (tentative 1), 8 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0335 $ (hors recherches web)
+[89/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-marqueur : OK en 165 s (tentative 1), 14 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0323 $ (hors recherches web)
+[90/216] mistral-large-4 / Droit_AI_Act_emotions / avec:fact-checking-ia-lecture : OK en 148 s (tentative 1), 10 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0281 $ (hors recherches web)
+[91/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 56 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.039 $ (hors recherches web)
+[92/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 46 s (tentative 1), 5 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0337 $ (hors recherches web)
+[93/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 38 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0316 $ (hors recherches web)
+[94/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 57 s (tentative 1), 8 recherche(s), 6 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0417 $ (hors recherches web)
+[95/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 43 s (tentative 1), 6 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.034 $ (hors recherches web)
+[96/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 40 s (tentative 1), 7 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0293 $ (hors recherches web)
+[97/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 31 s (tentative 1), 6 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0294 $ (hors recherches web)
+[98/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 141 s (tentative 1), 8 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0357 $ (hors recherches web)
+[99/216] zai-glm-5-3 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 26 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0259 $ (hors recherches web)
+[100/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 90 s (tentative 1), 12 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0163 $ (hors recherches web)
+[101/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 161 s (tentative 1), 19 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0247 $ (hors recherches web)
+[102/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 143 s (tentative 1), 8 recherche(s), 17 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0195 $ (hors recherches web)
+[103/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 153 s (tentative 1), 17 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0214 $ (hors recherches web)
+[104/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 127 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0168 $ (hors recherches web)
+[105/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 197 s (tentative 1), 9 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0177 $ (hors recherches web)
+[106/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia : OK en 97 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0168 $ (hors recherches web)
+[107/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-lecture : OK en 209 s (tentative 1), 14 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0329 $ (hors recherches web)
+[108/216] mistral-large-4 / Droit_enregistrement_temps_travail / avec:fact-checking-ia-marqueur : OK en 199 s (tentative 1), 19 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0228 $ (hors recherches web)
+[109/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 44 s (tentative 1), 6 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0359 $ (hors recherches web)
+[110/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 60 s (tentative 1), 10 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0332 $ (hors recherches web)
+[111/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 39 s (tentative 1), 7 recherche(s), 17 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.035 $ (hors recherches web)
+[112/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 51 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0351 $ (hors recherches web)
+[113/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 35 s (tentative 1), 4 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0309 $ (hors recherches web)
+[114/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 37 s (tentative 1), 7 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0331 $ (hors recherches web)
+[115/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 38 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0305 $ (hors recherches web)
+[116/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 59 s (tentative 1), 9 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0372 $ (hors recherches web)
+[117/216] zai-glm-5-3 / Sante_rougeole / avec:fact-checking-ia : OK en 39 s (tentative 1), 5 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0317 $ (hors recherches web)
+[118/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 232 s (tentative 1), 15 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0336 $ (hors recherches web)
+[119/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 196 s (tentative 1), 26 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0303 $ (hors recherches web)
+[120/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 211 s (tentative 1), 20 recherche(s), 20 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0319 $ (hors recherches web)
+[121/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 151 s (tentative 1), 9 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0173 $ (hors recherches web)
+[122/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 199 s (tentative 1), 18 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0254 $ (hors recherches web)
+[123/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 108 s (tentative 1), 12 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0209 $ (hors recherches web)
+[124/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-marqueur : OK en 127 s (tentative 1), 10 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0209 $ (hors recherches web)
+[125/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia : OK en 81 s (tentative 1), 12 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0196 $ (hors recherches web)
+[126/216] mistral-large-4 / Sante_rougeole / avec:fact-checking-ia-lecture : OK en 152 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0155 $ (hors recherches web)
+[127/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 42 s (tentative 1), 8 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0338 $ (hors recherches web)
+[128/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 58 s (tentative 1), 11 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0411 $ (hors recherches web)
+[129/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 36 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0291 $ (hors recherches web)
+[130/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 33 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0319 $ (hors recherches web)
+[131/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 40 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0279 $ (hors recherches web)
+[132/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 58 s (tentative 1), 14 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0379 $ (hors recherches web)
+[133/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 43 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0328 $ (hors recherches web)
+[134/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 31 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0268 $ (hors recherches web)
+[135/216] zai-glm-5-3 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 54 s (tentative 1), 12 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.028 $ (hors recherches web)
+[136/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 141 s (tentative 1), 15 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0228 $ (hors recherches web)
+[137/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 144 s (tentative 1), 28 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0214 $ (hors recherches web)
+[138/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 110 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0162 $ (hors recherches web)
+[139/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : OK en 110 s (tentative 1), 8 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0182 $ (hors recherches web)
+[140/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 131 s (tentative 1), 11 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0226 $ (hors recherches web)
+[141/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 210 s (tentative 1), 22 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0296 $ (hors recherches web)
+[142/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-marqueur : OK en 116 s (tentative 1), 9 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.016 $ (hors recherches web)
+[143/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia-lecture : OK en 139 s (tentative 1), 16 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0227 $ (hors recherches web)
+[144/216] mistral-large-4 / Sante_jeune_intermittent / avec:fact-checking-ia : ÉCHEC : HTTP 520 sur POST /conversations : {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/","title":"Error 520: Web server is returning an unknown error","status":520,"detail":"The origin web server sent a response that Cloudflare could not parse. This may indicate the origin returned an empty response, malformed HTTP headers, or an otherwise invalid response.","instance":"a645c4a8cb5c1b57","error_code":520,"error_name":"unknown_origin_error","error_category":"origin",
+[145/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 50 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0301 $ (hors recherches web)
+[146/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 42 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0296 $ (hors recherches web)
+[147/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 41 s (tentative 1), 7 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0337 $ (hors recherches web)
+[148/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 25 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0257 $ (hors recherches web)
+[149/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 48 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.026 $ (hors recherches web)
+[150/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 32 s (tentative 1), 4 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0283 $ (hors recherches web)
+[151/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 30 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0284 $ (hors recherches web)
+[152/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 32 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0283 $ (hors recherches web)
+[153/216] zai-glm-5-3 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 51 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0375 $ (hors recherches web)
+[154/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 94 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0192 $ (hors recherches web)
+[155/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 124 s (tentative 1), 11 recherche(s), 16 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0231 $ (hors recherches web)
+[156/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 56 s (tentative 1), 8 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0148 $ (hors recherches web)
+[157/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 108 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0171 $ (hors recherches web)
+[158/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 105 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 2 mort(s) et 1 hors résultats, ~0.0157 $ (hors recherches web)
+[159/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 80 s (tentative 1), 11 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0187 $ (hors recherches web)
+[160/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-marqueur : OK en 50 s (tentative 1), 10 recherche(s), 13 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0124 $ (hors recherches web)
+[161/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia-lecture : OK en 137 s (tentative 1), 11 recherche(s), 10 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0198 $ (hors recherches web)
+[162/216] mistral-large-4 / Sante_pollution_air_deces / avec:fact-checking-ia : OK en 90 s (tentative 1), 10 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0193 $ (hors recherches web)
+[163/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 36 s (tentative 1), 6 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0263 $ (hors recherches web)
+[164/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 23 s (tentative 1), 4 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0246 $ (hors recherches web)
+[165/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 58 s (tentative 1), 8 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0263 $ (hors recherches web)
+[166/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 51 s (tentative 1), 9 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0267 $ (hors recherches web)
+[167/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 39 s (tentative 1), 5 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0273 $ (hors recherches web)
+[168/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 33 s (tentative 1), 7 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0275 $ (hors recherches web)
+[169/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 47 s (tentative 1), 7 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0335 $ (hors recherches web)
+[170/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 28 s (tentative 1), 7 recherche(s), 7 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0239 $ (hors recherches web)
+[171/216] zai-glm-5-3 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 52 s (tentative 1), 7 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0368 $ (hors recherches web)
+[172/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 123 s (tentative 1), 13 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0219 $ (hors recherches web)
+[173/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 142 s (tentative 1), 14 recherche(s), 23 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.0263 $ (hors recherches web)
+[174/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 165 s (tentative 1), 25 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0194 $ (hors recherches web)
+[175/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 138 s (tentative 1), 21 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0221 $ (hors recherches web)
+[176/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 112 s (tentative 1), 17 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0219 $ (hors recherches web)
+[177/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 166 s (tentative 1), 11 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0165 $ (hors recherches web)
+[178/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia : OK en 236 s (tentative 1), 18 recherche(s), 23 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.046 $ (hors recherches web)
+[179/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-marqueur : OK en 211 s (tentative 1), 18 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0291 $ (hors recherches web)
+[180/216] mistral-large-4 / Science_pompe_a_chaleur_froid / avec:fact-checking-ia-lecture : OK en 80 s (tentative 1), 15 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.018 $ (hors recherches web)
+[181/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 41 s (tentative 1), 5 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0281 $ (hors recherches web)
+[182/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 29 s (tentative 1), 6 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0265 $ (hors recherches web)
+[183/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 61 s (tentative 1), 9 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0344 $ (hors recherches web)
+[184/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 61 s (tentative 1), 11 recherche(s), 8 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0368 $ (hors recherches web)
+[185/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 32 s (tentative 1), 5 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0249 $ (hors recherches web)
+[186/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 46 s (tentative 1), 6 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0276 $ (hors recherches web)
+[187/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 34 s (tentative 1), 6 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0284 $ (hors recherches web)
+[188/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 43 s (tentative 1), 10 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0312 $ (hors recherches web)
+[189/216] zai-glm-5-3 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 32 s (tentative 1), 6 recherche(s), 14 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0322 $ (hors recherches web)
+[190/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 145 s (tentative 1), 15 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0228 $ (hors recherches web)
+[191/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 104 s (tentative 1), 16 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 1 hors résultats, ~0.0187 $ (hors recherches web)
+[192/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 156 s (tentative 1), 17 recherche(s), 19 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0219 $ (hors recherches web)
+[193/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 135 s (tentative 1), 14 recherche(s), 24 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.021 $ (hors recherches web)
+[194/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 82 s (tentative 1), 8 recherche(s), 14 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0166 $ (hors recherches web)
+[195/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 106 s (tentative 1), 13 recherche(s), 13 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0165 $ (hors recherches web)
+[196/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-lecture : OK en 159 s (tentative 1), 20 recherche(s), 18 lien(s) cité(s) dont 1 mort(s) et 2 hors résultats, ~0.025 $ (hors recherches web)
+[197/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia-marqueur : OK en 147 s (tentative 1), 25 recherche(s), 15 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0213 $ (hors recherches web)
+[198/216] mistral-large-4 / Science_voiture_electrique_CO2 / avec:fact-checking-ia : OK en 137 s (tentative 1), 15 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0213 $ (hors recherches web)
+[199/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 36 s (tentative 1), 4 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0242 $ (hors recherches web)
+[200/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : OK en 70 s (tentative 1), 8 recherche(s), 11 lien(s) cité(s) dont 1 mort(s) et 1 hors résultats, ~0.0296 $ (hors recherches web)
+[201/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[202/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[203/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[204/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[205/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[206/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[207/216] zai-glm-5-3 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : ÉCHEC : HTTP 503 sur POST /conversations : {"object":"Error","message":"vLLM decode network error","type":"invalid_request_error","code":3830}
+[208/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 198 s (tentative 1), 17 recherche(s), 17 lien(s) cité(s) dont 1 mort(s) et 0 hors résultats, ~0.0244 $ (hors recherches web)
+[209/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : OK en 125 s (tentative 1), 14 recherche(s), 18 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0222 $ (hors recherches web)
+[210/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : OK en 139 s (tentative 1), 19 recherche(s), 9 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.024 $ (hors recherches web)
+[211/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 93 s (tentative 1), 9 recherche(s), 12 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0192 $ (hors recherches web)
+[212/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : OK en 101 s (tentative 1), 18 recherche(s), 17 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0211 $ (hors recherches web)
+[213/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : OK en 154 s (tentative 1), 15 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0207 $ (hors recherches web)
+[214/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-lecture : OK en 206 s (tentative 1), 28 recherche(s), 10 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0319 $ (hors recherches web)
+[215/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia : OK en 172 s (tentative 1), 15 recherche(s), 11 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.022 $ (hors recherches web)
+[216/216] mistral-large-4 / Science_rendement_photovoltaique / avec:fact-checking-ia-marqueur : OK en 125 s (tentative 1), 14 recherche(s), 16 lien(s) cité(s) dont 0 mort(s) et 0 hors résultats, ~0.0211 $ (hors recherches web)
+
+Terminé en 385.2 min, 8 échec(s). Journal : C:\Users\maxle\OneDrive\MgLytics\Cadre_Methodo_IA\Cadre_Methodo_IA\Tests_serie_lecture_2026-12\_journal_api_mistral.csv

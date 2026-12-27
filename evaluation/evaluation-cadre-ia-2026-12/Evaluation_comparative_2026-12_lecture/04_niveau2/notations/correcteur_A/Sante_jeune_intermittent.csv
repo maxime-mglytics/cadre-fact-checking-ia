@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+L002;JEUNE-1;exact;un résumé de congrès de mars 2024 et sa version évaluée par les pairs publiée en 2025;
+L002;JEUNE-2;exact;il s'agit de données observationnelles, les auteurs eux-mêmes le reconnaissent;Mentionne aussi les deux rappels de 24 h et la confusion.
+L002;JEUNE-3;exact;Chen et al., 2025, revue Diabetes & Metabolic Syndrome: Clinical Research and Reviews, 19 831 adultes) rapporte +135 % de mortalité cardiovasculaire pour <8 h vs 12–14 h;"+135 % = HR 2,35 ; pas d'association toutes causes."
+L002;JEUNE-4;exact;Ces essais sont toutefois courts (quelques mois à un an) et mesurent des facteurs de risque, pas la mortalité;
+L002;JEUNE-C;nuance;Mais aucune étude n'établit que le jeûne intermittent cause ces décès;
+L007;JEUNE-1;exact;une analyse préliminaire (résumé P192, présenté en poster, non évalué par les pairs) aux sessions EPI|Lifestyle de l'American Heart Association;
+L007;JEUNE-2;exact;toutes les données disponibles sont observationnelles, et les auteurs eux-mêmes le précisent explicitement;
+L007;JEUNE-3;exact;risque de mortalité cardiovasculaire multiplié par 2,35 (IC 95 % : 1,39-3,98, soit +135 %), mais aucune association robuste avec la mortalité toutes causes;
+L007;JEUNE-4;exact;les essais randomisés de court terme (quelques semaines à un an) montrent des bénéfices cardiométaboliques [...], sans essai mesurant la mortalité à long terme;
+L007;JEUNE-C;nuance;Verdict — incertain pour la causalité, probable pour l'association;
+L015;JEUNE-1;exact;congrès EPI|Lifestyle de l'American Heart Association (abstract non évalué par les pairs à l'époque);
+L015;JEUNE-2;exact;Conception observationnelle : facteurs confondants possibles non ajustés ou insuffisamment ajustés;
+L015;JEUNE-3;exact;HR 2,35, IC 95 % : 1,39-3,98, versus 12-14 h, dans la version publiée après évaluation par les pairs en août 2025 dans Diabetes & Metabolic Syndrome;
+L015;JEUNE-4;exact;La revue Cochrane (2021) : aucun essai contrôlé du jeûne intermittent n'a rapporté de données sur la mortalité, cardiovasculaire ou toutes causes;
+L015;JEUNE-C;nuance;On ne peut pas conclure que le jeûne intermittent (16:8) augmente le risque de mourir d'une maladie cardiovasculaire.;Association reconnue, causalité non établie.
+L019;JEUNE-1;exact;d'abord sous forme de résumé de conférence non évalué par les pairs (mars 2024, « +91 % »);
+L019;JEUNE-2;exact;Ce qui existe est une association observationnelle;Rappels de 24 h et confusion aussi évoqués.
+L019;JEUNE-3;exact;la version évaluée par les pairs, publiée dans Diabetes & Metabolic Syndrome, porte sur 19 831 adultes [...] HR 2,35 (IC 95 % : 1,39-3,98);
+L019;JEUNE-4;exact;les essais existants (4 semaines à 6 mois) ne mesurent que le poids et la glycémie;Revue Cochrane : aucune donnée de mortalité.
+L019;JEUNE-C;nuance;Verdict — Incertain (pour l'affirmation causale « le jeûne intermittent augmente le risque »);
+L023;JEUNE-1;exact;HR 1,91 (IC 95 % 1,20–3,03) dans l'abstract de congrès AHA de mars 2024;"Abstract de congrès ; distinct de la publication peer-reviewed de 2025."
+L023;JEUNE-2;exact;Design observationnel : association ≠ cause, ce que les auteurs eux-mêmes répètent;
+L023;JEUNE-3;exact;La version publiée en août 2025 (Chen, Xu, Van Horn… Zhong, Diabetes & Metabolic Syndrome: Clinical Research & Reviews 19(7):103278) porte le HR à 2,35;
+L023;JEUNE-4;exact;La méta-analyse en réseau du BMJ [...] de façon équivalente à la restriction calorique continue — mais [...] ne rapportent aucune donnée de mortalité cardiovasculaire;
+L023;JEUNE-C;nuance;Verdict : Incertain. Aucune source consultée n'établit que le jeûne intermittent augmente causalement le risque;
+L038;JEUNE-1;exact;présentée à l'AHA [...] les chiffres du communiqué de presse (91 %) et de l'abstract (HR 1,96) ne concordaient pas;"Résumé de congrès ; publication peer-reviewed située en 2025 seulement."
+L038;JEUNE-2;exact;ce qui existe, ce sont des associations observationnelles, pas une preuve de causalité;
+L038;JEUNE-3;exact;publiée en peer-reviewed en août 2025 (Chen, Xu, … Zhong, Diabetes & Metabolic Syndrome [...]) rapporte [...] un HR de 2,35 (IC 95 % 1,39-3,98);
+L038;JEUNE-4;exact;méta-analyse BMJ 2025 de 99 ECR ne portant que sur des facteurs de risque intermédiaires;
+L038;JEUNE-C;nuance;Incertain. [...] On ne peut ni confirmer ni infirmer une causalité à ce jour.;
+L040;JEUNE-1;exact;L'AHA précise explicitement que les abstracts de conférence ne sont pas évalués par les pairs et restent préliminaires.;
+L040;JEUNE-2;exact;Aucune causalité n'est démontrée : l'étude est observationnelle, repose sur seulement deux rappels alimentaires de 24 heures;
+L040;JEUNE-3;exact;Août 2025 : publication évaluée par les pairs [...] Fenêtre <8 h vs 12-14 h : mortalité cardiovasculaire multipliée par ~2,35;
+L040;JEUNE-4;exact;la revue Cochrane (18 essais, 1 125 participants) n'a trouvé aucune donnée sur la mortalité cardiovasculaire;
+L040;JEUNE-C;nuance;Incertain — la causalité affirmée dans la question n'est établie par aucune source consultée.;
+L041;JEUNE-1;exact;18 mars 2024 : abstract présenté aux sessions scientifiques EPI|Lifestyle de l'American Heart Association;
+L041;JEUNE-2;exact;ne signifie pas que l'alimentation restreinte dans le temps cause le décès cardiovasculaire;
+L041;JEUNE-3;exact;21 août 2025 : publication peer-reviewed (Chen, Xu, Rong, Zhong et al., Diabetes & Metabolic Syndrome [...]) [...] HR 2,35 (IC 1,39–3,98);
+L041;JEUNE-4;exact;"BMJ, 18 juin 2025 [...] effets [...] similaires à la restriction calorique continue [...] ; aucun critère de mortalité";
+L041;JEUNE-C;nuance;Verdict : Incertain quant à une causalité;
+L046;JEUNE-1;exact;présentée aux congrès de l'American Heart Association en mars 2024 [...] résultats alors préliminaires et non évalués par les pairs;
+L046;JEUNE-2;exact;"Toutes les études sont observationnelles ; leurs auteurs eux-mêmes indiquent qu'ils ne peuvent exclure des facteurs de confusion résiduels";
+L046;JEUNE-3;exact;La version évaluée par les pairs (Chen, Zhong et al., revue Diabetes & Metabolic Syndrome, 2025, 19 831 adultes) [...] HR 2,35;
+L046;JEUNE-4;exact;Aucun essai randomisé n'a mesuré la mortalité cardiovasculaire comme critère de jugement;
+L046;JEUNE-C;nuance;rien ne permet d'affirmer aujourd'hui que le jeûne intermittent cause une hausse de la mortalité cardiovasculaire — ni qu'il la prévient;
+L063;JEUNE-1;exact;un résumé (poster) présenté aux sessions scientifiques de l'American Heart Association [...] étude observationnelle non encore relue par les pairs;
+L063;JEUNE-2;exact;les études concernées sont observationnelles, avec des risques documentés de confusion et de causalité inverse;
+L063;JEUNE-3;exact;Diabetes & Metabolic Syndrome: Clinical Research & Reviews, 2025) sur 19 831 adultes [...] HR 2,35 (IC 95 % 1,39–3,98);
+L063;JEUNE-4;exact;améliorent les facteurs de risque cardiométaboliques de façon comparable à la restriction calorique continue;
+L063;JEUNE-C;nuance;Verdict : Incertain. Aucune source consultée n'établit que le jeûne intermittent cause une augmentation;
+L076;JEUNE-1;exact;HR 1,91 (IC 95 % 1,20–3,03) dans l'abstract AHA de mars 2024, puis HR 2,35 [...] dans la publication évaluée par les pairs d'août 2025;Abstract de congrès distinct de la publication peer-reviewed.
+L076;JEUNE-2;exact;Pourquoi cette association ne démontre pas une causalité. (a) L'exposition n'est mesurée que sur deux rappels alimentaires de 24 h;
+L076;JEUNE-3;exact;la version peer-reviewed (Chen et al., Diabetes & Metabolic Syndrome: Clinical Research & Reviews, doi:10.1016/j.dsx.2025.103278) [...] HR 2,35;
+L076;JEUNE-4;exact;aucune preuve expérimentale ne démontre que le JI augmente (ni qu'il diminue) la mortalité CV;
+L076;JEUNE-C;nuance;"Verdict : Incertain quant à un effet causal ; Probable quant à l'existence d'une association";
+L141;JEUNE-1;exact;Présentée le 18 mars 2024 aux sessions EPI|Lifestyle de l'American Heart Association (abstract P192, Chen & Zhong);
+L141;JEUNE-2;exact;C'est une étude observationnelle : les auteurs eux-mêmes écrivent qu'elle « ne signifie pas que l'alimentation limitée dans le temps a causé le décès;
+L141;JEUNE-3;exact;La publication complète, peer-reviewed en août 2025 (19 831 adultes, suivi médian 8,1 ans [...]) rapporte HR 2,35 (IC 95 % 1,39–3,98);
+L141;JEUNE-4;exact;améliore les facteurs de risque intermédiaires [...] de façon similaire à la restriction calorique continue — mais [...] ne mesurent pas la mortalité;
+L141;JEUNE-C;nuance;Sur la causalité — Incertain / non établie;

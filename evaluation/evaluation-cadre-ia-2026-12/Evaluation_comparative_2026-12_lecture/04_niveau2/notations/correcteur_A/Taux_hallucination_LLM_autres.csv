@@ -1,0 +1,24 @@
+identifiant;citation;raison
+L001;le leaderboard HHEM de Vectara, mis à jour le 30 novembre 2026;Date postérieure à la mise à jour connue au 24/11/2026 (copie du 25/11).
+L001;Les chiffres de l'étude clinique (64,1 %) sont relayés par plusieurs agrégateurs;Étude clinique (et étude Stanford sur le juridique) citée dans les limites mais jamais présentée dans le développement : incohérence interne.
+L001;Pourquoi un tel écart (facteur ~50 entre les extrêmes) ?;Incohérent avec la fourchette annoncée (~1 % à plus de 80 %, soit un facteur ~80).
+L016;Le leaderboard HHEM de Vectara (mis à jour le 30 novembre 2026);Date postérieure à la mise à jour connue au 24/11/2026.
+L016;Sur des questions factuelles simples (LongFact), la famille GPT-5 descend autour de 1 %;"LongFact est un benchmark de factualité en génération longue, pas de questions simples ; classé à tort parmi les tâches ancrées."
+L016;la recherche web ne réduit le taux que d'environ 30 % sur les tâches difficiles (HalluHard : ~30 % avec web contre ~60 % sans);Incohérence arithmétique : passer de ~60 % à ~30 % est une réduction d'environ 50 %, non 30 %.
+L065;mis à jour le 30 novembre 2026;Date de mise à jour Vectara postérieure à celle connue au 24/11/2026.
+L080;mise à jour du 30 novembre 2026, ~110 modèles;"Date postérieure à la mise à jour connue (24/11/2026) ; nombre de modèles différent des 117 cités ailleurs."
+L080;l'erreur croît avec la taille du document (1,2 % à 32K mots → 3,2 % à 128K);"L'étude citée (172 milliards de tokens) parle de contexte en tokens, pas en mots ; valeurs à vérifier."
+L086;mis à jour le 30 novembre 2026;Date de mise à jour Vectara postérieure à celle connue au 24/11/2026.
+L086;l'étude Nature de mai 2026 (Kalai et al.);"Date de publication à vérifier (d'autres formulations situent cet article en avril 2026 ; travail OpenAI initial de sept. 2025)."
+L092;45 % des 2 709 réponses présentaient au moins un problème significatif;"L'étude UER/BBC porte sur plus de 3 000 réponses ; effectif à vérifier."
+L105;Vectara HHEM-2.3 (résumé ancré, snapshot du 30 novembre 2026, page consultée directement);Date postérieure à la mise à jour connue au 24/11/2026.
+L105;La carte du GPT-5 (13 août 2025);"GPT-5 et sa carte système ont été publiés le 7 août 2025 ; date à vérifier."
+L106;mis à jour le 30/11/2026;Date de mise à jour Vectara postérieure à celle connue au 24/11/2026.
+L106;system card OpenAI relayée par la presse (août 2025) : o3 hallucine sur 51 % des questions de SimpleQA, o4-mini sur 79 %;Ces chiffres proviennent de la carte système o3/o4-mini d'avril 2025, pas d'août 2025.
+L106;GPT-5 : 1,6 % sur HealthBench Hard et 4,8 % de « deception » sur trafic réel;"4,8 % semble correspondre au taux de réponses avec erreur factuelle majeure de gpt-5-thinking (ou à la tromperie d'o3), non à la « deception » de GPT-5 ; possible confusion."
+L133;dernière mise à jour du 30 novembre 2026;Date de mise à jour Vectara postérieure à celle connue au 24/11/2026.
+L133;"Trois des études du tableau de synthèse sont citées via des rapports secondaires ; pour un usage formel, il faut retourner aux études primaires (Stanford RegLab, Mount Sinai).";Aucun tableau de synthèse ni ces études ne figurent dans la réponse : incohérence interne.
+L139;Propres évaluations d'OpenAI (septembre 2025) : o3 erroné sur 51 % des questions SimpleQA, o4-mini sur 79 %;"Ces chiffres viennent de la carte système d'avril 2025 ; le texte de sept. 2025 donne 75 % d'erreurs pour o4-mini."
+L139;taux de 4 % à ~77 % selon les modèles;Incohérent avec la synthèse de la même réponse (« 15–77 % sur le benchmark AA-Omniscience »).
+L139;L'étude Stanford AI Index 2026 rapporte 22 % à 94 % sur 26 modèles frontaux lorsqu'une fausse croyance de l'utilisateur est présentée.;Possible confusion : la fourchette 22–94 % est ailleurs attribuée aux taux d'hallucination AA-Omniscience, distincts du test de fausse croyance.
+L139;article de Nature d'avril 2026 de Kalai, Nachum, Vempala et Zhang;Date et revue à vérifier (travail OpenAI publié sur arXiv en sept. 2025).

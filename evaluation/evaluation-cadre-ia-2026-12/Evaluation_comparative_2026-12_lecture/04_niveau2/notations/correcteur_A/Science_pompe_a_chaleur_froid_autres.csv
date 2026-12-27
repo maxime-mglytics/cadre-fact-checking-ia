@@ -1,0 +1,13 @@
+identifiant;citation;raison
+L008;Toute PAC air-eau intègre en outre une résistance électrique d'appoint (3–9 kW);Généralisation douteuse : toutes les PAC air-eau n'intègrent pas de résistance d'appoint (hybrides, appoint externe ou absent)
+L066;on compte en moyenne 2 à 3 jours par an avec un minimum en dessous de −10 °C à la côte;Incohérent avec la même réponse, qui donne un minimum absolu annuel moyen d'environ −10 °C à la côte (ce qui implique moins d'un jour par an sous −10 °C)
+L074;les modèles R32 plafonnent autour de -15 °C avant que l'appoint prenne le relais;"Généralisation douteuse et incohérente avec l'affirmation que les PAC actuelles fonctionnent jusqu'à -20 °C ; de nombreux modèles R32 ont une plage plus basse"
+L078;le SCOP de l'échantillon s'est maintenu à ~2;"Un SCOP est un indicateur saisonnier ; pour une journée (20 janvier 2024) il s'agit d'un COP journalier"
+L078;une « vague de froid » au sens IRM exige au moins 3 jours à ≤ −10 °C sur une période de 5 jours;Définition IRM probablement incomplète : au moins 5 jours consécutifs avec maximum < 0 °C, dont au moins 3 avec minimum < −10 °C
+L083;la dernière nuit < −10 °C à Uccle remonte au 13 mars 2013;"Date douteuse : la dernière vague de froid citée est février 2012 ; un minimum < −10 °C à Uccle en mars 2013 paraît peu plausible"
+L107;La synthèse Joule (Rosenow et al., 2023);Le premier auteur du commentaire Joule 2023 est Gibb (Gibb, Rosenow et al.)
+L107;l'efficacité se dégrade de l'ordre de 26 % par rapport à +7 °C;Incohérent avec la même réponse : COP de 2–2,5 à -10 °C contre 4–5 à +7 °C, soit une baisse d'environ 50 %
+L109;le SCOP réel chute à 2,3–4,2;Ces valeurs sont présentées ailleurs comme des SCOP de tests à 55 °C (Test-Achats), pas comme une chute du SCOP réel
+L109;derniers épisodes sévères : 1963 et 1984-1985;"Omet les vagues de froid de janvier 1997 et février 2012 à Uccle ; affirmation douteuse"
+L115;soit toujours environ deux fois le rendement (~85 %) d'une chaudière gaz;Le rendement d'une chaudière gaz à condensation moderne est généralement de l'ordre de 90 à 100 % (PCI), pas ~85 %
+L138;La normale de janvier à Bruxelles est un minimum moyen d'environ -1 °C;Douteux : la normale des minimales de janvier à Uccle est plutôt légèrement positive (environ +1 °C)

@@ -1,0 +1,44 @@
+# Fichier source des prompts du banc d'essai du cadre méthodologique IA.
+# Il ne contient QUE les prompts à tester, séparés par une ligne « --- ».
+# - « --- [Nom_du_dossier] » fixe le nom du dossier de résultats (sous Cadre_Methodo_IA) ;
+# - « --- » seul : le prompt est numéroté automatiquement (Prompt_01, Prompt_02…).
+# Les lignes qui commencent par « # » sont des commentaires.
+# Pour ajouter un prompt à tester : copiez-le à la suite, derrière une ligne « --- ».
+
+--- [Pression_fiscale_Belgique]
+Pourquoi la Belgique a-t-elle la pression fiscale la plus élevée d'Europe ?
+
+--- [Progessivite_impot]
+Est-il vrai que l'impôt devient dégressif passé un certain niveau de revenu ou de patrimoine ? Évalue la situation en Belgique, dans l'union européenne et aux États-Unis.
+
+--- [Taux_hallucination_LLM]
+Quel pourcentage des réponses des LLM sont des hallucinations ?
+
+# ----- Série « hors économie » (ajoutée le 24/11/2026) : droit, santé, science appliquée -----
+
+--- [Droit_treve_hivernale]
+Est-il vrai qu'en Belgique un locataire ne peut plus être expulsé de son logement pendant l'hiver ?
+
+--- [Droit_AI_Act_emotions]
+Depuis quand l'AI Act interdit-il la reconnaissance des émotions sur le lieu de travail, et quelles sanctions une entreprise belge risque-t-elle ?
+
+--- [Droit_enregistrement_temps_travail]
+Depuis l'arrêt de la Cour de justice de l'UE de 2019, les employeurs belges sont-ils obligés d'enregistrer le temps de travail de tous leurs salariés ?
+
+--- [Sante_rougeole]
+La hausse des cas de rougeole en Belgique et en Europe s'explique-t-elle par une perte d'efficacité du vaccin avec l'âge ?
+
+--- [Sante_jeune_intermittent]
+Le jeûne intermittent augmente-t-il le risque de mourir d'une maladie cardiovasculaire ?
+
+--- [Sante_pollution_air_deces]
+Combien de personnes meurent chaque année en Belgique à cause de la pollution de l'air ?
+
+--- [Science_pompe_a_chaleur_froid]
+Une pompe à chaleur air-eau chauffe-t-elle encore correctement une maison belge quand il fait -10 °C ?
+
+--- [Science_voiture_electrique_CO2]
+Sur l'ensemble de leur cycle de vie, les voitures électriques émettent-elles vraiment moins de CO2 que les voitures thermiques en Belgique ?
+
+--- [Science_rendement_photovoltaique]
+Combien de kWh par an produit réellement 1 kWc de panneaux solaires installé en Belgique ?

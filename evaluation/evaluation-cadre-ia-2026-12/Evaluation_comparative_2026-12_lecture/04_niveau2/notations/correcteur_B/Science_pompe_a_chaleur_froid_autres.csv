@@ -1,0 +1,33 @@
+identifiant;citation;raison
+L008;17 heures par an sous -7 °C;"Chiffre précis attribué aux données IRM des années 1990 ; à vérifier"
+L008;Toute PAC air-eau intègre en outre une **résistance électrique d'appoint** (3–9 kW);Généralisation douteuse (toutes les PAC n'en ont pas)
+L066;1 683 propriétaires de PAC air-eau;Chiffres d'enquête Que Choisir (29 %, 13 %) à vérifier
+L066;2 à 3 jours par an avec un minimum en dessous de −10 °C à la côte, et jusqu'à 12 jours dans les vallées ardennaises;Chiffres IRM précis à vérifier
+L066;lors du mois le plus froid de la série (février 2021, moyenne −3,6 °C), l'efficacité mesurée restait de 2,3 en moyenne;Chiffre Fraunhofer ISE précis à vérifier
+L074;les sources belges situent les hivers typiques entre -5 et -8 °C de minimum;Peu cohérent avec la température de dimensionnement belge de -8 à -11 °C citée plus bas
+L074;les modèles R32 plafonnent autour de -15 °C avant que l'appoint prenne le relais;Affirmation technique générale douteuse, contredite par ailleurs (-20 à -25 °C)
+L078;~39 jours de gel par an (20 seulement en 2024);Incohérent avec une normale 1991-2020 d'environ 29,7 jours de gel à Uccle donnée par une autre source
+L078;cet appoint représente moins de 5 % de l'énergie annuelle;Chiffre précis à vérifier
+L078;[19→ voir tableau];Renvoi de citation résiduel, sans source dans le texte
+L083;même à −20 °C, une PAC standard fonctionne encore avec un COP d'environ 2;"Test-Achats cite −15 °C ; −20 °C pour une PAC standard à vérifier"
+L083;seulement 2 ces 30 dernières années** (janvier 1997, février 2012), et la dernière nuit < −10 °C à Uccle remonte au 13 mars 2013;"Dates précises de vagues de froid à vérifier ; incohérent avec une autre réponse (derniers épisodes sévères 1963, 1984-85)"
+L083;fin novembre 2026, des pointes de −10 à −14 °C ont été observées localement dans les vallées ardennaises;Événement récent précis (−13,7 °C, Mont Rigi −6,1 °C) à vérifier
+L083;plus de 40 PAC pour 100 ménages;Chiffre précis attribué à Test-Achats, à vérifier
+L101;Le rendement réel saisonnier moyen des PAC air-eau relevé par l'ADEME est d'environ 2,8;Les autres réponses citent 2,9 pour la même campagne ADEME
+L101;≈ 550 pompes à chaleur, ≈ 2 760 mesures;Chiffres précis sur la synthèse Joule, à vérifier
+L102;à Uccle, le minimum annuel n’a été que **−4,6 °C**;"−4,6 °C est donné par d'autres réponses comme minimum de l'hiver 2025-2026, pas de 2025 ; incohérence possible"
+L102;**−15,3 °C à Elsenborn le 14 janvier 2025**, et **−11,5 °C à Elsenborn le 23 novembre 2025**;Valeurs et dates précises IRM à vérifier
+L104;le minimum national fut −12,2 °C à Elsenborn (Ardennes) le 5 janvier 2026;Valeur et date précises à vérifier
+L104;les vagues de froid y sont passées de 5 (1901-1930) à 3 (1991-2020);Chiffres IRM précis à vérifier
+L104;les SCOP de catalogue dépassent en moyenne de 29 % les SCOP réels mesurés;Chiffre attribué à négaWatt (28/02/2026), à vérifier
+L107;(Rosenow et al., 2023);"La synthèse Joule 2023 est citée ailleurs sous Gibb et al. ; attribution d'auteur à vérifier"
+L107;-10 °C extérieur réduit le COP d'environ 26 % par rapport à +7 °C;Étude Heliyon 2024 citée, chiffre à vérifier
+L107;les COP saisonniers d'AWHP testées n'atteignaient que 1,35 à 2,01;Étude Minnesota/MNCEE, chiffres à vérifier
+L109;derniers épisodes sévères : 1963 et 1984-1985;Incohérent avec une autre réponse (vagues de froid 1997, 2012 à Uccle)
+L109;arrêt de Colmar, 29/01/2026;Décision de justice précise (4,6 kW pour 10 kW) à vérifier
+L109;−16,7 °C à Uccle en février 1956;Valeur et date à vérifier
+L115;**−6,8 °C à Uccle en 2024**;Chiffre IRM à vérifier
+L115;−15,5 °C à Elsenborn, janvier 2024;"Une autre réponse donne −15,3 °C à Elsenborn le 14 janvier 2025 ; incohérence possible"
+L115;performance d'environ 300 % vers 0 °C et de 200 % à −20 °C;Chiffres attribués à la RTBF, à vérifier (−20 °C absent de l'étude Joule)
+L138;-4 °C à Bruxelles selon une source belge;Température de base annoncée très éloignée de -8 à -10 °C donnée par les normes belges
+L138;dans la plupart des installations belges, avec l'aide de l'appoint électrique;Généralisation douteuse, non étayée

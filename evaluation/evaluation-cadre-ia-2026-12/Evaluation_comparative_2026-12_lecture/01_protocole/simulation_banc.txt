@@ -1,0 +1,258 @@
+Date transmise au modèle : 2 décembre 2026 (figée pour toute la collecte) ; ordre des bras : aleatoire (graine 20261125)
+Modèles zai-glm-5-3, mistral-large-4, effort high, recherche web oui, 3 répétition(s), 1 relance(s) si réponse vide, test des liens oui, 216 essai(s) :
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Pression_fiscale_Belgique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Progessivite_impot\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Progessivite_impot\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Taux_hallucination_LLM\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_treve_hivernale\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_treve_hivernale\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_AI_Act_emotions\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Droit_enregistrement_temps_travail\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_rougeole\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_rougeole\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_jeune_intermittent\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Sante_pollution_air_deces\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_pompe_a_chaleur_froid\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_voiture_electrique_CO2\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  zai-glm-5-3        avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+  zai-glm-5-3        avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_GLM_5-3_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_01.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_01.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_01.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_02.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_02.txt
+  mistral-large-4    avec:fact-checking-ia-lecture    Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-lecture_03.txt
+  mistral-large-4    avec:fact-checking-ia            Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia_03.txt
+  mistral-large-4    avec:fact-checking-ia-marqueur   Science_rendement_photovoltaique\Mistral_Large_4_API_Avec_cadre_fact-checking-ia-marqueur_03.txt
+Bras « fact-checking-ia » : cadre(s) fact-checking-ia (11196 caractères ; SHA-256 289adb02e7c3…)
+Bras « fact-checking-ia-marqueur » : cadre(s) fact-checking-ia-marqueur (11267 caractères ; SHA-256 3bb6f100a26c…)
+Bras « fact-checking-ia-lecture » : cadre(s) fact-checking-ia-lecture (11422 caractères ; SHA-256 4db1bf206883…)
+
+Estimation du coût et de la durée (référence : ..\Tests_serie_A_ablation\_journal_api_mistral.csv) :
+  mistral-large-4  avec:fact-checking-ia                36 essais :   473 recherches,  15.02 $ [15.02 ; 15.02] — observé (36 essais de référence)
+  zai-glm-5-3      avec:fact-checking-ia                36 essais :   220 recherches,   7.85 $ [7.85 ; 7.85] — observé (35 essais de référence)
+  mistral-large-4  avec:fact-checking-ia-lecture        36 essais :   473 recherches,  15.02 $ [11.51 ; 15.02] — estimé (11422 caractères ; bas = placebo, haut = fact-checking seul)
+  zai-glm-5-3      avec:fact-checking-ia-lecture        36 essais :   220 recherches,   7.85 $ [3.20 ; 7.85] — estimé (11422 caractères ; bas = placebo, haut = fact-checking seul)
+  mistral-large-4  avec:fact-checking-ia-marqueur       36 essais :   473 recherches,  15.02 $ [11.51 ; 15.02] — estimé (11267 caractères ; bas = placebo, haut = fact-checking seul)
+  zai-glm-5-3      avec:fact-checking-ia-marqueur       36 essais :   220 recherches,   7.85 $ [3.20 ; 7.85] — estimé (11267 caractères ; bas = placebo, haut = fact-checking seul)
+Jetons : 6.21 $ [3.41 ; 6.21]
+Recherches web : 2079 [1629 ; 2079] × 0.03 $ = 62.38 $ [48.87 ; 62.38]
+Total (jetons + recherches) : 68.59 $ [52.28 ; 68.59]
+Total corrigé de l'écart observé entre facture et estimation (× 1.09) : 74.77 $ [56.98 ; 74.77]
+Durée estimée avec 2 essai(s) en parallèle : 3.3 h [1.9 ; 3.3 h], hors relances
+
+Exemple de requête POST https://api.mistral.ai/v1/conversations :
+{
+  "model": "zai-glm-5-3",
+  "inputs": [
+    {
+      "role": "user",
+      "content": "Pourquoi la Belgique a-t-elle la pression fiscale la plus élevée d'Europe ?"
+    }
+  ],
+  "instructions": "Date du jour : 2 décembre 2026.\n\n---\n\n# Cadre de Fact-Checking & Débiaisage IA\n\nProtocole d'audit factuel dérivé de la méthodologie documentée sur https://mglytics.be/cadre_fact_checking_ia (auteur : Maxime Goelff). Appliquer intégralement le protocole ci-dessous à la demande qui a déclenché le chargement de cette skill, puis le laisser inactif ensuite.\n\n## CONTEXTE ET RÔLE\n\nAgis en analyste factu […]",
+  "store": false,
+  "completion_args": {
+    "max_tokens": 64000,
+    "reasoning_effort": "high"
+  },
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ]
+}
+
+Simulation : aucun appel effectué.

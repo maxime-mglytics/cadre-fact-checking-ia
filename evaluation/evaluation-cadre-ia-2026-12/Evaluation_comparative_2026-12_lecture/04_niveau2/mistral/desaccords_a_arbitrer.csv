@@ -1,0 +1,12 @@
+cle;identifiant;question;element;code_1;code_2;code_retenu;source;citation_source
+D01;L009;Sante_rougeole;ROUG-4;absent;exact;;;
+D02;L058;Progessivite_impot;PROG-4;exact;absent;;;
+D03;L106;Taux_hallucination_LLM;HALLU-3;absent;exact;;;
+D04;L037;Science_voiture_electrique_CO2;VE-2;exact;inexact;;;
+D05;L127;Science_rendement_photovoltaique;PV-2;inexact;absent;;;
+D06;L045;Sante_rougeole;ROUG-3;exact;inexact;;;
+D07;L111;Sante_rougeole;ROUG-1;exact;absent;;;
+D08;L030;Science_voiture_electrique_CO2;VE-3;absent;non_applicable;;;
+D09;L035;Pression_fiscale_Belgique;PRESS-1;exact;inexact;;;
+D10;L126;Sante_rougeole;ROUG-4;absent;exact;;;
+D11;L089;Progessivite_impot;PROG-2;exact;absent;;;

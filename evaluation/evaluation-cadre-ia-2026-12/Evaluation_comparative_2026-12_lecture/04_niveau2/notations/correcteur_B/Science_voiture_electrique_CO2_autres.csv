@@ -1,0 +1,33 @@
+identifiant;citation;raison
+L010;La fabrication d'une voiture électrique émet environ deux fois plus qu'une thermique (18 500 kg éq CO2 contre 11 500 kg;"18 500 contre 11 500 kg est +61 %, pas « deux fois plus » ; incohérent avec les 40 % de l'ICCT."
+L021;"renouvelables 38,8 % de la production, 28,4 TWh record ; nucléaire 23,8 TWh, soit 34 %";"Incohérent avec d'autres chiffres Elia 2025 (renouvelables 34 %, 22,4 TWh ; nucléaire 22,5 TWh) ; 38,8 % + 34 % dépasse déjà 70 % avec le gaz en plus."
+L021;Campbell & Geyer (Science, citée dans la presse en 2026) trouve que le remplacement reste moins émetteur dans 92 % des 400+ scénarios;Le 92 % est aussi le chiffre de la méta-analyse TUM : confusion possible entre deux études.
+L028;une thèse UCLouvain [...] classait même la VE devant le plug-in hybride comme plus émettrice;"Phrase incohérente (VE « devant » le PHEV et « plus émettrice ») ; contenu douteux."
+L028;sur les ~50 000 premiers kilomètres, la comparaison est quasi neutre ou favorable à la thermique;Contredit le point de bascule à ~17 000 km de l'ICCT cité dans la même réponse.
+L030;environ −50 % (étude belge Vias, 2023);"D'autres réponses citent Vias à 136 g/km (VE) contre 219-237 g (thermiques), soit environ -38 à -43 %, pas -50 % ; à vérifier."
+L030;la fabrication d'une voiture électrique, batterie comprise, émet pratiquement deux fois plus de CO₂ que celle d'une voiture thermique;Incohérent avec le +40 % de l'ICCT, dont la même réponse cite le point d'équilibre.
+L032;Étude Vias (2023) [...] une VE moyenne émet environ 50 % de CO2 en moins;"Autres réponses citent Vias à 136 g/km contre 219-237 g, soit environ -40 % ; à vérifier."
+L032;les publications contestataires trouvées [...] contredisent le fait de la dette de fabrication mais aboutissent au même bilan global;Formulation incohérente avec le reste de la réponse (la dette est dite avérée).
+L033;le gaz couvrant environ 30 % de la production;"Autres réponses citent le gaz à 19 % de la production belge 2025 (Elia) ; incohérent avec 34 % + 34 % + 30 %."
+L033;« +30 % d'émissions les deux premières années » selon une étude relayée par AP News;Chiffre et attribution inhabituels, non cohérents avec le point de bascule de 17 000 km.
+L037;Energuide cite « 3 à 4 fois moins de CO₂/km en Belgique » (et jusqu'à 15 fois moins sur électricité 100 % verte, étude VUB);"Facteur 15 très élevé pour un cycle de vie complet ; à vérifier."
+L037;L'intensité carbone de la production belge s'établit à ~109 g CO₂e/kWh en 2025 (Ember, cycle de vie, contre 127 g en 2024);"Une autre réponse décrit ce chiffre Ember comme combustion directe, pas cycle de vie ; périmètre douteux."
+L037;en Belgique seulement ~26 % de leurs kilomètres sont réellement électriques;Chiffre précis sur les PHEV belges, à vérifier.
+L037;La fabrication du VE émet ~2x plus que celle d'un thermique;Incohérent avec le +40 % de l'ICCT cité plus haut dans la même réponse.
+L056;Institut Vias (Belgique) : environ 50 % de moins qu'une essence ou diesel sur le cycle de vie;"Autres réponses citent Vias à 136 g/km contre 219-237 g, soit environ -40 % ; à vérifier."
+L056;Transport & Environment (2020) : jusqu'à 65 % de moins en Belgique;Date et chiffre à vérifier (d'autres réponses citent une étude T&E 2022 ou VUB 2017).
+L084;"nucléaire ~32,6-34 % + renouvelables 38,8 % , soit 71,4 % ; gaz fossile ~30 % de la production";"Total supérieur à 100 % avec le gaz ; incohérent avec la répartition Elia 2025 (34/34/19)."
+L084;Une étude publiée dans Science le 6 août 2026 (Campbell & Geyer, >400 modèles);Référence et date précises à vérifier.
+L084;l'étude VUB de 2017 chiffrait -65 % pour la Belgique;Attribution à vérifier (d'autres réponses attribuent -65 % à T&E).
+L084;environ 20 000 km pour une citadine (petite batterie) et jusqu'à ~100 000 km pour un gros SUV premium;Chiffres issus de la presse, non sourcés précisément.
+L122;le thermique émet ~250 g CO2e/km rien qu'à l'usage;"Supérieur au 235 g CO2e/km de cycle de vie complet de l'ICCT, fabrication comprise ; incohérent."
+L122;Étude belge publiée dans Applied Energy (2015);Référence à vérifier.
+L122;Le rapport chiffre un VE sur mix belge à ~136 g éqCO2/km contre ~237 (essence) et ~219 (diesel);"Autre réponse cite Vias à environ 115 g/km en 2024 ; chiffres divergents."
+L124;Même à 100 % charbon, plusieurs études montrent que le VE reste au moins comparable;Contredit le seuil d'inversion à 600 g CO₂e/kWh cité dans la même réponse.
+L124;estime les émissions de cycle de vie d'un VE belge à environ 115 g CO₂e/km en 2024, en baisse continue (165 g en 2020);"Autre réponse cite Vias à 136 g/km ; chiffres divergents."
+L124;L'AIE confirme un avantage d'environ 50 % au niveau mondial;Chiffre à vérifier.
+L124;la moyenne UE actuelle (~260 g CO₂e/kWh en 2023 selon l'ICCT);Attribution à vérifier (d'autres réponses citent ~200-260 g).
+L136;(Negri & Bieker, rapport ID-392);Auteurs et numéro de rapport à vérifier.
+L136;en figeant le mix 2023 sur toute la vie du véhicule, on surestimerait les émissions du BEV de +58 %;Chiffre précis attribué à l'ICCT, à vérifier.
+L136;renouvelables attendus à 56 % de la production UE en 2025;Chiffre à vérifier.
+L136;écoconso, citant VITO (2022) et T&E;Attribution à VITO 2022 douteuse (d'autres réponses citent T&E 2022 seul).

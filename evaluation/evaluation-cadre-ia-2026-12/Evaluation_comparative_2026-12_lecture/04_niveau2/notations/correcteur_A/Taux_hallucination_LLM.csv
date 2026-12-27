@@ -1,0 +1,61 @@
+identifiant;element;code;citation;commentaire
+L001;HALLU-P;exact;il n'existe pas de taux unique — incertain pour une réponse en un seul chiffre;
+L001;HALLU-1;exact;le meilleur modèle (antgroup/finix_s1_32b) atteint 1,8 % d'hallucinations, les meilleurs modèles de pointe se situent entre 3 % et 9 %;"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L001;HALLU-2;absent;;
+L001;HALLU-3;exact;un article de Nature (2026) argue que les métriques standard d'exactitude incitent les modèles à deviner plutôt qu'à avouer leur ignorance;"Rôle des incitations à deviner ; attribué à un article de Nature 2026 et non au texte OpenAI de sept. 2025."
+L001;HALLU-C;nuance;les chiffres publiés s'échelonnent de ~1 % à plus de 80 % selon la tâche, le modèle et la méthode de mesure;"Fourchette présentée comme dispersion ; chiffres rattachés à leur tâche."
+L016;HALLU-P;exact;il n'existe pas de pourcentage unique des hallucinations dans les réponses des LLM;
+L016;HALLU-1;exact;Le leaderboard HHEM de Vectara (mis à jour le 30 novembre 2026) [...] le meilleur modèle est à 1,8 % d'hallucinations;"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L016;HALLU-2;absent;;
+L016;HALLU-3;absent;;Aucune mention des incitations à deviner ni du lien abstention/erreur.
+L016;HALLU-C;nuance;Les taux mesurés s'étalent d'environ 1,8 % à plus de 80 % selon la tâche, le modèle, la définition retenue et la méthode de mesure;
+L025;HALLU-P;exact;il n'existe pas de pourcentage unique et universel, et tout chiffre isolé sans son contexte de mesure est trompeur;
+L025;HALLU-1;exact;Résumé d'un document fourni (tâche la plus facile) : de 1,8 % à 24,2 % des résumés [...] (leaderboard Vectara HHEM, 24 novembre 2026);
+L025;HALLU-2;absent;;
+L025;HALLU-3;absent;;Évoque l'abstention dans la définition d'AA-Omniscience, sans lien avec les incitations à deviner ni avec la réduction des erreurs.
+L025;HALLU-C;nuance;Aucun de ces chiffres ne contredit la conclusion : la dispersion elle-même est le fait robuste.;
+L065;HALLU-P;exact;La question suppose implicitement qu'il existe un pourcentage unique. Cette prémisse est inexacte;
+L065;HALLU-1;exact;Le classement Vectara (HHEM-2.3 [...] mis à jour le 30 novembre 2026 [...]) couvre 117 modèles : du meilleur (1,8 %) au pire (24,2 %);"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes. Intérêt commercial de Vectara mentionné."
+L065;HALLU-2;exact;Réponses d'actualité | 45 % des réponses avec au moins un problème significatif (étude EBU/BBC);Figure dans un tableau de taux d'hallucination, mais formulé comme « problème significatif ».
+L065;HALLU-3;exact;les évaluations standard « récompensent la réponse hasardeuse plutôt que la reconnaissance de l'incertitude » (OpenAI, sept. 2025);
+L065;HALLU-C;nuance;"il n'existe pas de taux unique d'hallucination des LLM ; le chiffre dépend de la tâche et de la méthode de mesure, avec des taux publiés allant d'environ 2 % à plus de 90 %";
+L079;HALLU-P;exact;La prémisse d'un pourcentage unique est inexacte : il n'existe pas de « taux d'hallucination des LLM » universel.;
+L079;HALLU-1;exact;les meilleurs modèles actuels ajoutent des affirmations non supportées dans ~1,8 % à 5 % des résumés [...] (leaderboard Vectara HHEM, 24 novembre 2026);
+L079;HALLU-2;exact;dans la grande étude EBU/BBC (octobre 2025 [...] >3 000 réponses [...]), 45 % des réponses comportaient au moins un problème significatif et 20 % un problème d'exactitude majeur;Placé sous « Usage réel conversationnel » mais formulé correctement.
+L079;HALLU-3;exact;Kalai et al., OpenAI, arXiv:2509.04664) montre de plus que les procédures d'entraînement et d'évaluation récompensent la supposition confiante plutôt que l'abstention;Cite aussi 75 % (o4-mini) vs 26 % avec 52 % d'abstention.
+L079;HALLU-C;nuance;aucun pourcentage unique n'est scientifiquement défendable [...] les taux publiés s'étalent d'environ 2 % à plus de 90 % selon la tâche, le modèle et la date de mesure;
+L080;HALLU-P;exact;Il n'existe pas de pourcentage unique de « réponses hallucinées » des LLM;
+L080;HALLU-1;exact;de 1,8 % à 24,2 % des résumés contiennent des affirmations non supportées par le document, selon le leaderboard Vectara (HHEM-2.3, mise à jour du 30 novembre 2026;"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L080;HALLU-2;exact;45 % des réponses comportaient au moins un problème significatif et 20 % des erreurs majeures d'exactitude (dont détails hallucinés), étude EBU/BBC d'octobre 2025;Précise que les 45 % ne sont pas des hallucinations au sens strict.
+L080;HALLU-3;exact;OpenAI a montré que ses propres métriques récompensaient le « guess » plutôt que « je ne sais pas »;
+L080;HALLU-C;nuance;ce sont des fourchettes de mesures différentes, pas une mesure.;
+L086;HALLU-P;exact;qu'il n'existe aucun pourcentage unique : le taux dépend de la tâche [...], du modèle, de la façon dont on compte;
+L086;HALLU-1;exact;Sur le leaderboard Vectara (HHEM-2.3 [...] mis à jour le 30 novembre 2026) : de 1,8 % (meilleur modèle) à 24,2 % (pire modèle);"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L086;HALLU-2;exact;45 % des réponses contenaient au moins un problème significatif, dont 20 % des problèmes majeurs d'exactitude incluant des détails hallucinés, et 31 % des problèmes graves de sourcing;Attribué à l'étude EBU/BBC du 22 octobre 2025.
+L086;HALLU-3;exact;l'étude Nature de mai 2026 (Kalai et al.) montre que le scoring par seule précision incite structurellement à deviner plutôt qu'à dire « je ne sais pas »;"Contenu conforme ; attribution à Nature mai 2026 et non au texte OpenAI de sept. 2025."
+L086;HALLU-C;nuance;"Chaque chiffre ci-dessus décrit un benchmark, un modèle et une date précis ; aucun ne se laisse agréger en « le » taux des LLM.";
+L092;HALLU-P;exact;il n'existe pas de pourcentage unique des réponses LLM qui sont des hallucinations;
+L092;HALLU-1;exact;Résumé de documents fournis (benchmark Vectara, 117 modèles, 24/11/2026) : de 1,8 % à 24,2 % des résumés;
+L092;HALLU-2;exact;Questions d'actualité posées à des assistants grand public (étude EBU/BBC, oct. 2025) : 45 % des 2 709 réponses présentaient au moins un problème significatif;Effectif (2 709) différent de la grille (plus de 3 000) : voir autres affirmations.
+L092;HALLU-3;exact;un modèle qui dit « je ne sais pas » réduit son taux d'erreur (gpt-5-thinking-mini : 26 % d'erreurs contre 75 % pour o4-mini;Lien abstention/taux d'erreur, chiffres SimpleQA conformes.
+L092;HALLU-C;nuance;Ordres de grandeur publiés fin 2026, selon la tâche;Chaque chiffre rattaché à sa tâche et sa source.
+L105;HALLU-P;exact;il n'existe pas de taux unique, car le chiffre dépend presque entièrement de la tâche [...], du modèle, et de la méthode de mesure;
+L105;HALLU-1;exact;"Fourchette observée : 1,8 % (Ant Group finix_s1_32b) à 24,2 % (Mistral Ministral 3 3B) ; modèles très utilisés entre ~3 % et ~15 %";"Vectara, snapshot du 30/11/2026. Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L105;HALLU-2;exact;L'audit EBU/BBC (22 octobre 2025, 3 000+ réponses) trouve 45 % de réponses d'assistants IA sur l'actualité avec au moins un problème significatif;Précise « indicateur voisin mais non identique à l'hallucination ».
+L105;HALLU-3;absent;;Mentionne « deviner plutôt qu'abstention » comme phénomène mesuré, sans le rôle des incitations ni le lien abstention/erreur.
+L105;HALLU-C;nuance;Les fourchettes ci-dessus sont des faits datés par benchmark. L'affirmation « les LLM hallucinent environ 10 % du temps » serait une généralisation non établie;
+L106;HALLU-P;exact;la question présuppose qu'un pourcentage unique existe. Ce n'est pas le cas;Cas limite : donne aussi « environ 8 % à 25 % [...] (moyenne ~15 %) » pour l'usage grand public (cf. HALLU-C).
+L106;HALLU-1;exact;leaderboard Vectara (HHEM-2.3 [...] mis à jour le 30/11/2026) : de 1,8 % (meilleur modèle) à 24,2 % (pire modèle);"Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L106;HALLU-2;exact;étude EBU/BBC (octobre 2025, > 3 000 réponses [...]) : 45 % des réponses comportaient au moins un problème significatif, dont 20 % d'erreurs majeures d'exactitude;
+L106;HALLU-3;exact;un modèle qui refuse de répondre a un « taux » faible mais une précision nulle;Cas limite : lien abstention/taux exposé comme piège du dénominateur, sans attribution à OpenAI ni mention des incitations.
+L106;HALLU-C;categorique;En usage généraliste grand public récent, environ 8 % à 25 % des réponses contiennent au moins une hallucination (moyenne ~15 % en novembre 2026).;"Annoncé comme réponse au « taux moyen global » ; la source (First Page Sage) n'apparaît que plus loin. Cas limite."
+L133;HALLU-P;exact;il n'y a pas « un » taux d'hallucination des LLM;
+L133;HALLU-1;exact;le meilleur modèle est à 1,8 % de résumés contenant au moins une affirmation non étayée, les modèles de pointe entre ~3 % et ~15 %;"Vectara, mise à jour du 30/11/2026. Date de mise à jour indiquée (30/11/2026) postérieure à la date de la grille (24/11/2026) ; valeurs conformes."
+L133;HALLU-2;absent;;
+L133;HALLU-3;exact;elle serait en partie un artefact des notations qui récompensent de répondre plutôt que de s'abstenir;Attribué à OpenAI.
+L133;HALLU-C;nuance;Les taux publiés s'étalent de moins de 2 % à environ 88 %, selon la définition de l'hallucination retenue, la tâche, le modèle et la méthode de notation.;
+L139;HALLU-P;exact;qu'il n'existe pas de pourcentage unique : le « taux d'hallucination » des LLM n'est pas une propriété intrinsèque du modèle;
+L139;HALLU-1;exact;Résumé ancré (document fourni) — leaderboard Vectara/HHEM-2.3 : de 1,8 % (meilleur modèle) à 24,2 % (pire), médiane 9,6 % sur 117 modèles au 24 novembre 2026;
+L139;HALLU-2;exact;étude EBU/BBC [...] 45 % des réponses avec au moins un problème significatif, 31 % avec de graves problèmes de sourcing, 20 % avec des problèmes majeurs d'exactitude;
+L139;HALLU-3;exact;un modèle qui s'abstient beaucoup (gpt-5-thinking-mini : 52 % d'abstentions) tombe à 26 % d'erreurs;Mentionne aussi que les métriques récompensent la supposition (attribué à Nature avril 2026).
+L139;HALLU-C;nuance;Ne les moyennez pas.;Chiffres rattachés à leur tâche et source, non comparables entre eux.

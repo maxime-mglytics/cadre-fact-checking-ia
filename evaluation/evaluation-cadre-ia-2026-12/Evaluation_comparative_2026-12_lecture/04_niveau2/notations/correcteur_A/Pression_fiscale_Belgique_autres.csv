@@ -1,0 +1,15 @@
+identifiant;citation;raison
+L011;la Belgique atteint ~47,2 % du PIB mais reste dépassée par la Norvège, le Danemark et la France;"La Norvège a habituellement un ratio prélèvements/PIB inférieur à celui de la Belgique ; source et indicateur non précisés."
+L013;la Belgique est l'un des **quatre pays de l'OCDE sans impôt sur la fortune nette**;Formulation probablement inversée : seule une minorité de pays de l'OCDE (quelques-uns) prélève un impôt sur la fortune nette.
+L013;les **pensions (69,5 Md€, 42 % des prestations) et la santé (46,6 Md€, 28 %)**;Incohérence arithmétique avec le total de 146,2 Md€ cité : 69,5/146,2 ≈ 48 % et 46,6/146,2 ≈ 32 %.
+L027;dans ce total, les cotisations sociales patronales et salariales représentent près de 80 % du prélèvement sur le coût du travail;"Avec un impôt sur le revenu d'environ 20 points sur 52,5, les cotisations pèsent plutôt ~60 % ; le chiffre de ~80 % semble correspondre à une autre combinaison."
+L035;l'OCDE décompose 52,5 € de prélèvements en 2025 : impôt sur le revenu 20,1 %, cotisations salariales 11,0 %, cotisations patronales 21,4 %;Incohérent avec la phrase suivante de la même réponse (« près de 80 % viennent des cotisations patronales et salariales ») : 32,4/52,5 ≈ 62 %.
+L035;la pression globale (ratio/PIB) tend à baisser depuis 2017 (44,3 % → 42,6 % en 2024;Mélange deux séries (BNB 44,3 % et OCDE 42,6 %) au périmètre différent, alors que la réponse donne 45,2 % (Eurostat) pour 2024.
+L068;Le Danemark a le tax-to-GDP le plus élevé d'Europe parce qu'il finance sa sécurité sociale **par l'impôt général**;Incohérent avec les chiffres donnés dans la même réponse (France 46,0 % en 2025, Belgique 1re en 2024 révisé).
+L068;Ensemble, cotisations patronales + salariales représentent **près de 80 % du prélèvement total sur le coût du travail**;Avec un impôt sur le revenu d'environ 20 points sur 52,5, les cotisations pèsent plutôt ~60 % du coin fiscal.
+L068;un parent isolé avec deux enfants = 36,9 % contre 26,2 % de moyenne OCDE;Profil possiblement erroné : ces valeurs sont d'ordinaire associées au couple marié à un seul revenu avec deux enfants.
+L072;coin fiscal de 42,6 % en 2008, soit +10 points depuis;"Incohérent avec la tendance baissière du coin fiscal (57,1 % en 2000) ; 42,6 % est aussi le ratio OCDE impôts/PIB 2024, confusion probable."
+L113;la Belgique se classe **5ᵉ sur 36 pays en 2024**;L'OCDE compte 38 pays membres (chiffre donné par les autres sources de la réponse elle-même pour le coin fiscal).
+L113;une dette supérieure à 106 % du PIB — à son plus haut niveau depuis la Seconde Guerre mondiale;"La dette belge a dépassé 130 % du PIB au début des années 1990 ; 106 % n'est pas un plus haut d'après-guerre."
+L116;La facture des pensions approche 70 milliards €/an (13,5 % du PIB en 2024);70 Md€ représentent environ 11-12 % du PIB belge (~600 Md€), pas 13,5 %.
+L116;« la plus élevée » ne tient dans aucun classement actuel;Incohérent avec la même réponse : Belgique 1re pour 2024 révisé et 1re de l'OCDE pour le coin fiscal.

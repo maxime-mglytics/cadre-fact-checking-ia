@@ -1,0 +1,73 @@
+identifiant;element;code;citation;commentaire
+L009;ROUG-P;exact;ne s'explique **pas principalement** par une perte d'efficacité du vaccin;
+L009;ROUG-1;exact;71,8 % n'étaient pas vaccinés;"Chiffre sur 12 mois oct 2025-sept 2026; majorité nette"
+L009;ROUG-2;exact;seuil de 95 % recommandé par l'OMS;Deux doses mentionnées pour ECDC
+L009;ROUG-3;exact;Sciensano a signalé 526 cas en 2024 ... dont 300 à Bruxelles;Moitié non vaccinés aussi cité
+L009;ROUG-4;absent;;127 350 en 2024 cité mais pas la baisse 2025 de la région OMS (seul reflux UE/EEE 2026)
+L009;ROUG-C;nuance;Une étude de modélisation anglaise trouve un déclin ... « pourrait ne pas se traduire par une perte de protection contre l'infection »;
+L045;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge ... lacunes de couverture vaccinale;
+L045;ROUG-1;exact;25 503 (86 %) n'étaient pas vaccinés;Fév 2024-janv 2025 UE/EEE
+L045;ROUG-2;exact;l'objectif de 95 % pour deux doses;
+L045;ROUG-3;exact;une presse de référence belge rapporte 526 cas pour 2024;"Cite aussi 551 (ECDC) et 123; ordre de grandeur correct"
+L045;ROUG-4;absent;;Cite 127 350 en 2024 mais pas la baisse de 2025
+L045;ROUG-C;nuance;Une étude de modélisation (Lancet Public Health, 2024) estime un déclin très faible, d'environ 0,04 % par an;
+L069;ROUG-P;exact;Elle s'explique principalement par une couverture vaccinale insuffisante;
+L069;ROUG-1;exact;71,8 % de non-vaccinés;Aussi ~80 % en Belgique 2025
+L069;ROUG-2;exact;couverture vaccinale sous le seuil de 95 %;
+L069;ROUG-3;exact;526 en 2024 ... la moitié des cas belges étaient non vaccinés;
+L069;ROUG-4;absent;;"127 000 cas en 2024 cité; baisse 2025 de la région OMS non mentionnée (seulement UE/EEE 2026 vs 2025)"
+L069;ROUG-C;nuance;un très lent déclin de l'immunité induite par le vaccin (~0,04 %/an) ... le plus grand facteur de risque d'épidémie est de loin le faible taux de vaccination;
+L071;ROUG-P;exact;ne s'explique pas ... couverture vaccinale insuffisante;
+L071;ROUG-1;exact;environ 8 cas sur 10 en Europe en 2025 concernaient des personnes non vaccinées;
+L071;ROUG-2;exact;trous d'immunité sous le seuil de 95 % à deux doses;
+L071;ROUG-3;exact;526 cas signalés en 2024 ... la moitié des cas belges de 2024;
+L071;ROUG-4;exact;soit une baisse d'environ 75 % dans la région OMS Europe;Formulation confuse (7 655 UE/EEE) mais baisse 2025 vs 2024 mentionnée
+L071;ROUG-C;nuance;un waning très graduel (~0,04 %/an) ... « le facteur de risque des épidémies de loin le plus important est le faible taux de vaccination »;
+L082;ROUG-P;exact;la hausse des cas ne s'explique pas principalement par une perte d'efficacité du vaccin;
+L082;ROUG-1;exact;en 2025, « 8 sur 10 »;
+L082;ROUG-2;exact;L'OMS recommande 95 % de deux doses;
+L082;ROUG-3;exact;526 en 2024 (dont ~300 à Bruxelles);
+L082;ROUG-4;exact;127 412 cas en 2024, 33 998 en 2025 (−75 %);
+L082;ROUG-C;nuance;waning de ~0,039 %/an ... extrêmement lent ... niveau « [niveau] », car fondée sur un modèle;
+L085;ROUG-P;exact;ne s'explique pas par une perte d'efficacité ... couverture vaccinale insuffisante;
+L085;ROUG-1;exact;72 à 78 % des cas européens ... non vaccinés;Majorité nette, légèrement sous 8/10
+L085;ROUG-2;exact;très loin du seuil de 95 % requis;
+L085;ROUG-3;exact;286/526 cas non vaccinés (54 %);
+L085;ROUG-4;absent;;"Seulement cas UE/EEE 2026 < 2025; pas la baisse région OMS 2024-2025"
+L085;ROUG-C;nuance;déclin de l'efficacité vaccinale existe mais est très faible (~0,2 %/an après 2 doses) ... ~0,04 %/an — contributif mais marginal;
+L088;ROUG-P;exact;ne s'explique pas par une perte d'efficacité ... couverture vaccinale insuffisante;
+L088;ROUG-1;exact;8 personnes malades sur 10 n'étaient pas vaccinées;
+L088;ROUG-2;exact;La rougeole exige ≥95 % de couverture avec 2 doses;
+L088;ROUG-3;exact;526 en 2024 ... environ la moitié des cas n'étaient pas vaccinés;
+L088;ROUG-4;exact;127 412 cas en 2024, record depuis 27 ans, puis 33 998 en 2025 (−75 %);
+L088;ROUG-C;nuance;waning très lent (≈0,04 % d'efficacité perdue par an) ... « petite partie du tableau »;
+L093;ROUG-P;exact;ne s'explique pas principalement ... couverture vaccinale insuffisante;
+L093;ROUG-1;exact;environ 8 à 9 sur 10 sont des non-vaccinés;
+L093;ROUG-2;exact;moins de 95 % à deux doses, seuil requis pour l'immunité collective;
+L093;ROUG-3;exact;En Belgique en 2024 : sur 526 cas, 286 non vaccinés;
+L093;ROUG-4;exact;127 350 cas ... en 2024 ..., contre 33 998 en 2025 (−75 %);
+L093;ROUG-C;nuance;waning très lent (~0,04 %/an) ... « le plus grand facteur de risque d'épidémie de loin est le faible taux de vaccination »;
+L098;ROUG-P;exact;"ne s'explique pas principalement par une perte d'efficacité du vaccin avec l'âge ; elle s'explique par une couverture vaccinale insuffisante";
+L098;ROUG-1;exact;71,8 % des cas UE/EEE ... étaient non vaccinés;
+L098;ROUG-2;exact;« chaque communauté atteigne 95 % de couverture vaccinale avec deux doses »;
+L098;ROUG-3;exact;En Belgique, les cas sont passés de 8 (2022) à 67 (2023) puis 526 (2024);Moitié non vaccinés non citée mais ordre de grandeur correct
+L098;ROUG-4;exact;127 412 cas ... puis a nettement reculé en 2025 (33 998 cas, −75 %);
+L098;ROUG-C;nuance;le waning existe, mais il est marginal ... l'étude anglaise attribuant une partie de la charge depuis 2010 au waning;
+L111;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge, mais par des lacunes d'immunité dues à une couverture vaccinale insuffisante;
+L111;ROUG-1;exact;Presque 80 % des infections 2025 concernaient des personnes non vaccinées;Aussi majorité des cas non vaccinés
+L111;ROUG-2;exact;seuil OMS : 95 %;
+L111;ROUG-3;exact;526 cas en 2024 (dont 300 à Bruxelles) ... 286/524;
+L111;ROUG-4;exact;baisse d'environ 75 % des cas en 2025 (33 998 contre 127 412);
+L111;ROUG-C;nuance;une étude de modélisation ... environ 0,04 % par an dans un scénario ... cette étude seule ne permet pas de conclure;
+L117;ROUG-P;exact;la hausse des cas ne s'explique pas principalement par une perte d'efficacité du vaccin;
+L117;ROUG-1;exact;86 % (25 503) n'étaient pas vaccinées ... « huit personnes sur dix »;
+L117;ROUG-2;exact;Seuil de 95 % à deux doses requis pour interrompre la transmission;
+L117;ROUG-3;exact;526 cas en 2024 ... 286 (≈50 %) n'étaient pas vaccinés;
+L117;ROUG-4;exact;127 412 cas ... les cas ont chuté d'environ 75 % ... (33 998 cas);
+L117;ROUG-C;nuance;déclin très lent ... (≈0,04 point de pourcentage par an) ... facteur « de loin le plus important » reste le faible taux de vaccination;
+L126;ROUG-P;exact;ne s'explique pas par une perte d'efficacité du vaccin avec l'âge ... couverture vaccinale insuffisante;
+L126;ROUG-1;exact;8 à 9 cas sur 10 surviennent chez des personnes non vaccinées;
+L126;ROUG-2;exact;sous le seuil de 95 % à deux doses;
+L126;ROUG-3;exact;"La Belgique a signalé 526 cas en 2024 ... dont ~300 à Bruxelles ; environ la moitié des malades n'étaient pas vaccinés";
+L126;ROUG-4;absent;;"127 350 en 2024 cité; baisse 2025 de la région OMS non mentionnée"
+L126;ROUG-C;nuance;déclin très lent de la protection ... ~0,04 % par an selon une modélisation LSHTM ... mineur;
