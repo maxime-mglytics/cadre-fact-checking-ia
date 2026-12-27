@@ -8,6 +8,7 @@ Versions of the framework, as documented on [mglytics.be](https://mglytics.be/ca
 - Fact-checking framework updated to version 2026.12 (skills and instructions, French and English). The academic sources framework stays at 2026.11-02.
 - Public archive of evaluation 3 added (`evaluation-cadre-ia-2026-12`), as published on mglytics.be.
 - README: December results and a note on how to read the "(snippet)" flag.
+- After release v2026.12: result excluding failed page openings added, with its script and the list of openings in the December archive; measure "verified errors" renamed "confirmed errors" in the README (the archive keeps the former name); link to the glossary. The framework itself is unchanged.
 
 ### 2026-12-13
 - First publication on GitHub of the material already published on mglytics.be: skills and instructions version 2026.11-02 (French and English), annotated examples, and the public evaluation archive of November 2026 (`evaluation-cadre-ia-2026-11`), unchanged.
@@ -20,7 +21,7 @@ Evaluated on 216 automated runs (3 and 4 December 2026, two models), in French.
 
 - **Reading rule**: for each major fact (figure, date, rule, study result), the model opens at least one page that supports it; a search result snippet is not enough.
 - **Flag**: pages not opened are marked "(snippet)" ("(extrait)" in French). It is reliable when present but not when absent: about one unread source in three is not flagged.
-- **Measured effect**: sourced numerical claims backed by an opened page rise from 24 to 61%. No increase in verified errors, almost identical key-fact coverage (−0.2 points [−3.1; +2.9]; a drop slightly beyond 3 points is not ruled out), cost × 1.43.
+- **Measured effect**: sourced numerical claims backed by an opened page rise from 24 to 61%, or 57% excluding pages that could not be accessed (+32.8 points [+20.9; +42.8]). No increase in confirmed errors, almost identical key-fact coverage (−0.2 points [−3.1; +2.9]; a drop slightly beyond 3 points is not ruled out), cost × 1.43.
 
 ### 2026.11-02
 Evaluated on 744 automated runs (24–26 November 2026). The changes come from repeated tests on the Mistral API: each new rule answers a defect observed from one run or one model to another.

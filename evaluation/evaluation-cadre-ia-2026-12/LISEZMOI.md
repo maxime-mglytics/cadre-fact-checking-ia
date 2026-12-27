@@ -12,6 +12,7 @@ Cette archive permet de vérifier les chiffres publiés sur la règle de lecture
 | `Evaluation_comparative_2026-12_lecture/rapport_test_decembre_2026.md` | Synthèse des résultats, limites et écarts au plan. À lire d'abord. |
 | `.../01_protocole/` | Protocole, plan d'analyse, consignes testées et empreintes, figés avant la collecte. |
 | `.../02_niveau1/` | Lecture des pages, marqueur et coût : scripts et résultats par essai. |
+| `.../02_niveau1/complement_2026-12-27_ouvertures_echouees/` | Complément du 27/12/2026, fait après coup : part de lecture sans les pages restées inaccessibles (24 à 57 %). Liste des 576 ouvertures ; le recalcul se refait avec cette archive seule. |
 | `.../03_correcteur_mistral/` | Pilote et scripts du troisième correcteur (Mistral Large 4). |
 | `.../04_niveau2/` | Exactitude : plan figé, grilles, consigne, notations, arbitrages, décisions et résultats. |
 | `journaux_essais/` | Journal du banc d'essai : une ligne par essai. |

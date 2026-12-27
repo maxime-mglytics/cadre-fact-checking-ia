@@ -19,6 +19,7 @@ The full documentation lives on mglytics.be. This repository holds the files the
 | Fact-checking framework | [cadre_fact_checking_ia](https://mglytics.be/cadre_fact_checking_ia) | [cadre_fact_checking_ia-en](https://mglytics.be/cadre_fact_checking_ia-en) |
 | Academic sources framework | [cadre_sources_academiques](https://mglytics.be/cadre_sources_academiques) | [cadre_sources_academiques-en](https://mglytics.be/cadre_sources_academiques-en) |
 | Evaluation of the framework | [evaluation_cadre_ia](https://mglytics.be/evaluation_cadre_ia) | [evaluation_cadre_ia-en](https://mglytics.be/evaluation_cadre_ia-en) |
+| Glossary of the evaluation | [lexique_ia](https://mglytics.be/lexique_ia) | [lexique_ia-en](https://mglytics.be/lexique_ia-en) |
 
 ## Quick start (5 minutes)
 
@@ -66,14 +67,14 @@ Each evaluation starts from what the previous one showed. All three use the same
 | Evaluation | Question asked | What it showed | What it led to |
 |:--|:--|:--|:--|
 | [1. Comparison](evaluation/evaluation-cadre-ia-2026-11/Evaluation_comparative_2026-11/) (24 and 25 November, 384 runs) | Does the framework do better than no instruction or a short one? | More traceable answers, accuracy not clearly better | Find out which part of the framework has an effect |
-| [2. Ablation](evaluation/evaluation-cadre-ia-2026-11/Evaluation_comparative_2026-12/) (26 November, 360 runs) | Is it the length, the rules or the core of the framework? | Length alone does nothing; an explicit rule gets pages read | Add this rule to the full framework and test it |
-| [3. Reading rule](evaluation/evaluation-cadre-ia-2026-12/Evaluation_comparative_2026-12_lecture/) (3 and 4 December, 216 runs) | Does the rule work within the full framework, without loss of accuracy? | Pages read much more often, errors unchanged, higher cost | Rule adopted in version 2026.12 |
+| [2. Ablation](evaluation/evaluation-cadre-ia-2026-11/Evaluation_comparative_2026-12/) (26 November, 360 runs) | Is it the length, the rules or the core of the framework? | Length alone does nothing; the two versions with a reading rule get more pages read | Add this rule to the framework and test it |
+| [3. Reading rule](evaluation/evaluation-cadre-ia-2026-12/Evaluation_comparative_2026-12_lecture/) (3 and 4 December, 216 runs) | Does the rule work within the framework, without loss of accuracy? | Pages read much more often, errors unchanged, higher cost | Rule adopted in version 2026.12 |
 
 The December evaluation adds to the November ones and does not replace them: it compares two versions of the framework, but does not repeat the comparison with the short instruction. It also adds a third grader (Mistral Large 4) and a review by the author.
 
 ### November 2026: the framework against a short instruction (version 2026.11-02)
 
-744 automated runs, with **Mistral Large 4** and **GLM 5.3**, both queried through the Mistral API with web search enabled: 12 questions in French covering 5 domains (economics, AI, law, health, science) and 7 instructions compared, from no instruction to reduced versions of the framework.
+744 automated runs, with **Mistral Large 4** and **GLM 5.3**, both queried through the Mistral API with web search enabled: 12 questions in French covering 5 domains (economics, AI, law, health, science) and 7 instructions compared, from no instruction to the framework with academic sources, including two five-rule versions.
 
 - **More traceable.** 2 to 3 times fewer links to pages the model never saw in its search results, more sourced numerical claims backed by a page actually opened, a certainty level and an audit table.
 - **Not clearly more accurate.** A short verification instruction already gives very good answers on these questions. Key-fact coverage gains about 4 points (descriptive evaluation), with no demonstrated effect on errors.
@@ -87,23 +88,25 @@ The December evaluation adds to the November ones and does not replace them: it 
 | Criterion | 2026.11-02 | 2026.12 | Difference [95% CI] |
 |:--|--:|--:|:--|
 | Sourced numerical claims backed by an opened page | 24% | 61% | +36.9 points [+24.6; +47.3] |
+| Same, excluding pages that could not be accessed | 24% | 57% | +32.8 points [+20.9; +42.8] |
 | Key-fact coverage | 94.3% | 94.1% | −0.2 points [−3.1; +2.9] |
-| Verified errors per answer | 0.042 | 0.042 | 0.000 [−0.042; +0.042] |
+| Confirmed errors per answer (false claims, confirmed at the source) | 0.042 | 0.042 | 0.000 [−0.042; +0.042] |
 | Cost per run | $0.302 | $0.430 | × 1.43 [1.31; 1.55] |
 
 - **Pages are actually read more often**, with both models (Mistral Large 4: 12% to 49%; GLM 5.3: 40% to 77%) and on 11 of the 12 questions. No gain in accuracy is demonstrated.
 - **The flag alone already has an effect**: 39% of sourced numerical claims backed by an opened page, for 1.13 times the cost. Its accuracy was not scored.
 - **The coverage verdict is fragile.** The limit set in advance was a drop of 3 points at most: a slightly larger drop is not ruled out. With one scoring rule relaxed after seeing the results, the difference becomes +0.1 points [−2.9; +3.2]; this variant is reported separately. Under the rule set before scoring, the coverage conclusion is not robust: the limit is met with the Mistral grader, but not quite with the Claude graders.
 - **An opened page is not a confirmed fact.** The test checks that the model opened a page it cites, not that the page contains the figure. As a share of all numerical claims, sourced or not, those backed by an opened page rise from 18% to 45%.
+- **Some openings fail.** 106 of the 576 page openings did not give access to the text: robots refused or unreadable content, which the tool does not distinguish (90), anti-robot check page (9), timeout (4), site unreachable (3). They were more frequent with 2026.12 (73 of 323) than with 2026.11-02 (10 of 87). The main result still counts them; without them, the share rises from 24% to 57%. This calculation was made afterwards and was not in the plan. The script and the list of openings are in the [December archive](evaluation/evaluation-cadre-ia-2026-12/Evaluation_comparative_2026-12_lecture/02_niveau1/complement_2026-12-27_ouvertures_echouees/).
 - **Two deviations from the plan are acknowledged**: the cost slightly exceeds the threshold (1.40), and the flag was kept although it was judged insufficient.
 - **Scoring**: two Claude graders scoring blind, with adjudication at the source, and Mistral Large 4 as a third grader to check the result. The author settled 14 cases before scoring and reviewed 7 adjudications afterwards: one code was corrected. Blinding was partial: in 4 of the 72 answers with the reading rule, wording such as "not opened" remained in the scored text.
 
-Results, limitations and published corrections: [evaluation page](https://mglytics.be/evaluation_cadre_ia-en).
+Results, limitations and published corrections: [evaluation page](https://mglytics.be/evaluation_cadre_ia-en). Definitions of the terms and of the nine instructions compared: [glossary](https://mglytics.be/lexique_ia-en).
 
 Notes on the archives:
 
 - In the November archive, the folder `Evaluation_comparative_2026-12` contains **evaluation 2 (ablation), run on 26 November 2026**, despite its name. Evaluation 3 is in the December archive, folder `Evaluation_comparative_2026-12_lecture`.
-- The reduced five-rule version in the archive is published as an object of the evaluation, not as a recommended variant.
+- The five-rule version in the archive (`cadre-fact-checking-reduit`), which already contained a reading rule, is published as an object of the evaluation, not as a recommended variant.
 - Raw model answers and copies of third-party source pages are not included. The SHA-256 fingerprint files let anyone check that the data analysed have not changed. Raw answers are available from the author on request.
 
 Further evaluation work is in progress. It will be added here once published on mglytics.be.
@@ -120,4 +123,4 @@ Version 2026.08 was produced with Perplexity, prepared with the help of Gemini 3
 
 ## En français
 
-Instructions de contexte pour modèles de langage avec recherche web : vérification croisée, requête de réfutation, contrôle de la temporalité des preuves, échelle de certitude et tableau d'audit des sources. Ce dépôt contient les skills et les instructions (FR et EN), les exemples commentés et les archives publiques des évaluations de novembre et décembre 2026 (960 essais). La version 2026.12 ajoute une règle de lecture des pages : la part d'affirmations chiffrées sourcées appuyées sur une page ouverte passe de 24 à 61 %, pour un coût 1,43 fois plus élevé. Documentation complète : [mglytics.be/methodologie_ia](https://mglytics.be/methodologie_ia). Licence CC BY 4.0, avec mention de l'auteur (Maxime Goelff, mglytics.be).
+Instructions de contexte pour modèles de langage avec recherche web : vérification croisée, requête de réfutation, contrôle de la temporalité des preuves, échelle de certitude et tableau d'audit des sources. Ce dépôt contient les skills et les instructions (FR et EN), les exemples commentés et les archives publiques des évaluations de novembre et décembre 2026 (960 essais). La version 2026.12 ajoute une règle de lecture des pages : la part d'affirmations chiffrées sourcées appuyées sur une page ouverte passe de 24 à 61 % (57 % sans les pages restées inaccessibles), pour un coût 1,43 fois plus élevé. Documentation complète : [mglytics.be/methodologie_ia](https://mglytics.be/methodologie_ia). Licence CC BY 4.0, avec mention de l'auteur (Maxime Goelff, mglytics.be).
