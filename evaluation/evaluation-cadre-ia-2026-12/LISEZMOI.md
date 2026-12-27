@@ -1,6 +1,6 @@
 # Évaluation du cadre méthodologique IA MgLytics : archive de décembre 2026 (évaluation 3)
 
-Auteur : Maxime Goelff (MgLytics, https://mglytics.be). Licence : CC BY 4.0.
+Auteur : Maxime Goelff (MgLytics, https://mglytics.be). Licence : CC BY 4.0 pour les textes, les données et les grilles ; licence MIT pour les scripts (fichiers `.py` et `.js`), voir `LICENSE-CODE.txt`.
 Présentation des résultats : https://mglytics.be/evaluation_cadre_ia#lecture
 
 Cette archive permet de vérifier les chiffres publiés sur la règle de lecture des pages (216 essais, 3 et 4 décembre 2026).

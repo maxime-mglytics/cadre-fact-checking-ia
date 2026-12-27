@@ -1,6 +1,7 @@
 # AI Fact-Checking & Debiasing Framework
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE-CODE)
 ![Version](https://img.shields.io/badge/version-2026.12-blue)
 
 Context instructions for language models with web search. They make answers **traceable, dated and proportionate to the evidence**: cross-checked sources, an active refutation query, temporal checks on causality, an explicit certainty level and a closing audit table that lists every source used.
@@ -43,6 +44,7 @@ What to look for: a certainty level justified by the sources, links to the pages
 | [`evaluation/`](evaluation/evaluation-cadre-ia-2026-11/) | The public evaluation archive of November 2026: protocols, tested instructions, scripts, per-run data, reference grids, grader scores, adjudications, results, errata and Power BI reports. Start with its [`LISEZMOI.md`](evaluation/evaluation-cadre-ia-2026-11/LISEZMOI.md). |
 | [`evaluation/evaluation-cadre-ia-2026-12/`](evaluation/evaluation-cadre-ia-2026-12/) | The public archive of evaluation 3 (December 2026, reading rule): protocol, tested instructions, scripts, per-run data, reference grids, scores from the three graders, adjudications, human review, results and report. Start with its [`LISEZMOI.md`](evaluation/evaluation-cadre-ia-2026-12/LISEZMOI.md) (in French). |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history. |
+| [`LICENSE`](LICENSE), [`LICENSE-CODE`](LICENSE-CODE) | CC BY 4.0 for texts and data, MIT for scripts (see [Licence](#licence)). |
 | [`CITATION.cff`](CITATION.cff) | Citation metadata (GitHub shows a “Cite this repository” button). |
 
 Every file comes from material already published on mglytics.be, without changes.
@@ -62,13 +64,13 @@ Every file comes from material already published on mglytics.be, without changes
 
 960 automated runs in total, in three evaluations: 744 in November 2026 and 216 in December 2026.
 
-Each evaluation starts from what the previous one showed. All three use the same 12 questions and the same two models.
+Each evaluation starts from what the previous one showed. All three use the same 12 questions and the same two models. These questions were also used, deliberately, to improve the framework: the results measure progress on them, not yet performance on new questions.
 
 | Evaluation | Question asked | What it showed | What it led to |
 |:--|:--|:--|:--|
 | [1. Comparison](evaluation/evaluation-cadre-ia-2026-11/Evaluation_comparative_2026-11/) (24 and 25 November, 384 runs) | Does the framework do better than no instruction or a short one? | More traceable answers, accuracy not clearly better | Find out which part of the framework has an effect |
 | [2. Ablation](evaluation/evaluation-cadre-ia-2026-11/Evaluation_comparative_2026-12/) (26 November, 360 runs) | Is it the length, the rules or the core of the framework? | Length alone does nothing; the two versions with a reading rule get more pages read | Add this rule to the framework and test it |
-| [3. Reading rule](evaluation/evaluation-cadre-ia-2026-12/Evaluation_comparative_2026-12_lecture/) (3 and 4 December, 216 runs) | Does the rule work within the framework, without loss of accuracy? | Pages read much more often, errors unchanged, higher cost | Rule adopted in version 2026.12 |
+| [3. Reading rule](evaluation/evaluation-cadre-ia-2026-12/Evaluation_comparative_2026-12_lecture/) (3 and 4 December, 216 runs) | Does the rule work within the framework, without loss of accuracy? | Pages read much more often, no increase in errors detected, higher cost | Rule adopted in version 2026.12 |
 
 The December evaluation adds to the November ones and does not replace them: it compares two versions of the framework, but does not repeat the comparison with the short instruction. It also adds a third grader (Mistral Large 4) and a review by the author.
 
@@ -83,7 +85,7 @@ The December evaluation adds to the November ones and does not replace them: it 
 
 ### December 2026: the reading rule (version 2026.12 against 2026.11-02)
 
-216 automated runs, with the same 12 questions and the same two models. A third instruction contained only the flag, without the reading rule.
+216 automated runs, with the same 12 questions and the same two models. The reference here is the previous version of the framework, not the short instruction. A third instruction contained only the flag, without the reading rule.
 
 | Criterion | 2026.11-02 | 2026.12 | Difference [95% CI] |
 |:--|--:|--:|:--|
@@ -94,6 +96,8 @@ The December evaluation adds to the November ones and does not replace them: it 
 | Cost per run | $0.302 | $0.430 | × 1.43 [1.31; 1.55] |
 
 - **Pages are actually read more often**, with both models (Mistral Large 4: 12% to 49%; GLM 5.3: 40% to 77%) and on 11 of the 12 questions. No gain in accuracy is demonstrated.
+- **Very few errors to compare.** No increase is detected, within the limit set in advance (+0.10 errors per answer). But on the facts in the scoring grid, the 144 scored answers contain only 6 confirmed errors, 3 per version: 5 on the tax burden in Belgium, 1 on the AI Act, none on the other 10 questions. A doubling of the rate is not ruled out.
+- **Cost against a short instruction**: roughly 2.1 to 2.3 times, an estimate obtained by multiplying the two measured ratios (1.5 to 1.6, then 1.43). Version 2026.12 was not tested against the short instruction.
 - **The flag alone already has an effect**: 39% of sourced numerical claims backed by an opened page, for 1.13 times the cost. Its accuracy was not scored.
 - **The coverage verdict is fragile.** The limit set in advance was a drop of 3 points at most: a slightly larger drop is not ruled out. With one scoring rule relaxed after seeing the results, the difference becomes +0.1 points [−2.9; +3.2]; this variant is reported separately. Under the rule set before scoring, the coverage conclusion is not robust: the limit is met with the Mistral grader, but not quite with the Claude graders.
 - **An opened page is not a confirmed fact.** The test checks that the model opened a page it cites, not that the page contains the figure. As a share of all numerical claims, sourced or not, those backed by an opened page rise from 18% to 45%.
@@ -117,10 +121,11 @@ Further evaluation work is in progress. It will be added here once published on 
 
 ## Licence
 
-[CC BY 4.0](LICENSE): free reuse, including commercial, with credit to the author: **Maxime Goelff, mglytics.be**.
+- **Texts and data** (skills, instructions, documentation, reports, reference grids, scores, data): [CC BY 4.0](LICENSE), free reuse, including commercial, with credit to the author: **Maxime Goelff, mglytics.be**.
+- **Scripts** (`.py` and `.js` files in the evaluation archives): [MIT](LICENSE-CODE).
 
 Version 2026.08 was produced with Perplexity, prepared with the help of Gemini 3.7 Flash Thinking, with a comparative evaluation documented with GPT-5.6 Terra Raisonnement. Versions 2026.11, 2026.11-02 and 2026.12, the evaluations and the documentation were produced with the help of Claude (Anthropic), under the author's supervision.
 
 ## En français
 
-Instructions de contexte pour modèles de langage avec recherche web : vérification croisée, requête de réfutation, contrôle de la temporalité des preuves, échelle de certitude et tableau d'audit des sources. Ce dépôt contient les skills et les instructions (FR et EN), les exemples commentés et les archives publiques des évaluations de novembre et décembre 2026 (960 essais). La version 2026.12 ajoute une règle de lecture des pages : la part d'affirmations chiffrées sourcées appuyées sur une page ouverte passe de 24 à 61 % (57 % sans les pages restées inaccessibles), pour un coût 1,43 fois plus élevé. Documentation complète : [mglytics.be/methodologie_ia](https://mglytics.be/methodologie_ia). Licence CC BY 4.0, avec mention de l'auteur (Maxime Goelff, mglytics.be).
+Instructions de contexte pour modèles de langage avec recherche web : vérification croisée, requête de réfutation, contrôle de la temporalité des preuves, échelle de certitude et tableau d'audit des sources. Ce dépôt contient les skills et les instructions (FR et EN), les exemples commentés et les archives publiques des évaluations de novembre et décembre 2026 (960 essais). La version 2026.12 ajoute une règle de lecture des pages : la part d'affirmations chiffrées sourcées appuyées sur une page ouverte passe de 24 % avec la version précédente du cadre à 61 % (57 % sans les pages restées inaccessibles), pour un coût 1,43 fois plus élevé que cette version. Documentation complète : [mglytics.be/methodologie_ia](https://mglytics.be/methodologie_ia). Licence CC BY 4.0 pour les textes et les données, avec mention de l'auteur (Maxime Goelff, mglytics.be) ; licence MIT pour les scripts.

@@ -1,6 +1,6 @@
 # Évaluation du cadre méthodologique IA MgLytics — archive publique
 
-Auteur : Maxime Goelff (MgLytics, https://mglytics.be). Licence : CC BY 4.0.
+Auteur : Maxime Goelff (MgLytics, https://mglytics.be). Licence : CC BY 4.0 pour les textes, les données et les grilles ; licence MIT pour les scripts (fichiers `.py` et `.js`), voir `LICENSE-CODE.txt`.
 Présentation des résultats : https://mglytics.be/evaluation_cadre_ia
 
 Cette archive contient de quoi vérifier les chiffres publiés : protocoles et plans d'analyse figés avant chaque collecte, consignes testées, scripts du banc d'essai et des calculs, données par essai, grilles de référence, notations des correcteurs, arbitrages, résultats et errata.
